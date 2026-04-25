@@ -1,0 +1,1647 @@
+School,State,Degree_Type,School_Type,Admission_Rate,Median_Earnings_10yr,Median_Debt,Graduation_Rate,Enrollment_Size,Avg_Net_Price,ROI
+Alabama A & M University,AL,Bachelor's,Public,0.5795,40628.0,31000.0,0.2403,6124.0,17621.0,2.305658021678679
+University of Alabama at Birmingham,AL,Bachelor's,Public,0.8818,54501.0,22300.0,0.6423,11635.0,18749.0,2.906875033335111
+University of Alabama in Huntsville,AL,Bachelor's,Public,0.6857,61767.0,20705.0,0.6429,6591.0,18796.0,3.286177910193658
+Alabama State University,AL,Bachelor's,Public,0.9755,34502.0,31000.0,0.3034,3477.0,20435.0,1.6883777832150721
+The University of Alabama,AL,Bachelor's,Public,0.7665,59221.0,22750.0,0.7337,33227.0,22420.0,2.6414362176628012
+Auburn University at Montgomery,AL,Bachelor's,Public,0.9157,44391.0,25000.0,0.326,2542.0,13224.0,3.3568511796733214
+Auburn University,AL,Bachelor's,Public,0.4592,65337.0,21000.0,0.8195,26816.0,24323.0,2.6862229165810136
+South University-Montgomery,AL,Bachelor's,Private For-Profit,,34421.0,26123.0,0.0909,299.0,27807.0,1.2378537778257273
+Faulkner University,AL,Bachelor's,Private Nonprofit,0.7307,43457.0,23000.0,0.374,1549.0,22085.0,1.9677156441023318
+Huntingdon College,AL,Bachelor's,Private Nonprofit,0.6949,49601.0,27000.0,0.4798,879.0,22566.0,2.19804130107241
+Jacksonville State University,AL,Bachelor's,Public,0.7769,45235.0,22189.0,0.5472,7036.0,14279.0,3.16793893129771
+University of West Alabama,AL,Bachelor's,Public,0.4265,44232.0,24944.0,0.347,2974.0,12684.0,3.487228003784295
+Miles College,AL,Bachelor's,Private Nonprofit,,32627.0,31217.0,0.158,1155.0,14271.0,2.2862448321771422
+University of Mobile,AL,Bachelor's,Private Nonprofit,0.7789,43611.0,26500.0,0.5685,1307.0,22382.0,1.9484853900455723
+University of Montevallo,AL,Bachelor's,Public,0.5385,42957.0,24000.0,0.541,2151.0,17683.0,2.4292823615902277
+University of North Alabama,AL,Bachelor's,Public,0.8731,45415.0,22077.0,0.5491,5811.0,12170.0,3.7317173377156942
+Oakwood University,AL,Bachelor's,Private Nonprofit,0.4522,42488.0,27000.0,0.4462,1153.0,25669.0,1.655226148272235
+Samford University,AL,Bachelor's,Private Nonprofit,0.8236,58469.0,19500.0,0.7704,4206.0,32622.0,1.792318067561768
+University of South Alabama,AL,Bachelor's,Public,0.7096,49379.0,24929.0,0.5267,8879.0,17648.0,2.797994106980961
+Spring Hill College,AL,Bachelor's,Private Nonprofit,0.7657,51500.0,27000.0,0.521,782.0,20449.0,2.5184605604186023
+Stillman College,AL,Bachelor's,Private Nonprofit,0.6225,35421.0,29067.0,0.25,706.0,15258.0,2.3214707038930396
+Talladega College,AL,Bachelor's,Private Nonprofit,0.8542,32229.0,28500.0,0.3091,701.0,15560.0,2.071272493573265
+Troy University,AL,Bachelor's,Public,0.9604,42062.0,25000.0,0.503,9805.0,16527.0,2.545047498033521
+Tuskegee University,AL,Bachelor's,Private Nonprofit,0.4868,49641.0,27000.0,0.5498,2630.0,35013.0,1.4177876788621369
+University of Alaska Anchorage,AK,Bachelor's,Public,,51871.0,20210.0,0.2971,7212.0,15301.0,3.3900398666753806
+University of Alaska Fairbanks,AK,Bachelor's,Public,,48866.0,20291.0,0.3801,4207.0,10892.0,4.486412045538009
+Arizona State University Campus Immersion,AZ,Bachelor's,Public,0.8989,62668.0,19500.0,0.6804,64674.0,14967.0,4.187078238792009
+University of Arizona,AZ,Bachelor's,Public,0.8614,59979.0,19620.0,0.6752,42537.0,16674.0,3.597157250809644
+Embry-Riddle Aeronautical University-Prescott,AZ,Bachelor's,Private Nonprofit,0.7658,84131.0,23666.0,0.6776,3218.0,40287.0,2.088291508427036
+Grand Canyon University,AZ,Bachelor's,Private For-Profit,0.7891,42186.0,22114.0,0.4346,73371.0,22472.0,1.8772694909220362
+Northern Arizona University,AZ,Bachelor's,Public,0.8961,54384.0,19000.0,0.6132,22903.0,14158.0,3.8412205113716626
+Prescott College,AZ,Bachelor's,Private Nonprofit,0.9451,42359.0,16300.0,0.5556,219.0,22583.0,1.8757029624053492
+Arizona Christian University,AZ,Bachelor's,Private Nonprofit,0.7062,51612.0,23000.0,0.3987,1165.0,32839.0,1.5716678339778922
+University of Arkansas at Little Rock,AR,Bachelor's,Public,0.5878,45265.0,22000.0,0.4165,4949.0,17248.0,2.6243622448979593
+Arkansas Baptist College,AR,Bachelor's,Private Nonprofit,,28418.0,25375.0,0.0739,342.0,10627.0,2.6741319281076503
+Lyon College,AR,Bachelor's,Private Nonprofit,0.6276,44232.0,21500.0,0.4676,648.0,19616.0,2.25489396411093
+University of Arkansas,AR,Bachelor's,Public,0.743,58191.0,21500.0,0.7052,28677.0,18209.0,3.1957273875556043
+University of Arkansas at Pine Bluff,AR,Bachelor's,Public,0.4118,35550.0,24202.0,0.4043,1807.0,12653.0,2.809610369082431
+Arkansas State University,AR,Bachelor's,Public,0.8226,42617.0,20500.0,0.554,9110.0,12366.0,3.4463043829856055
+University of Central Arkansas,AR,Bachelor's,Public,0.8949,45938.0,20346.0,0.5353,7762.0,16511.0,2.7822663678759616
+Central Baptist College,AR,Bachelor's,Private Nonprofit,0.6346,46789.0,22250.0,0.3411,484.0,12287.0,3.8080084642304874
+Crowley's Ridge College,AR,Bachelor's,Private Nonprofit,,39533.0,26228.0,0.3585,165.0,16315.0,2.4231075697211155
+Harding University,AR,Bachelor's,Private Nonprofit,0.7052,52876.0,26500.0,0.6879,3382.0,22130.0,2.3893357433348394
+Henderson State University,AR,Bachelor's,Public,,43459.0,19500.0,0.3734,1456.0,23405.0,1.8568254646443068
+Hendrix College,AR,Bachelor's,Private Nonprofit,0.5565,60376.0,26688.0,0.7235,1100.0,24149.0,2.5001449335376207
+John Brown University,AR,Bachelor's,Private Nonprofit,0.7614,53907.0,21250.0,0.7179,1471.0,20397.0,2.642888660097073
+Ouachita Baptist University,AR,Bachelor's,Private Nonprofit,0.6752,51673.0,21050.0,0.614,1602.0,22409.0,2.305903877906198
+University of the Ozarks,AR,Bachelor's,Private Nonprofit,0.5951,44384.0,20875.0,0.5148,767.0,17360.0,2.5566820276497695
+Philander Smith University,AR,Bachelor's,Private Nonprofit,,38427.0,24736.0,0.3038,751.0,14224.0,2.701560742407199
+Williams Baptist University,AR,Bachelor's,Private Nonprofit,0.8342,38484.0,21820.0,0.2564,478.0,15745.0,2.4442045093680536
+Southern Arkansas University Main Campus,AR,Bachelor's,Public,0.7533,42386.0,18750.0,0.4882,2708.0,14027.0,3.0217437798531406
+Academy of Art University,CA,Bachelor's,Private For-Profit,,39008.0,31000.0,0.3432,3587.0,40613.0,0.9604806342796641
+Art Center College of Design,CA,Bachelor's,Private Nonprofit,0.7454,71958.0,31000.0,0.7917,2017.0,48661.0,1.4787612256221614
+Azusa Pacific University,CA,Bachelor's,Private Nonprofit,0.8843,66677.0,23219.0,0.6179,2759.0,22212.0,3.0018458490905817
+Biola University,CA,Bachelor's,Private Nonprofit,0.7435,56778.0,23875.0,0.676,3474.0,31495.0,1.802762343229084
+California Baptist University,CA,Bachelor's,Private Nonprofit,0.8488,61504.0,26063.0,0.6188,8179.0,26285.0,2.3398896709149706
+California College of the Arts,CA,Bachelor's,Private Nonprofit,0.911,49414.0,27000.0,0.6122,990.0,53909.0,0.9166187464059804
+California Lutheran University,CA,Bachelor's,Private Nonprofit,0.7567,68712.0,21669.0,0.696,2296.0,30109.0,2.2821083396990933
+California Polytechnic State University-San Luis Obispo,CA,Bachelor's,Public,0.3132,90768.0,18500.0,0.864,21996.0,16665.0,5.446624662466246
+California State University-Bakersfield,CA,Bachelor's,Public,0.9385,59009.0,16600.0,0.498,8577.0,5652.0,10.440375088464261
+California State University-Stanislaus,CA,Bachelor's,Public,0.9814,63188.0,13540.0,0.5345,8385.0,6067.0,10.41503214109115
+California State University-San Bernardino,CA,Bachelor's,Public,0.9374,59977.0,14715.0,0.549,15023.0,4564.0,13.141323400525854
+California State Polytechnic University-Pomona,CA,Bachelor's,Public,0.7517,71902.0,16000.0,0.6843,25042.0,11531.0,6.235538981874946
+California State University-Chico,CA,Bachelor's,Public,0.9272,64172.0,16552.0,0.6278,13631.0,14480.0,4.431767955801105
+California State University-Dominguez Hills,CA,Bachelor's,Public,0.933,57162.0,13807.0,0.4279,12538.0,8615.0,6.63517121300058
+California State University-Fresno,CA,Bachelor's,Public,0.9526,61244.0,14505.0,0.5696,21605.0,7000.0,8.749142857142857
+California State University-Fullerton,CA,Bachelor's,Public,0.9052,62951.0,13750.0,0.7018,38546.0,6555.0,9.603508771929825
+California State University-East Bay,CA,Bachelor's,Public,0.9739,71401.0,16544.0,0.4795,9809.0,9320.0,7.661051502145923
+California State University-Long Beach,CA,Bachelor's,Public,0.4627,64403.0,14289.0,0.6888,35924.0,10440.0,6.168869731800767
+California State University-Los Angeles,CA,Bachelor's,Public,0.9125,59211.0,13000.0,0.5298,19562.0,3967.0,14.925888580791531
+California State University-Northridge,CA,Bachelor's,Public,0.9345,59115.0,13872.0,0.5695,32691.0,7021.0,8.419740777666998
+California State University-Sacramento,CA,Bachelor's,Public,0.9399,64876.0,15000.0,0.5629,28350.0,9338.0,6.94752623688156
+University of California-Berkeley,CA,Bachelor's,Public,0.1098,92446.0,13000.0,0.9284,33068.0,13481.0,6.85750315258512
+University of California-Davis,CA,Bachelor's,Public,0.4183,80838.0,13000.0,0.8567,32253.0,14741.0,5.483888474323316
+University of California-Irvine,CA,Bachelor's,Public,0.2857,80735.0,15000.0,0.8687,30197.0,14251.0,5.665216476036769
+University of California-Los Angeles,CA,Bachelor's,Public,0.0897,82511.0,14000.0,0.9262,33475.0,12548.0,6.57562958240357
+University of California-Riverside,CA,Bachelor's,Public,0.7639,67699.0,17500.0,0.7596,22593.0,14304.0,4.73287192393736
+University of California-San Diego,CA,Bachelor's,Public,0.2671,84943.0,15500.0,0.8605,34948.0,12470.0,6.8117882919005615
+University of California-Santa Barbara,CA,Bachelor's,Public,0.3297,74915.0,13993.0,0.8303,23113.0,16109.0,4.650505928363027
+University of California-Santa Cruz,CA,Bachelor's,Public,0.6579,68396.0,16666.0,0.7509,17940.0,17890.0,3.823141419787591
+California Institute of the Arts,CA,Bachelor's,Private Nonprofit,0.3234,41198.0,25000.0,0.6667,860.0,46080.0,0.8940538194444444
+California State University Maritime Academy,CA,Bachelor's,Public,0.9501,94784.0,24965.0,0.5972,804.0,20555.0,4.611238141571394
+Chapman University,CA,Bachelor's,Private Nonprofit,0.6543,70070.0,20500.0,0.8188,7478.0,46555.0,1.50510149285791
+Charles R Drew University of Medicine and Science,CA,Bachelor's,Private Nonprofit,0.3874,83438.0,18750.0,0.2963,282.0,35558.0,2.34653242589572
+Concordia University-Irvine,CA,Bachelor's,Private Nonprofit,0.6599,65083.0,24247.0,0.5831,1536.0,28115.0,2.3148852925484618
+San Diego Christian College,CA,Bachelor's,Private Nonprofit,0.3081,49766.0,24941.0,0.1967,87.0,992.0,50.167338709677416
+Claremont McKenna College,CA,Bachelor's,Private Nonprofit,0.0959,104736.0,13500.0,0.9136,1388.0,28849.0,3.630489791673888
+University of Silicon Valley,CA,Bachelor's,Private For-Profit,0.5118,51017.0,31000.0,0.2874,455.0,27815.0,1.8341542333273413
+California College of ASU,CA,Bachelor's,Private Nonprofit,,42014.0,25000.0,0.3723,71.0,17683.0,2.3759543063959736
+Design Institute of San Diego,CA,Bachelor's,Private For-Profit,1.0,46920.0,36844.0,0.8,77.0,44010.0,1.0661213360599864
+Dominican University of California,CA,Bachelor's,Private Nonprofit,0.835,84713.0,27000.0,0.7805,1114.0,35333.0,2.3975603543429655
+Fresno Pacific University,CA,Bachelor's,Private Nonprofit,0.6407,58896.0,23146.0,0.5,1544.0,13630.0,4.32105649303008
+Harvey Mudd College,CA,Bachelor's,Private Nonprofit,0.1266,138687.0,25000.0,0.9188,921.0,35924.0,3.8605667520320677
+California State Polytechnic University-Humboldt,CA,Bachelor's,Public,0.982,47626.0,18000.0,0.4855,5612.0,13171.0,3.6159744894085493
+Humphreys University-Stockton and Modesto Campuses,CA,Bachelor's,Private Nonprofit,,39248.0,35500.0,0.6154,149.0,5524.0,7.104996379435192
+Life Pacific University,CA,Bachelor's,Private Nonprofit,0.958,43299.0,22395.0,0.404,456.0,20898.0,2.0719207579672694
+University of La Verne,CA,Bachelor's,Private Nonprofit,0.7117,65464.0,23500.0,0.6312,3050.0,20161.0,3.2470611576806707
+Laguna College of Art and Design,CA,Bachelor's,Private Nonprofit,0.9432,47867.0,27000.0,0.5172,746.0,42505.0,1.1261498647217973
+La Sierra University,CA,Bachelor's,Private Nonprofit,0.915,61824.0,27000.0,0.5973,1116.0,45566.0,1.356801123644823
+The Master's University and Seminary,CA,Bachelor's,Private Nonprofit,0.8402,57106.0,20500.0,0.6773,1622.0,32647.0,1.7491959444971974
+Loyola Marymount University,CA,Bachelor's,Private Nonprofit,0.4508,78349.0,19500.0,0.7887,7094.0,48381.0,1.6194167131725263
+Menlo College,CA,Bachelor's,Private Nonprofit,0.6847,76419.0,21750.0,0.535,752.0,31100.0,2.457202572347267
+Northeastern University Oakland,CA,Bachelor's,Private Nonprofit,0.1665,92538.0,24250.0,,464.0,25181.0,3.674913625352448
+Mount Saint Mary's University,CA,Bachelor's,Private Nonprofit,0.7313,72379.0,25949.0,0.5325,1719.0,21413.0,3.3801429038434594
+National University,CA,Bachelor's,Private Nonprofit,,67548.0,25000.0,0.4286,10794.0,22878.0,2.952530815630737
+Newschool of Architecture and Design,CA,Bachelor's,Private For-Profit,1.0,68891.0,31000.0,0.619,182.0,52570.0,1.3104622408217614
+Occidental College,CA,Bachelor's,Private Nonprofit,0.4417,75951.0,23000.0,0.8088,1877.0,38263.0,1.984972427671641
+Otis College of Art and Design,CA,Bachelor's,Private Nonprofit,0.8176,58152.0,27000.0,0.663,1223.0,51248.0,1.1347174523883858
+Hope International University,CA,Bachelor's,Private Nonprofit,0.3298,49697.0,23000.0,0.4944,564.0,29310.0,1.6955646537018083
+Pacific Union College,CA,Bachelor's,Private Nonprofit,0.473,70484.0,27500.0,0.5828,805.0,41008.0,1.7187865782286382
+University of the Pacific,CA,Bachelor's,Private Nonprofit,0.7132,78445.0,19500.0,0.6905,3204.0,25447.0,3.082681652061147
+Pepperdine University,CA,Bachelor's,Private Nonprofit,0.6286,82939.0,23510.0,0.8335,3553.0,58098.0,1.4275706564769872
+Pitzer College,CA,Bachelor's,Private Nonprofit,0.2516,69512.0,16750.0,0.8339,1227.0,34191.0,2.033049632944342
+Point Loma Nazarene University,CA,Bachelor's,Private Nonprofit,0.8368,63998.0,22990.0,0.7717,3188.0,38729.0,1.6524568153063597
+Pomona College,CA,Bachelor's,Private Nonprofit,0.0709,77779.0,11782.0,0.932,1666.0,19285.0,4.033134560539279
+University of Redlands,CA,Bachelor's,Private Nonprofit,0.8271,72690.0,26000.0,0.6727,2049.0,30031.0,2.4204988178881823
+San Diego State University,CA,Bachelor's,Public,0.3619,64909.0,15000.0,0.7643,35377.0,15364.0,4.224746159854204
+University of San Diego,CA,Bachelor's,Private Nonprofit,0.5238,86522.0,22940.0,0.8367,5671.0,30365.0,2.8493989790877654
+San Francisco State University,CA,Bachelor's,Public,0.9644,68077.0,15371.0,0.5037,18639.0,12278.0,5.54463267633165
+University of San Francisco,CA,Bachelor's,Private Nonprofit,0.6171,89812.0,23000.0,0.7006,5287.0,41431.0,2.1677487871400642
+William Jessup University,CA,Bachelor's,Private Nonprofit,0.9333,56257.0,23700.0,0.5598,1294.0,28062.0,2.0047395053809423
+San Jose State University,CA,Bachelor's,Public,0.8461,78988.0,15000.0,0.6922,27601.0,13760.0,5.740406976744186
+Santa Clara University,CA,Bachelor's,Private Nonprofit,0.48,109183.0,19162.0,0.8792,6552.0,50062.0,2.1809556150373535
+Scripps College,CA,Bachelor's,Private Nonprofit,0.3829,77539.0,13500.0,0.8254,1113.0,36294.0,2.1364137322973495
+Simpson University,CA,Bachelor's,Private Nonprofit,0.8603,54340.0,18750.0,0.4884,809.0,27817.0,1.9534816838623863
+Saint Mary's College of California,CA,Bachelor's,Private Nonprofit,0.8653,78812.0,23691.0,0.703,1947.0,30378.0,2.5943775100401605
+Sonoma State University,CA,Bachelor's,Public,0.9343,65986.0,16705.0,0.5759,5166.0,12885.0,5.121148622429181
+Vanguard University of Southern California,CA,Bachelor's,Private Nonprofit,0.6244,59541.0,22000.0,0.5677,1933.0,21241.0,2.8031166140953814
+University of Southern California,CA,Bachelor's,Private Nonprofit,0.0981,92498.0,18000.0,0.9183,20443.0,32740.0,2.8252290775809406
+Thomas Aquinas College,CA,Bachelor's,Private Nonprofit,0.8309,55619.0,18000.0,0.843,566.0,26196.0,2.123186746068102
+Walden University,MN,Bachelor's,Private For-Profit,,42810.0,20834.0,,9136.0,33817.0,1.2659313363101399
+Westmont College,CA,Bachelor's,Private Nonprofit,0.7705,64778.0,23250.0,0.7035,1302.0,29053.0,2.2296492616941452
+Whittier College,CA,Bachelor's,Private Nonprofit,0.8079,59492.0,24937.0,0.5996,764.0,25757.0,2.309741041270334
+Woodbury University,CA,Bachelor's,Private Nonprofit,0.8165,65668.0,26960.0,0.6,779.0,33692.0,1.9490680280185206
+Adams State University,CO,Bachelor's,Public,,44372.0,19500.0,0.3942,1250.0,12980.0,3.4184899845916794
+University of Colorado Denver/Anschutz Medical Campus,CO,Bachelor's,Public,0.7468,64270.0,20500.0,0.4615,10519.0,11900.0,5.400840336134454
+University of Colorado Colorado Springs,CO,Bachelor's,Public,0.9735,54659.0,20000.0,0.4693,8697.0,15788.0,3.4620597922472762
+University of Colorado Boulder,CO,Bachelor's,Public,0.7808,69738.0,19500.0,0.7419,31939.0,25346.0,2.751440069438965
+Colorado Christian University,CO,Bachelor's,Private Nonprofit,,50416.0,28312.0,0.6441,5549.0,29500.0,1.7090169491525424
+Colorado College,CO,Bachelor's,Private Nonprofit,0.1847,65222.0,18257.0,0.8766,2014.0,33375.0,1.9542172284644195
+Colorado School of Mines,CO,Bachelor's,Public,0.6069,97335.0,23000.0,0.8171,6155.0,28690.0,3.392645521087487
+Colorado State University-Fort Collins,CO,Bachelor's,Public,0.8854,60543.0,20000.0,0.6651,25538.0,21279.0,2.8451994924573523
+Colorado Technical University-Colorado Springs,CO,Bachelor's,Private For-Profit,,37180.0,29832.0,0.1878,28086.0,16745.0,2.2203642878471186
+University of Denver,CO,Bachelor's,Private Nonprofit,0.7781,71155.0,21844.0,0.756,6025.0,36131.0,1.9693614901331267
+Fort Lewis College,CO,Bachelor's,Public,0.773,46349.0,18389.0,0.3564,3079.0,17296.0,2.6797525439407957
+Colorado Mesa University,CO,Bachelor's,Public,0.8203,45823.0,22000.0,0.4061,8143.0,15103.0,3.0340329735814078
+Metropolitan State University of Denver,CO,Bachelor's,Public,0.988,52093.0,21500.0,0.3154,15002.0,15327.0,3.398773406406994
+Naropa University,CO,Bachelor's,Private Nonprofit,1.0,28720.0,24712.0,0.3667,339.0,29179.0,0.9842695088933823
+University of Northern Colorado,CO,Bachelor's,Public,0.8585,52231.0,20470.0,0.5124,5598.0,17760.0,2.940934684684685
+Regis University,CO,Bachelor's,Private Nonprofit,0.8646,72105.0,25000.0,0.6102,2627.0,18397.0,3.9193890308202426
+Rocky Mountain College of Art and Design,CO,Bachelor's,Private For-Profit,,42958.0,31000.0,0.3176,2050.0,32363.0,1.327380032753453
+Colorado State University Pueblo,CO,Bachelor's,Public,0.949,55563.0,21500.0,0.3973,3042.0,10051.0,5.528106656054124
+Western Colorado University,CO,Bachelor's,Public,0.9971,46833.0,20250.0,0.505,1586.0,16425.0,2.851324200913242
+Albertus Magnus College,CT,Bachelor's,Private Nonprofit,0.5931,60144.0,30964.0,0.5148,991.0,34028.0,1.7674856000940402
+University of Bridgeport,CT,Bachelor's,Private Nonprofit,0.8302,50323.0,25750.0,0.4119,1534.0,27807.0,1.809724170172978
+Central Connecticut State University,CT,Bachelor's,Public,0.7333,58562.0,22300.0,0.4844,7822.0,16857.0,3.474046390223646
+Charter Oak State College,CT,Bachelor's,Public,,64209.0,18683.0,0.6667,1821.0,15815.0,4.06000632311097
+Connecticut College,CT,Bachelor's,Private Nonprofit,0.3704,75001.0,23500.0,0.8205,1937.0,36175.0,2.0732826537664133
+University of Connecticut,CT,Bachelor's,Public,0.5239,73997.0,21500.0,0.8329,19835.0,25097.0,2.948440052595928
+Eastern Connecticut State University,CT,Bachelor's,Public,0.8298,56469.0,24250.0,0.5752,3418.0,21067.0,2.680448094175725
+Fairfield University,CT,Bachelor's,Private Nonprofit,0.3329,88794.0,26000.0,0.843,5373.0,48095.0,1.8462210208961432
+University of Hartford,CT,Bachelor's,Private Nonprofit,0.9575,60823.0,27000.0,0.5438,4146.0,30282.0,2.0085529357374017
+Mitchell College,CT,Bachelor's,Private Nonprofit,0.9466,39115.0,25150.0,0.4218,377.0,30260.0,1.2926305353602114
+University of New Haven,CT,Bachelor's,Private Nonprofit,0.6038,60126.0,27000.0,0.6307,4841.0,34192.0,1.7584815161441272
+Post University,CT,Bachelor's,Private For-Profit,,38696.0,30157.0,0.2493,13603.0,21634.0,1.7886659887214569
+Quinnipiac University,CT,Bachelor's,Private Nonprofit,0.7215,83759.0,26000.0,0.757,6531.0,40675.0,2.0592255685310388
+Sacred Heart University,CT,Bachelor's,Private Nonprofit,0.6536,75059.0,25000.0,0.7346,7087.0,46174.0,1.625568501754234
+University of Saint Joseph,CT,Bachelor's,Private Nonprofit,0.7859,59908.0,27000.0,0.6376,838.0,27989.0,2.140412304834042
+Southern Connecticut State University,CT,Bachelor's,Public,0.9147,55043.0,22250.0,0.4993,6295.0,20857.0,2.639066021000144
+Trinity College,CT,Bachelor's,Private Nonprofit,0.2925,90779.0,23000.0,0.8377,2146.0,34832.0,2.60619545245751
+Wesleyan University,CT,Bachelor's,Private Nonprofit,0.1649,73897.0,17000.0,0.9264,3067.0,30177.0,2.448785498889883
+Western Connecticut State University,CT,Bachelor's,Public,0.8701,59115.0,24147.0,0.5176,3511.0,17604.0,3.3580436264485343
+Yale University,CT,Bachelor's,Private Nonprofit,0.0387,100533.0,12975.0,0.9574,6758.0,23777.0,4.228161668839635
+Delaware State University,DE,Bachelor's,Public,0.4658,49307.0,26000.0,0.391,4398.0,13910.0,3.5447160316319195
+University of Delaware,DE,Bachelor's,Public,0.706,72950.0,24572.0,0.8055,19071.0,17799.0,4.098544862070903
+Goldey-Beacom College,DE,Bachelor's,Private Nonprofit,0.8451,59892.0,18900.0,0.5743,691.0,15554.0,3.8505850585058505
+Wilmington University,DE,Bachelor's,Private Nonprofit,,53844.0,20000.0,0.1982,7906.0,15644.0,3.4418307338276657
+American University,DC,Bachelor's,Private Nonprofit,0.6196,77370.0,22750.0,0.7549,7266.0,41943.0,1.8446463057005937
+The Catholic University of America,DC,Bachelor's,Private Nonprofit,0.8278,73250.0,26000.0,0.7947,3154.0,29561.0,2.477926998410067
+Gallaudet University,DC,Bachelor's,Private Nonprofit,0.5806,43101.0,18000.0,0.4726,812.0,15845.0,2.720164089618176
+George Washington University,DC,Bachelor's,Private Nonprofit,0.4709,90873.0,20449.0,0.8398,11182.0,36586.0,2.4838189471382495
+Georgetown University,DC,Bachelor's,Private Nonprofit,0.1291,103494.0,15500.0,0.9481,7569.0,40815.0,2.5356854097758177
+Howard University,DC,Bachelor's,Private Nonprofit,0.4134,63066.0,24500.0,0.6996,10108.0,50539.0,1.247867983141732
+Trinity Washington University,DC,Bachelor's,Private Nonprofit,0.9952,53804.0,28250.0,0.4929,1414.0,9302.0,5.784132444635563
+Baptist University of Florida,FL,Bachelor's,Private Nonprofit,0.3599,42836.0,23590.0,0.5185,360.0,10372.0,4.1299652911685305
+Barry University,FL,Bachelor's,Private Nonprofit,0.7724,55966.0,26997.0,0.3787,2212.0,22613.0,2.4749480387387788
+Bethune-Cookman University,FL,Bachelor's,Private Nonprofit,0.8824,38518.0,31000.0,0.3052,2732.0,12030.0,3.201828761429759
+Lynn University,FL,Bachelor's,Private Nonprofit,0.7347,49006.0,17940.0,0.5206,2859.0,44089.0,1.1115244165211278
+Albizu University-Miami,FL,Bachelor's,Private Nonprofit,0.7571,41544.0,5500.0,0.4,287.0,19849.0,2.093002166355988
+University of Central Florida,FL,Bachelor's,Public,0.4011,58308.0,18190.0,0.7801,59146.0,10411.0,5.600614734415522
+South University-West Palm Beach,FL,Bachelor's,Private For-Profit,,34421.0,26123.0,0.1818,251.0,20271.0,1.6980415371713284
+Eckerd College,FL,Bachelor's,Private Nonprofit,0.758,51819.0,27000.0,0.6592,1888.0,38071.0,1.3611147592655828
+Embry-Riddle Aeronautical University-Daytona Beach,FL,Bachelor's,Private Nonprofit,0.6481,84131.0,23666.0,0.6655,7860.0,41272.0,2.0384522194223686
+Florida Agricultural and Mechanical University,FL,Bachelor's,Public,0.2056,44349.0,23548.0,0.5335,7582.0,13739.0,3.227964189533445
+Florida Atlantic University,FL,Bachelor's,Public,0.6613,56746.0,17236.0,0.6257,23757.0,8752.0,6.483775137111517
+Flagler College,FL,Bachelor's,Private Nonprofit,0.8076,49483.0,24250.0,0.5598,2391.0,30525.0,1.621064701064701
+Florida College,FL,Bachelor's,Private Nonprofit,0.6966,43445.0,12000.0,0.5404,588.0,23931.0,1.8154276879361497
+AdventHealth University,FL,Bachelor's,Private Nonprofit,,72282.0,24590.0,0.3889,1361.0,30135.0,2.3986062717770036
+Florida Institute of Technology,FL,Bachelor's,Private Nonprofit,0.577,43137.0,27000.0,0.6354,3404.0,35639.0,1.2103874968433457
+Florida International University,FL,Bachelor's,Public,0.5466,60249.0,16500.0,0.7443,39508.0,9288.0,6.486757105943153
+Florida Memorial University,FL,Bachelor's,Private Nonprofit,0.8526,36624.0,30063.0,0.311,1183.0,23238.0,1.576039246062484
+Florida Southern College,FL,Bachelor's,Private Nonprofit,0.6442,55294.0,25000.0,0.7055,2656.0,28551.0,1.936674722426535
+Florida State University,FL,Bachelor's,Public,0.2422,61675.0,18000.0,0.8561,32212.0,11297.0,5.459414003717801
+University of Florida,FL,Bachelor's,Public,0.242,71588.0,15000.0,0.9112,35629.0,6541.0,10.94450389848647
+Full Sail University,FL,Bachelor's,Private For-Profit,,38219.0,27000.0,0.4433,25777.0,38875.0,0.9831254019292605
+Jacksonville University,FL,Bachelor's,Private Nonprofit,0.5694,68010.0,22000.0,0.5065,2930.0,25180.0,2.7009531374106435
+Luther Rice College & Seminary,GA,Bachelor's,Private Nonprofit,0.9167,47003.0,34153.0,,165.0,27883.0,1.6857224832335114
+University of Miami,FL,Bachelor's,Private Nonprofit,0.189,75328.0,17500.0,0.8368,12913.0,37244.0,2.022553968424444
+University of North Florida,FL,Bachelor's,Public,0.5324,56343.0,15531.0,0.6921,13359.0,10154.0,5.54884774473114
+Nova Southeastern University,FL,Bachelor's,Private Nonprofit,0.7321,59209.0,24250.0,0.6334,7240.0,30371.0,1.9495242171808633
+Palm Beach Atlantic University,FL,Bachelor's,Private Nonprofit,0.8199,49232.0,22500.0,0.5534,2603.0,28354.0,1.736333497919165
+Ringling College of Art and Design,FL,Bachelor's,Private Nonprofit,0.6965,43325.0,27000.0,0.7207,1662.0,57742.0,0.7503203907034741
+Rollins College,FL,Bachelor's,Private Nonprofit,0.4754,58295.0,25500.0,0.7505,2631.0,34732.0,1.6784233559829551
+Saint Leo University,FL,Bachelor's,Private Nonprofit,0.784,48364.0,25278.0,0.45,6721.0,21293.0,2.271356783919598
+University of South Florida,FL,Bachelor's,Public,0.4319,57743.0,17988.0,0.7676,37207.0,9812.0,5.884936812066857
+St. Thomas University,FL,Bachelor's,Private Nonprofit,0.9791,54272.0,19125.0,0.4806,2214.0,26312.0,2.062633019154758
+Stetson University,FL,Bachelor's,Private Nonprofit,0.716,51642.0,23250.0,0.6229,2297.0,19372.0,2.6658063183976872
+Southeastern University,FL,Bachelor's,Private Nonprofit,0.5298,46744.0,21500.0,0.4255,4813.0,31942.0,1.4634024168805961
+The University of Tampa,FL,Bachelor's,Private Nonprofit,0.4034,59436.0,24211.0,0.637,10572.0,36211.0,1.6413796912540388
+Trinity Baptist College,FL,Bachelor's,Private Nonprofit,0.5328,37275.0,24250.0,0.3418,386.0,20011.0,1.862725500974464
+Trinity College of Florida,FL,Bachelor's,Private Nonprofit,0.9189,32465.0,23250.0,0.0,148.0,20297.0,1.5994974626792138
+Warner University,FL,Bachelor's,Private Nonprofit,0.4281,46086.0,22250.0,0.4213,756.0,19748.0,2.333704678954831
+Webber International University,FL,Bachelor's,Private Nonprofit,0.694,45606.0,25250.0,0.2796,813.0,29529.0,1.5444478309458498
+University of West Florida,FL,Bachelor's,Public,0.5824,49137.0,16624.0,0.588,9330.0,9364.0,5.247436992738146
+Abraham Baldwin Agricultural College,GA,Bachelor's,Public,0.7572,34996.0,16750.0,0.3615,3208.0,6842.0,5.114878690441391
+Agnes Scott College,GA,Bachelor's,Private Nonprofit,0.6215,56274.0,26749.0,0.7068,836.0,24754.0,2.2733295628989256
+Albany State University,GA,Bachelor's,Public,,40674.0,25024.0,0.3105,5956.0,11898.0,3.4185577407967727
+Clark Atlanta University,GA,Bachelor's,Private Nonprofit,0.6422,42712.0,27000.0,0.4902,3603.0,37702.0,1.132884197124821
+Berry College,GA,Bachelor's,Private Nonprofit,0.64,53800.0,23250.0,0.6949,2245.0,22320.0,2.410394265232975
+Brenau University,GA,Bachelor's,Private Nonprofit,0.8778,54003.0,27000.0,0.3291,1029.0,18924.0,2.8536778693722256
+Brewton-Parker College,GA,Bachelor's,Private Nonprofit,0.9649,42009.0,24990.0,0.2103,774.0,26054.0,1.6123819758962155
+College of Coastal Georgia,GA,Bachelor's,Public,0.9813,39318.0,15039.0,0.2559,2979.0,15261.0,2.5763711421269906
+Clayton  State University,GA,Bachelor's,Public,0.6845,49179.0,25706.0,0.3986,4348.0,8365.0,5.87913927077107
+Columbus State University,GA,Bachelor's,Public,0.9912,44544.0,26000.0,0.4176,5625.0,13115.0,3.3964163171940527
+Covenant College,GA,Bachelor's,Private Nonprofit,0.8651,50412.0,22500.0,0.7149,939.0,26265.0,1.9193603655054254
+Dalton State College,GA,Bachelor's,Public,,40251.0,12937.0,0.2531,4553.0,5012.0,8.030925778132483
+South University-Savannah,GA,Bachelor's,Private For-Profit,,34421.0,26123.0,0.0909,270.0,28743.0,1.1975437497825558
+Emmanuel University,GA,Bachelor's,Private Nonprofit,0.74,38208.0,24325.0,0.4228,775.0,20925.0,1.8259498207885305
+Emory University,GA,Bachelor's,Private Nonprofit,0.1065,80137.0,18250.0,0.9109,7298.0,22585.0,3.5482399822891297
+Fort Valley State University,GA,Bachelor's,Public,0.6587,36666.0,31000.0,0.4111,2684.0,10338.0,3.546720835751596
+Georgia Institute of Technology-Main Campus,GA,Bachelor's,Public,0.1407,102772.0,21672.0,0.9402,18785.0,12116.0,8.482337405084186
+Georgia Southwestern State University,GA,Bachelor's,Public,0.7517,48757.0,18851.0,0.4064,2424.0,12019.0,4.056660287877527
+Georgia College & State University,GA,Bachelor's,Public,0.7823,58140.0,22250.0,0.6361,5947.0,20686.0,2.810596538721841
+Georgia Southern University,GA,Bachelor's,Public,0.8789,53236.0,23250.0,0.549,21790.0,15267.0,3.4869981004781554
+Georgia State University,GA,Bachelor's,Public,0.5544,47384.0,20903.0,0.5306,26623.0,15931.0,2.9743267842571086
+University of Georgia,GA,Bachelor's,Public,0.377,68726.0,18500.0,0.8969,32137.0,13936.0,4.93154420206659
+LaGrange College,GA,Bachelor's,Private Nonprofit,0.6209,51745.0,25730.0,0.4692,636.0,20875.0,2.478802395209581
+Life University,GA,Bachelor's,Private Nonprofit,0.9303,47397.0,16666.0,0.3793,893.0,29791.0,1.5909838541841497
+Herzing University-Atlanta,GA,Bachelor's,Private Nonprofit,0.9375,36909.0,21500.0,0.1395,387.0,21679.0,1.7025231791134277
+Mercer University,GA,Bachelor's,Private Nonprofit,0.6889,58354.0,24199.0,0.6962,4500.0,23847.0,2.447016396192393
+Morehouse College,GA,Bachelor's,Private Nonprofit,0.4396,52889.0,25000.0,0.5944,2844.0,39013.0,1.3556763130238638
+Oglethorpe University,GA,Bachelor's,Private Nonprofit,0.8845,55232.0,25000.0,0.541,1352.0,19509.0,2.831103593213389
+Piedmont University,GA,Bachelor's,Private Nonprofit,0.9328,49130.0,25000.0,0.4741,1117.0,20599.0,2.3850672362736054
+Reinhardt University,GA,Bachelor's,Private Nonprofit,0.6154,46541.0,23900.0,0.4357,1066.0,24425.0,1.90546571136131
+Savannah College of Art and Design,GA,Bachelor's,Private Nonprofit,0.8298,45954.0,25148.0,0.6941,15243.0,49430.0,0.9296783329961562
+Savannah State University,GA,Bachelor's,Public,,37981.0,28000.0,0.2804,2833.0,8172.0,4.647699461576114
+Shorter University,GA,Bachelor's,Private Nonprofit,0.9646,44604.0,25000.0,0.3769,1028.0,16646.0,2.6795626576955427
+Thomas University,GA,Bachelor's,Private Nonprofit,0.383,49716.0,21198.0,0.2754,998.0,18499.0,2.6874966214389966
+Toccoa Falls College,GA,Bachelor's,Private Nonprofit,0.6596,36630.0,22250.0,0.4366,875.0,21642.0,1.6925422789021347
+Truett McConnell University,GA,Bachelor's,Private Nonprofit,0.7826,46700.0,23439.0,0.3781,744.0,22227.0,2.1010482746209567
+Valdosta State University,GA,Bachelor's,Public,0.7229,49361.0,24779.0,0.4236,6622.0,10945.0,4.509913202375514
+Wesleyan College,GA,Bachelor's,Private Nonprofit,0.591,44317.0,24094.0,0.4452,400.0,12724.0,3.482945614586608
+University of West Georgia,GA,Bachelor's,Public,0.5161,49587.0,23970.0,0.4349,7520.0,12786.0,3.8782261848897233
+Young Harris College,GA,Bachelor's,Private Nonprofit,0.6264,47195.0,27000.0,0.4175,755.0,22034.0,2.1419170373059817
+Chaminade University of Honolulu,HI,Bachelor's,Private Nonprofit,0.9143,52343.0,23250.0,0.554,1672.0,28856.0,1.8139381757693374
+University of Hawaii at Hilo,HI,Bachelor's,Public,0.6063,47856.0,20500.0,0.4837,2160.0,11856.0,4.036437246963563
+University of Hawaii at Manoa,HI,Bachelor's,Public,0.866,57624.0,18500.0,0.6429,15029.0,15664.0,3.6787538304392235
+Hawaii Pacific University,HI,Bachelor's,Private Nonprofit,0.8587,59593.0,22000.0,0.3489,2392.0,29657.0,2.0094075597666654
+University of Hawaii-West Oahu,HI,Bachelor's,Public,0.9534,52075.0,14500.0,0.4955,2519.0,10327.0,5.042606758981311
+Boise State University,ID,Bachelor's,Public,0.8721,51658.0,20500.0,0.602,17674.0,21610.0,2.3904673762147155
+Idaho State University,ID,Bachelor's,Public,,45608.0,20039.0,0.3939,7583.0,12193.0,3.7405068481915853
+University of Idaho,ID,Bachelor's,Public,0.7553,54670.0,21982.0,0.5728,7747.0,14831.0,3.6861978288719572
+The College of Idaho,ID,Bachelor's,Private Nonprofit,0.491,48473.0,24500.0,0.6254,1041.0,19481.0,2.4882192905908322
+Lewis-Clark State College,ID,Bachelor's,Public,0.8769,46001.0,18500.0,0.4017,2385.0,15635.0,2.9421810041573395
+Northwest Nazarene University,ID,Bachelor's,Private Nonprofit,0.6474,51719.0,23750.0,0.7076,1024.0,29580.0,1.7484448951994591
+School of the Art Institute of Chicago,IL,Bachelor's,Private Nonprofit,0.7747,40151.0,27000.0,0.6699,2805.0,49790.0,0.806406909017875
+Augustana College,IL,Bachelor's,Private Nonprofit,0.6268,62971.0,27000.0,0.7286,2490.0,22736.0,2.769660450387051
+Aurora University,IL,Bachelor's,Private Nonprofit,0.8085,58709.0,20318.0,0.6032,3974.0,18838.0,3.11651980040344
+Blackburn College,IL,Bachelor's,Private Nonprofit,0.6319,46802.0,24242.0,0.5749,471.0,18460.0,2.5353196099674973
+Bradley University,IL,Bachelor's,Private Nonprofit,0.7676,66852.0,27000.0,0.7617,3574.0,22719.0,2.9425590915093096
+Chicago State University,IL,Bachelor's,Public,0.4326,42778.0,30625.0,0.1549,1384.0,12335.0,3.468017835427645
+University of Chicago,IL,Bachelor's,Private Nonprofit,0.0448,91885.0,15000.0,0.9585,7569.0,14860.0,6.183378196500673
+Columbia College Chicago,IL,Bachelor's,Private Nonprofit,0.8946,42195.0,25000.0,0.5155,5368.0,26598.0,1.5863974734942476
+Concordia University-Chicago,IL,Bachelor's,Private Nonprofit,0.9279,54089.0,23000.0,0.3646,1323.0,18436.0,2.933879366456932
+DePaul University,IL,Bachelor's,Private Nonprofit,0.7589,68751.0,23168.0,0.678,14090.0,30902.0,2.2248074558281017
+East-West University,IL,Bachelor's,Private Nonprofit,,29963.0,26986.0,0.1556,468.0,21697.0,1.3809743282481448
+Eastern Illinois University,IL,Bachelor's,Public,0.6535,51989.0,21500.0,0.4736,4188.0,12786.0,4.066087908650086
+Elmhurst University,IL,Bachelor's,Private Nonprofit,0.7364,61462.0,20489.0,0.7,3006.0,24185.0,2.541327268968369
+Eureka College,IL,Bachelor's,Private Nonprofit,0.8499,51641.0,23250.0,0.4161,522.0,17349.0,2.9765980748169922
+Governors State University,IL,Bachelor's,Public,0.4827,58169.0,18618.0,0.2211,2556.0,12329.0,4.7180631032524945
+Greenville University,IL,Bachelor's,Private Nonprofit,0.975,46827.0,23875.0,0.3982,955.0,19533.0,2.3973275994470895
+Hebrew Theological College,IL,Bachelor's,Private Nonprofit,0.5714,33291.0,14000.0,0.5,90.0,26861.0,1.239380514500577
+University of Illinois Chicago,IL,Bachelor's,Public,0.7735,68740.0,16704.0,0.6162,22170.0,10974.0,6.263896482595225
+Benedictine University,IL,Bachelor's,Private Nonprofit,0.9523,63446.0,22500.0,0.5033,1942.0,22313.0,2.8434544884148254
+University of Illinois Urbana-Champaign,IL,Bachelor's,Public,0.4237,81054.0,19500.0,0.8513,36258.0,14355.0,5.646394984326019
+Illinois Wesleyan University,IL,Bachelor's,Private Nonprofit,0.3931,70871.0,27000.0,0.747,1582.0,28199.0,2.5132451505372533
+Illinois College,IL,Bachelor's,Private Nonprofit,0.7819,52575.0,25565.0,0.6382,930.0,18298.0,2.873264837687179
+Illinois Institute of Technology,IL,Bachelor's,Private Nonprofit,0.5493,82592.0,25000.0,0.7521,2833.0,18425.0,4.482605156037992
+Illinois State University,IL,Bachelor's,Public,0.8815,62117.0,20482.0,0.6454,19057.0,19398.0,3.2022373440560883
+Judson University,IL,Bachelor's,Private Nonprofit,0.4759,56313.0,25000.0,0.5987,708.0,18558.0,3.03443258971872
+Knox College,IL,Bachelor's,Private Nonprofit,0.7079,54820.0,27000.0,0.6773,1127.0,24595.0,2.2289083146981095
+Lake Forest College,IL,Bachelor's,Private Nonprofit,0.5681,61825.0,26158.0,0.7778,1813.0,28673.0,2.1562096746067727
+Lewis University,IL,Bachelor's,Private Nonprofit,0.7129,66099.0,21500.0,0.6661,4015.0,17028.0,3.881782945736434
+Loyola University Chicago,IL,Bachelor's,Private Nonprofit,0.816,71530.0,24157.0,0.7304,11737.0,36079.0,1.9825937525984645
+McKendree University,IL,Bachelor's,Private Nonprofit,0.7172,58572.0,23250.0,0.5333,1752.0,24717.0,2.369705061293846
+Methodist College,IL,Bachelor's,Private Nonprofit,0.3889,69800.0,31250.0,0.2,245.0,41787.0,1.670375954244143
+Millikin University,IL,Bachelor's,Private Nonprofit,0.6668,51262.0,27000.0,0.5494,1382.0,21989.0,2.331256537359589
+Monmouth College,IL,Bachelor's,Private Nonprofit,0.9093,51110.0,27000.0,0.6461,702.0,17133.0,2.983131967548007
+Moody Bible Institute,IL,Bachelor's,Private Nonprofit,0.8269,45399.0,18149.0,0.6233,1510.0,22221.0,2.043067368705279
+National Louis University,IL,Bachelor's,Private Nonprofit,0.9505,45799.0,19750.0,0.3014,4406.0,12641.0,3.623051973736255
+North Central College,IL,Bachelor's,Private Nonprofit,0.7733,60123.0,24500.0,0.64,2428.0,21044.0,2.8570138756890326
+North Park University,IL,Bachelor's,Private Nonprofit,0.6851,59572.0,25500.0,0.5772,1818.0,16948.0,3.5149870191173
+Northern Illinois University,IL,Bachelor's,Public,0.6979,57808.0,22162.0,0.4866,11301.0,13391.0,4.316929280860279
+Northwestern University,IL,Bachelor's,Private Nonprofit,0.0769,89363.0,15000.0,0.9513,9201.0,29167.0,3.063839270408338
+Northeastern Illinois University,IL,Bachelor's,Public,0.746,52234.0,14600.0,0.2165,3982.0,14109.0,3.7021759160819334
+Olivet Nazarene University,IL,Bachelor's,Private Nonprofit,0.5586,53213.0,25000.0,0.6084,2603.0,20729.0,2.567079936321096
+Quincy University,IL,Bachelor's,Private Nonprofit,0.5093,50369.0,24000.0,0.4504,1010.0,20359.0,2.4740409646839234
+Rockford University,IL,Bachelor's,Private Nonprofit,0.9291,54794.0,22274.0,0.472,972.0,22436.0,2.442235692636834
+Roosevelt University,IL,Bachelor's,Private Nonprofit,0.9716,48712.0,22000.0,0.3514,2849.0,20194.0,2.412201644052689
+Dominican University,IL,Bachelor's,Private Nonprofit,0.9032,60327.0,24411.0,0.5526,2561.0,11745.0,5.13639846743295
+University of St Francis,IL,Bachelor's,Private Nonprofit,0.6529,63926.0,21079.0,0.6682,1223.0,13006.0,4.915116100261418
+Saint Xavier University,IL,Bachelor's,Private Nonprofit,0.843,58656.0,22223.0,0.5661,3096.0,10970.0,5.346946216955333
+University of Illinois Springfield,IL,Bachelor's,Public,0.8588,57103.0,19128.0,0.5321,2263.0,9833.0,5.807281602766196
+Southern Illinois University-Carbondale,IL,Bachelor's,Public,0.8688,53390.0,21543.0,0.6241,8494.0,13297.0,4.015191396555614
+Southern Illinois University Edwardsville,IL,Bachelor's,Public,0.975,56346.0,20500.0,0.5697,8750.0,14889.0,3.7844045939955673
+Trinity Christian College,IL,Bachelor's,Private Nonprofit,0.8492,55700.0,25009.0,0.5752,820.0,19125.0,2.9124183006535946
+Trinity International University-Illinois,IL,Bachelor's,Private Nonprofit,1.0,46989.0,26082.0,0.461,55.0,2835.0,16.574603174603176
+VanderCook College of Music,IL,Bachelor's,Private Nonprofit,0.8947,47863.0,27000.0,0.6667,76.0,19780.0,2.4197674418604653
+Western Illinois University,IL,Bachelor's,Public,0.7118,54163.0,25251.0,0.4522,4410.0,12937.0,4.186673881116178
+Wheaton College,IL,Bachelor's,Private Nonprofit,0.874,63756.0,23250.0,0.8475,2121.0,26975.0,2.363521779425394
+Anderson University,IN,Bachelor's,Private Nonprofit,0.7934,48899.0,27000.0,0.5379,1057.0,25021.0,1.9543183725670437
+Ball State University,IN,Bachelor's,Public,0.855,51833.0,23250.0,0.6234,13988.0,14940.0,3.4694109772423025
+Bethel University,IN,Bachelor's,Private Nonprofit,0.9766,48860.0,25000.0,0.5322,1008.0,18610.0,2.6254701773240194
+Butler University,IN,Bachelor's,Private Nonprofit,0.8508,77235.0,26000.0,0.8038,4317.0,36041.0,2.142976055048417
+Calumet College of Saint Joseph,IN,Bachelor's,Private Nonprofit,,46945.0,21534.0,0.2286,529.0,22451.0,2.0909981738007217
+DePauw University,IN,Bachelor's,Private Nonprofit,0.5719,70527.0,27000.0,0.7469,1905.0,22264.0,3.1677596119295726
+Earlham College,IN,Bachelor's,Private Nonprofit,0.7311,50797.0,23488.0,0.69,670.0,24714.0,2.0553937039734564
+University of Evansville,IN,Bachelor's,Private Nonprofit,0.776,53770.0,24606.0,0.6446,1539.0,18499.0,2.9066436023568842
+Franklin College,IN,Bachelor's,Private Nonprofit,0.698,55376.0,27000.0,0.603,900.0,22855.0,2.422927149420258
+Goshen College,IN,Bachelor's,Private Nonprofit,0.8407,51943.0,22974.0,0.65,773.0,14493.0,3.584006071896778
+Grace College and Theological Seminary,IN,Bachelor's,Private Nonprofit,0.8215,45411.0,19500.0,0.6877,1464.0,19932.0,2.278296207104154
+Hanover College,IN,Bachelor's,Private Nonprofit,0.837,53957.0,25250.0,0.6713,1031.0,21829.0,2.4718035640661506
+Holy Cross College,IN,Bachelor's,Private Nonprofit,0.7518,50416.0,24000.0,0.7289,639.0,26728.0,1.886261598323855
+Huntington University,IN,Bachelor's,Private Nonprofit,0.7564,46672.0,25576.0,0.636,1082.0,19310.0,2.4169860176074573
+Purdue University Fort Wayne,IN,Bachelor's,Public,0.8389,45872.0,21500.0,0.3627,5484.0,13171.0,3.482803128084428
+Indiana University-Indianapolis,IN,Bachelor's,Public,0.7637,55198.0,20000.0,0.5445,13830.0,11668.0,4.7307164895440525
+University of Indianapolis,IN,Bachelor's,Private Nonprofit,0.665,53610.0,26864.0,0.5582,3005.0,21602.0,2.481714656050366
+Indiana Institute of Technology,IN,Bachelor's,Private Nonprofit,0.7039,47327.0,26391.0,0.4779,1441.0,23206.0,2.0394294578988195
+Indiana State University,IN,Bachelor's,Public,0.8077,48387.0,24000.0,0.4288,6188.0,10873.0,4.450197737514945
+Indiana University-Kokomo,IN,Bachelor's,Public,0.8648,49917.0,16961.0,0.4561,2352.0,3968.0,12.579889112903226
+Indiana University-South Bend,IN,Bachelor's,Public,0.8384,44947.0,21355.0,0.4009,3933.0,8653.0,5.194383450826303
+Indiana University-Bloomington,IN,Bachelor's,Public,0.7821,63742.0,19509.0,0.8021,37806.0,16264.0,3.9192080668962124
+Indiana University-Northwest,IN,Bachelor's,Public,0.7339,43361.0,21710.0,0.3738,2661.0,5130.0,8.452436647173489
+Indiana University-Southeast,IN,Bachelor's,Public,0.8446,47596.0,19684.0,0.3919,3170.0,7888.0,6.033975659229209
+Indiana University-East,IN,Bachelor's,Public,0.6722,47156.0,18000.0,0.3958,2589.0,8134.0,5.797393656257684
+Manchester University,IN,Bachelor's,Private Nonprofit,0.7106,51504.0,26854.0,0.4608,936.0,18805.0,2.738846051582026
+Marian University,IN,Bachelor's,Private Nonprofit,0.9546,58759.0,27000.0,0.6722,2266.0,24018.0,2.44645682404863
+Indiana Wesleyan University-Marion,IN,Bachelor's,Private Nonprofit,0.8894,59986.0,24250.0,0.6671,1974.0,22866.0,2.6233709437592934
+Martin University,IN,Bachelor's,Private Nonprofit,,22544.0,42002.0,0.0,150.0,18114.0,1.24456221706967
+University of Notre Dame,IN,Bachelor's,Private Nonprofit,0.1127,99980.0,19000.0,0.9517,8818.0,26780.0,3.7333831217326363
+Oakland City University,IN,Bachelor's,Private Nonprofit,0.8251,43283.0,16758.0,0.6552,499.0,15210.0,2.8456936226166993
+Rose-Hulman Institute of Technology,IN,Bachelor's,Private Nonprofit,0.7686,101253.0,25000.0,0.7816,2309.0,42513.0,2.3816950109378308
+University of Saint Francis-Fort Wayne,IN,Bachelor's,Private Nonprofit,0.9597,55362.0,25976.0,0.5497,1567.0,18196.0,3.042536821279402
+Saint Mary-of-the-Woods College,IN,Bachelor's,Private Nonprofit,0.7239,43845.0,19512.0,0.4663,853.0,31872.0,1.3756588855421688
+Saint Mary's College,IN,Bachelor's,Private Nonprofit,0.7597,59354.0,27000.0,0.6933,1458.0,25292.0,2.346749960461806
+Taylor University,IN,Bachelor's,Private Nonprofit,0.7353,52198.0,20500.0,0.7381,2025.0,24865.0,2.099255982304444
+Trine University,IN,Bachelor's,Private Nonprofit,0.8548,57165.0,25000.0,0.6438,2324.0,25355.0,2.2545848944981266
+Valparaiso University,IN,Bachelor's,Private Nonprofit,0.8943,63191.0,26942.0,0.7037,2083.0,18578.0,3.401388739369146
+Wabash College,IN,Bachelor's,Private Nonprofit,0.633,69952.0,27000.0,0.7701,866.0,24336.0,2.874424720578567
+Briar Cliff University,IA,Bachelor's,Private Nonprofit,,54475.0,23250.0,0.4751,624.0,23907.0,2.2786213242983226
+Buena Vista University,IA,Bachelor's,Private Nonprofit,0.7761,49156.0,25000.0,0.6169,1366.0,18846.0,2.6082988432558634
+Central College,IA,Bachelor's,Private Nonprofit,0.8617,54317.0,26984.0,0.6619,1070.0,23377.0,2.323523121016384
+Clarke University,IA,Bachelor's,Private Nonprofit,0.7183,55396.0,26717.0,0.5612,742.0,24479.0,2.263000939580865
+Coe College,IA,Bachelor's,Private Nonprofit,0.6404,57125.0,27000.0,0.659,1164.0,18745.0,3.0474793278207524
+Cornell College,IA,Bachelor's,Private Nonprofit,0.799,53460.0,27000.0,0.6182,1086.0,23634.0,2.261995430312262
+Dordt University,IA,Bachelor's,Private Nonprofit,0.6847,52559.0,21500.0,0.7014,1597.0,25807.0,2.0366179718680977
+Drake University,IA,Bachelor's,Private Nonprofit,0.6385,71901.0,23000.0,0.7403,2543.0,29127.0,2.4685343495725616
+University of Dubuque,IA,Bachelor's,Private Nonprofit,0.8863,51190.0,25750.0,0.4008,1440.0,23386.0,2.1889164457367656
+Faith Baptist Bible College and Theological Seminary,IA,Bachelor's,Private Nonprofit,0.6752,40650.0,12971.0,0.6753,405.0,16282.0,2.4966220366048395
+Graceland University-Lamoni,IA,Bachelor's,Private Nonprofit,0.8083,47361.0,21212.0,0.4195,798.0,18504.0,2.5595006485084304
+Grand View University,IA,Bachelor's,Private Nonprofit,0.9909,52824.0,22500.0,0.5399,1486.0,21774.0,2.426012675668228
+Grinnell College,IA,Bachelor's,Private Nonprofit,0.1451,62830.0,17500.0,0.8812,1729.0,17648.0,3.5601767905711696
+Iowa State University,IA,Bachelor's,Public,0.8866,63386.0,22869.0,0.7532,25367.0,18589.0,3.4098660498144064
+University of Iowa,IA,Bachelor's,Public,0.8362,64762.0,22500.0,0.7463,22264.0,22531.0,2.874350894323377
+Loras College,IA,Bachelor's,Private Nonprofit,0.9986,58289.0,26000.0,0.676,1083.0,20716.0,2.8137188646456845
+Luther College,IA,Bachelor's,Private Nonprofit,0.7154,59850.0,27000.0,0.7112,1379.0,23097.0,2.591245616313807
+Maharishi International University,IA,Bachelor's,Private Nonprofit,0.957,27981.0,24781.0,0.5,922.0,14956.0,1.870887937951324
+Mercy College of Health Sciences,IA,Bachelor's,Private Nonprofit,0.9971,62234.0,14745.0,0.6552,867.0,26924.0,2.3114693210518498
+Morningside University,IA,Bachelor's,Private Nonprofit,0.7104,55494.0,26028.0,0.5014,1163.0,31320.0,1.7718390804597701
+Mount Mercy University,IA,Bachelor's,Private Nonprofit,0.8252,60787.0,23699.0,0.5774,1107.0,20168.0,3.0140321301071005
+Ashford University,CA,Bachelor's,Private For-Profit,,35404.0,31250.0,0.1068,20152.0,31266.0,1.1323482377022964
+University of Northern Iowa,IA,Bachelor's,Public,0.9274,55177.0,19691.0,0.6792,7529.0,15901.0,3.4700333312370293
+Northwestern College,IA,Bachelor's,Private Nonprofit,0.8036,49802.0,23249.0,0.6605,1175.0,25907.0,1.92233759215656
+Saint Ambrose University,IA,Bachelor's,Private Nonprofit,0.7733,59531.0,25000.0,0.6103,1916.0,24691.0,2.4110404600866713
+Simpson College,IA,Bachelor's,Private Nonprofit,0.8622,59274.0,26000.0,0.6333,1227.0,21936.0,2.7021334792122538
+Upper Iowa University,IA,Bachelor's,Private Nonprofit,0.9646,52766.0,25000.0,0.3389,1994.0,20942.0,2.519625632699838
+Waldorf University,IA,Bachelor's,Private For-Profit,0.7698,51165.0,18752.0,0.2114,1827.0,19693.0,2.5981313156959325
+Wartburg College,IA,Bachelor's,Private Nonprofit,0.7584,56201.0,27000.0,0.643,1452.0,32908.0,1.7078218062477208
+William Penn University,IA,Bachelor's,Private Nonprofit,0.5188,48936.0,22415.0,0.3262,1301.0,22601.0,2.1652139285872307
+Baker University,KS,Bachelor's,Private Nonprofit,0.9419,63855.0,25000.0,0.5779,1100.0,25301.0,2.5238132880123314
+Benedictine College,KS,Bachelor's,Private Nonprofit,0.9812,53175.0,24599.0,0.6158,2272.0,27891.0,1.9065289878455416
+Bethany College,KS,Bachelor's,Private Nonprofit,0.56,49694.0,23250.0,0.3574,569.0,27686.0,1.794914397168244
+Bethel College-North Newton,KS,Bachelor's,Private Nonprofit,0.935,49898.0,24000.0,0.4112,504.0,32917.0,1.5158732569796762
+Central Christian College of Kansas,KS,Bachelor's,Private Nonprofit,0.5271,44468.0,27000.0,0.2697,380.0,11404.0,3.899333567169414
+Emporia State University,KS,Bachelor's,Public,0.9771,47601.0,19500.0,0.561,2239.0,16261.0,2.92731074349671
+Fort Hays State University,KS,Bachelor's,Public,0.9026,48928.0,21000.0,0.477,9733.0,12569.0,3.8927520089108123
+Barclay College,KS,Bachelor's,Private Nonprofit,0.5098,36355.0,27000.0,0.3226,168.0,29290.0,1.2412086036189827
+Friends University,KS,Bachelor's,Private Nonprofit,0.5522,52113.0,25000.0,0.4335,1048.0,27715.0,1.8803175175897529
+University of Kansas,KS,Bachelor's,Public,0.9348,61945.0,21000.0,0.6881,21217.0,18059.0,3.430145633756022
+Newman University,KS,Bachelor's,Private Nonprofit,0.7398,55041.0,20801.0,0.5281,851.0,19971.0,2.7560462670872767
+Kansas State University,KS,Bachelor's,Public,0.8169,57262.0,21250.0,0.7108,15142.0,19406.0,2.95073688549933
+Kansas Wesleyan University,KS,Bachelor's,Private Nonprofit,0.719,51152.0,23250.0,0.4863,956.0,22671.0,2.256274535750518
+Manhattan Christian College,KS,Bachelor's,Private Nonprofit,1.0,48860.0,24250.0,0.4429,146.0,24213.0,2.0179242555651924
+McPherson College,KS,Bachelor's,Private Nonprofit,0.7676,52084.0,25242.0,0.3392,872.0,26441.0,1.9698195983510458
+MidAmerica Nazarene University,KS,Bachelor's,Private Nonprofit,0.788,62972.0,15000.0,0.5361,983.0,32165.0,1.9577801958650707
+Ottawa University-Ottawa,KS,Bachelor's,Private Nonprofit,0.8296,55552.0,21500.0,0.279,870.0,27963.0,1.986625183277903
+University of Saint Mary,KS,Bachelor's,Private Nonprofit,0.8663,59483.0,22018.0,0.4776,925.0,22519.0,2.6414583240818863
+Southwestern College,KS,Bachelor's,Private Nonprofit,0.7555,55646.0,25000.0,0.3568,924.0,29824.0,1.8658127682403434
+Sterling College,KS,Bachelor's,Private Nonprofit,0.4817,45846.0,24625.0,0.4129,538.0,22371.0,2.0493496043985515
+Tabor College,KS,Bachelor's,Private Nonprofit,0.6458,54058.0,23887.0,0.3374,494.0,20205.0,2.6754763672358326
+Washburn University,KS,Bachelor's,Public,,49774.0,18127.0,0.5296,4562.0,15280.0,3.2574607329842933
+Wichita State University,KS,Bachelor's,Public,0.9395,51532.0,20500.0,0.5103,10780.0,13194.0,3.905714718811581
+Alice Lloyd College,KY,Bachelor's,Private Nonprofit,0.7523,40573.0,19599.0,0.3892,558.0,18600.0,2.181344086021505
+Asbury University,KY,Bachelor's,Private Nonprofit,0.634,42368.0,24028.0,0.6498,1420.0,21401.0,1.9797205738049624
+Bellarmine University,KY,Bachelor's,Private Nonprofit,0.8611,62069.0,25000.0,0.6436,2161.0,21499.0,2.8870645146285874
+Berea College,KY,Bachelor's,Private Nonprofit,0.1934,43150.0,3591.0,0.5822,1513.0,6106.0,7.066819521781854
+Brescia University,KY,Bachelor's,Private Nonprofit,0.3524,45500.0,29430.0,0.5371,545.0,8709.0,5.224480422551384
+Campbellsville University,KY,Bachelor's,Private Nonprofit,0.7974,41583.0,17156.0,0.4201,2840.0,19341.0,2.149992244454785
+Centre College,KY,Bachelor's,Private Nonprofit,0.5436,66240.0,27000.0,0.8067,1400.0,20781.0,3.187527067994803
+Galen College of Nursing-Louisville,KY,Bachelor's,Private For-Profit,,61480.0,24166.0,0.6146,4801.0,18540.0,3.3160733549083066
+University of the Cumberlands,KY,Bachelor's,Private Nonprofit,0.9881,45036.0,14911.0,0.5043,6941.0,14107.0,3.1924576451407103
+Eastern Kentucky University,KY,Bachelor's,Public,0.7761,45795.0,22500.0,0.5004,12318.0,11040.0,4.148097826086956
+Georgetown College,KY,Bachelor's,Private Nonprofit,0.9106,52074.0,25200.0,0.4885,1097.0,14095.0,3.6945015963107486
+Kentucky State University,KY,Bachelor's,Public,0.9608,36382.0,25938.0,0.319,1309.0,8040.0,4.525124378109453
+Kentucky Wesleyan College,KY,Bachelor's,Private Nonprofit,0.716,46747.0,23250.0,0.468,842.0,17131.0,2.7287957503940223
+University of Kentucky,KY,Bachelor's,Public,0.9294,59025.0,22500.0,0.7142,24763.0,18851.0,3.1311336268632965
+Kentucky Christian University,KY,Bachelor's,Private Nonprofit,0.6091,42375.0,22250.0,0.3667,429.0,24038.0,1.762833846409851
+Lindsey Wilson College,KY,Bachelor's,Private Nonprofit,,41129.0,16784.0,0.4406,1585.0,15070.0,2.729197080291971
+University of Louisville,KY,Bachelor's,Public,0.7941,53899.0,20500.0,0.6123,14727.0,17988.0,2.9963864798754725
+Midway University,KY,Bachelor's,Private Nonprofit,0.9514,44246.0,21301.0,0.4069,1262.0,29579.0,1.495858548294398
+Morehead State University,KY,Bachelor's,Public,0.7721,43197.0,22250.0,0.5219,4578.0,9793.0,4.411007862759114
+Murray State University,KY,Bachelor's,Public,0.8568,44737.0,20500.0,0.6132,6688.0,9096.0,4.918315743183817
+Northern Kentucky University,KY,Bachelor's,Public,0.6765,50220.0,23000.0,0.5224,8246.0,8191.0,6.131119521425956
+University of Pikeville,KY,Bachelor's,Private Nonprofit,,48231.0,20679.0,0.4167,1135.0,20311.0,2.374624587661858
+Spalding University,KY,Bachelor's,Private Nonprofit,0.9945,49438.0,25250.0,0.5167,583.0,25491.0,1.939429602604841
+Thomas More University,KY,Bachelor's,Private Nonprofit,0.9035,59384.0,26236.0,0.405,1293.0,21835.0,2.7196702541790705
+Transylvania University,KY,Bachelor's,Private Nonprofit,0.8655,54705.0,27000.0,0.7148,1005.0,21913.0,2.4964632866335053
+Union Commonwealth University,KY,Bachelor's,Private Nonprofit,0.6315,42002.0,24250.0,0.3213,746.0,21311.0,1.9709070433109661
+Western Kentucky University,KY,Bachelor's,Public,0.9387,43889.0,22095.0,0.5556,12155.0,10990.0,3.9935395814376706
+Centenary College of Louisiana,LA,Bachelor's,Private Nonprofit,0.5574,50330.0,27000.0,0.5621,685.0,23624.0,2.1304605485946495
+Dillard University,LA,Bachelor's,Private Nonprofit,0.4186,39196.0,31000.0,0.4328,1063.0,22094.0,1.7740563048791527
+Grambling State University,LA,Bachelor's,Public,0.4486,41109.0,36500.0,0.3616,4164.0,19809.0,2.075268817204301
+Louisiana State University-Alexandria,LA,Bachelor's,Public,0.9208,42205.0,19000.0,0.3422,5632.0,7065.0,5.973814578910121
+Louisiana State University and Agricultural & Mechanical College,LA,Bachelor's,Public,0.7333,61251.0,20500.0,0.6881,30594.0,19151.0,3.1983186256592346
+Louisiana State University-Shreveport,LA,Bachelor's,Public,0.5055,47477.0,22500.0,0.3754,2153.0,7022.0,6.761179151238963
+Louisiana Christian University,LA,Bachelor's,Private Nonprofit,0.7719,51700.0,21875.0,0.4387,672.0,13113.0,3.942652329749104
+Louisiana Tech University,LA,Bachelor's,Public,0.864,52279.0,22135.0,0.6382,8312.0,11864.0,4.406523937963588
+Loyola University New Orleans,LA,Bachelor's,Private Nonprofit,0.9305,52927.0,26000.0,0.5903,2812.0,23696.0,2.233583727211344
+McNeese State University,LA,Bachelor's,Public,0.7827,46453.0,23000.0,0.4704,5005.0,12493.0,3.718322260465861
+University of New Orleans,LA,Bachelor's,Public,0.7431,47872.0,18750.0,0.3799,4638.0,12384.0,3.8656330749354004
+Nicholls State University,LA,Bachelor's,Public,0.908,45454.0,22675.0,0.538,4737.0,12947.0,3.510774696840967
+University of Louisiana at Monroe,LA,Bachelor's,Public,0.8475,46769.0,21500.0,0.542,5022.0,13466.0,3.473117481063419
+Northwestern State University of Louisiana,LA,Bachelor's,Public,0.9254,47021.0,25000.0,0.432,5519.0,13606.0,3.455901808025871
+University of Holy Cross,LA,Bachelor's,Private Nonprofit,0.7366,49316.0,26995.0,0.4857,471.0,15635.0,3.1542053086024944
+Franciscan Missionaries of Our Lady University,LA,Bachelor's,Private Nonprofit,0.987,59419.0,27672.0,0.4545,821.0,18552.0,3.2028352738249244
+Southeastern Louisiana University,LA,Bachelor's,Public,0.9931,46482.0,22113.0,0.4541,9514.0,13154.0,3.5336779686787287
+Southern University and A & M College,LA,Bachelor's,Public,0.3512,43371.0,29251.0,0.2709,5519.0,20077.0,2.1602331025551624
+Southern University at New Orleans,LA,Bachelor's,Public,0.789,34042.0,31000.0,0.1311,1055.0,14810.0,2.298582039162728
+University of Louisiana at Lafayette,LA,Bachelor's,Public,0.8701,47089.0,22902.0,0.5263,12428.0,13530.0,3.480339985218034
+Tulane University of Louisiana,LA,Bachelor's,Private Nonprofit,0.1398,63268.0,20500.0,0.8614,7767.0,39949.0,1.5837192420335928
+Xavier University of Louisiana,LA,Bachelor's,Private Nonprofit,0.6904,52184.0,24053.0,0.4855,2628.0,17127.0,3.0468850353243417
+College of the Atlantic,ME,Bachelor's,Private Nonprofit,0.7017,40264.0,25050.0,0.6829,353.0,25184.0,1.5987928843710293
+Bates College,ME,Bachelor's,Private Nonprofit,0.1332,69498.0,14275.0,0.8969,1760.0,29351.0,2.367823924227454
+Bowdoin College,ME,Bachelor's,Private Nonprofit,0.0713,82735.0,18500.0,0.9528,1873.0,14398.0,5.746284206139742
+Colby College,ME,Bachelor's,Private Nonprofit,0.0709,80490.0,19157.0,0.8879,2407.0,17180.0,4.685098952270081
+University of Maine at Augusta,ME,Bachelor's,Public,,40342.0,22734.0,0.2698,2659.0,10924.0,3.692969608202124
+University of Maine at Farmington,ME,Bachelor's,Public,0.9672,44433.0,24499.0,0.5154,1140.0,16857.0,2.635878270154832
+University of Maine at Fort Kent,ME,Bachelor's,Public,0.9792,51077.0,20160.0,0.3944,599.0,7482.0,6.826650628174285
+University of Maine,ME,Bachelor's,Public,0.9664,48653.0,25000.0,0.5494,8496.0,17510.0,2.7785836664762993
+Maine Maritime Academy,ME,Bachelor's,Public,0.5414,89964.0,27000.0,0.5818,942.0,23414.0,3.842316562740241
+University of Maine at Presque Isle,ME,Bachelor's,Public,0.9987,40956.0,16000.0,0.5155,1913.0,7035.0,5.821748400852878
+University of New England,ME,Bachelor's,Private Nonprofit,0.9163,55921.0,25250.0,0.6835,2135.0,38107.0,1.4674731676594852
+Maine College of Art & Design,ME,Bachelor's,Private Nonprofit,0.7606,40778.0,27000.0,0.5155,415.0,38338.0,1.0636444258959779
+Saint Joseph's College of Maine,ME,Bachelor's,Private Nonprofit,0.8351,59045.0,27000.0,0.6574,964.0,27555.0,2.142805298493921
+University of Southern Maine,ME,Bachelor's,Public,0.7923,49958.0,19060.0,0.4035,4222.0,13596.0,3.6744630773756985
+Thomas College,ME,Bachelor's,Private Nonprofit,0.963,44991.0,24250.0,0.5369,647.0,18885.0,2.3823669579030975
+Unity Environmental University,ME,Bachelor's,Private Nonprofit,,37852.0,25000.0,0.2867,6483.0,19104.0,1.9813651591289783
+University of Baltimore,MD,Bachelor's,Public,0.7874,61335.0,23250.0,0.3816,1133.0,13868.0,4.422771848860687
+Bowie State University,MD,Bachelor's,Public,0.7241,54537.0,22985.0,0.382,5043.0,19298.0,2.8260441496528137
+Capitol Technology University,MD,Bachelor's,Private Nonprofit,0.7435,85035.0,20264.0,0.4268,315.0,22102.0,3.847389376527011
+Washington Adventist University,MD,Bachelor's,Private Nonprofit,0.4618,64249.0,30500.0,0.2865,452.0,18526.0,3.468044909856418
+Coppin State University,MD,Bachelor's,Public,0.4583,46490.0,25000.0,0.2622,1844.0,9977.0,4.659717349904781
+Frostburg State University,MD,Bachelor's,Public,0.8918,55493.0,21105.0,0.4966,2909.0,16715.0,3.319952138797487
+Goucher College,MD,Bachelor's,Private Nonprofit,0.7771,53023.0,26000.0,0.5734,964.0,22470.0,2.3597240765465064
+Hood College,MD,Bachelor's,Private Nonprofit,0.7777,57089.0,25000.0,0.569,1194.0,20873.0,2.735064437311359
+Johns Hopkins University,MD,Bachelor's,Private Nonprofit,0.0644,87555.0,10250.0,0.9378,5693.0,18809.0,4.654952416396406
+Loyola University Maryland,MD,Bachelor's,Private Nonprofit,0.7549,82652.0,27000.0,0.7919,3869.0,30574.0,2.703342709491725
+University of Maryland Global Campus,MD,Bachelor's,Public,,65287.0,21000.0,0.3333,49664.0,22063.0,2.9591170738340207
+University of Maryland-Baltimore County,MD,Bachelor's,Public,0.7243,69960.0,19500.0,0.7001,10701.0,16467.0,4.248496993987976
+University of Maryland-College Park,MD,Bachelor's,Public,0.4479,82860.0,19000.0,0.8859,30760.0,15678.0,5.285112897053196
+Maryland Institute College of Art,MD,Bachelor's,Private Nonprofit,0.7679,45212.0,26500.0,0.7224,1189.0,42729.0,1.0581104168129374
+University of Maryland Eastern Shore,MD,Bachelor's,Public,0.9641,47697.0,27000.0,0.3533,2391.0,13338.0,3.5760233918128654
+Morgan State University,MD,Bachelor's,Public,0.8223,50698.0,27250.0,0.4087,9019.0,14985.0,3.38324991658325
+Mount St. Mary's University,MD,Bachelor's,Private Nonprofit,0.7381,64072.0,25391.0,0.6539,1768.0,22655.0,2.828161553740896
+Notre Dame of Maryland University,MD,Bachelor's,Private Nonprofit,0.8216,65344.0,22666.0,0.5,709.0,19169.0,3.408837185038343
+Salisbury University,MD,Bachelor's,Public,0.8747,61515.0,21000.0,0.6815,6057.0,17743.0,3.4670010708448404
+St. Mary's College of Maryland,MD,Bachelor's,Public,0.6863,60110.0,21000.0,0.6995,1603.0,18441.0,3.2595846212244455
+St. John's College,MD,Bachelor's,Private Nonprofit,0.5524,51584.0,27000.0,0.7143,471.0,45597.0,1.1313024979713577
+Towson University,MD,Bachelor's,Public,0.8197,64390.0,18718.0,0.6946,16136.0,17413.0,3.6978119795555044
+Stevenson University,MD,Bachelor's,Private Nonprofit,0.7891,62079.0,26000.0,0.6849,3102.0,26505.0,2.342161856253537
+Washington College,MD,Bachelor's,Private Nonprofit,0.5689,65518.0,26956.0,0.6537,891.0,27898.0,2.3484837622768655
+McDaniel College,MD,Bachelor's,Private Nonprofit,0.7793,60663.0,25000.0,0.6329,1617.0,21916.0,2.767977733162986
+American International College,MA,Bachelor's,Private Nonprofit,0.9957,53124.0,27000.0,0.4591,1017.0,23274.0,2.282547048208301
+Amherst College,MA,Bachelor's,Private Nonprofit,0.0901,77644.0,13740.0,0.939,1911.0,23367.0,3.3228056661103267
+Anna Maria College,MA,Bachelor's,Private Nonprofit,0.503,46651.0,25000.0,0.4623,906.0,28333.0,1.6465252532382735
+Assumption University,MA,Bachelor's,Private Nonprofit,0.8298,74895.0,27000.0,0.7523,1669.0,29498.0,2.538985693945352
+Babson College,MA,Bachelor's,Private Nonprofit,0.1709,123938.0,20000.0,0.9312,2728.0,40514.0,3.059140050352964
+Bay Path University,MA,Bachelor's,Private Nonprofit,0.852,55383.0,24901.0,0.4394,1108.0,14271.0,3.880807231448392
+Bentley University,MA,Bachelor's,Private Nonprofit,0.4505,120959.0,25023.0,0.8679,4474.0,37930.0,3.18900606380174
+Berklee College of Music,MA,Bachelor's,Private Nonprofit,0.4353,33647.0,25000.0,0.6731,7468.0,49465.0,0.6802183361973112
+Boston Architectural College,MA,Bachelor's,Private Nonprofit,,62123.0,37250.0,0.3158,280.0,25865.0,2.401817127392229
+Boston College,MA,Bachelor's,Private Nonprofit,0.1643,103937.0,19000.0,0.9083,10085.0,41704.0,2.4922549395741416
+Boston University,MA,Bachelor's,Private Nonprofit,0.1111,83238.0,23250.0,0.8866,18248.0,24402.0,3.4111138431276125
+Brandeis University,MA,Bachelor's,Private Nonprofit,0.405,77231.0,25648.0,0.8603,3618.0,35736.0,2.161154018356839
+Bridgewater State University,MA,Bachelor's,Public,0.8781,57466.0,24286.0,0.5341,7829.0,16383.0,3.5076603796618446
+Cambridge College,MA,Bachelor's,Private Nonprofit,,45998.0,21791.0,0.1111,532.0,31072.0,1.480368177136972
+Clark University,MA,Bachelor's,Private Nonprofit,0.3954,62381.0,26759.0,0.7694,2214.0,28714.0,2.172494253674166
+Curry College,MA,Bachelor's,Private Nonprofit,0.8765,54400.0,25000.0,0.5112,1780.0,29207.0,1.8625671927962475
+Dean College,MA,Bachelor's,Private Nonprofit,0.7371,38109.0,25000.0,0.5359,1089.0,30684.0,1.2419827923347673
+Eastern Nazarene College,MA,Bachelor's,Private Nonprofit,,54727.0,26000.0,0.3929,23.0,25381.0,2.1562192191009024
+Emerson College,MA,Bachelor's,Private Nonprofit,0.5131,62832.0,23000.0,0.7711,3870.0,49180.0,1.2775925172834486
+Emmanuel College,MA,Bachelor's,Private Nonprofit,0.7565,68245.0,27000.0,0.6751,1854.0,26706.0,2.5554182580693476
+Endicott College,MA,Bachelor's,Private Nonprofit,0.7121,58336.0,27000.0,0.7556,3125.0,40654.0,1.434938751414375
+Fisher College,MA,Bachelor's,Private Nonprofit,0.7068,49669.0,25000.0,0.2775,1167.0,26649.0,1.8638222822619985
+Fitchburg State University,MA,Bachelor's,Public,0.8693,53874.0,24239.0,0.5512,2752.0,14262.0,3.777450567942785
+Framingham State University,MA,Bachelor's,Public,0.8361,52349.0,25000.0,0.478,2566.0,16114.0,3.248665756485044
+Gordon College,MA,Bachelor's,Private Nonprofit,0.6923,52119.0,26250.0,0.6854,1278.0,24883.0,2.094562552746855
+Hampshire College,MA,Bachelor's,Private Nonprofit,0.7528,46938.0,26893.0,0.5426,839.0,24034.0,1.9529832736955979
+Harvard University,MA,Bachelor's,Private Nonprofit,0.0365,101817.0,14000.0,0.9758,7601.0,19066.0,5.340239169201721
+Hellenic College-Holy Cross Greek Orthodox School of Theology,MA,Bachelor's,Private Nonprofit,0.7963,51724.0,21500.0,0.4444,64.0,25203.0,2.052295361663294
+College of the Holy Cross,MA,Bachelor's,Private Nonprofit,0.1761,90543.0,27000.0,0.8733,3106.0,38782.0,2.3346655664999227
+Lasell University,MA,Bachelor's,Private Nonprofit,0.8122,49705.0,26000.0,0.5864,1226.0,27511.0,1.8067318527134602
+Lesley University,MA,Bachelor's,Private Nonprofit,0.9687,51173.0,21000.0,0.5802,1122.0,31152.0,1.6426874678993324
+University of Massachusetts-Lowell,MA,Bachelor's,Public,0.8304,64874.0,23704.0,0.6482,11434.0,17163.0,3.7798753131736875
+University of Massachusetts-Amherst,MA,Bachelor's,Public,0.5973,71631.0,22763.0,0.8326,23671.0,22383.0,3.2002412545235224
+University of Massachusetts-Boston,MA,Bachelor's,Public,0.8378,65865.0,21974.0,0.4941,11512.0,17707.0,3.7197153668040888
+MCPHS University,MA,Bachelor's,Private Nonprofit,0.8521,125557.0,25000.0,0.6202,3451.0,39545.0,3.17504109242635
+Massachusetts College of Art and Design,MA,Bachelor's,Public,0.7627,43582.0,25755.0,0.6887,1831.0,24100.0,1.8083817427385893
+Massachusetts Institute of Technology,MA,Bachelor's,Private Nonprofit,0.0455,143372.0,14768.0,0.9641,4535.0,20111.0,7.129033862065536
+Massachusetts Maritime Academy,MA,Bachelor's,Public,0.947,82392.0,25000.0,0.7406,1395.0,21582.0,3.8176257992771756
+Merrimack College,MA,Bachelor's,Private Nonprofit,0.7002,75584.0,27000.0,0.7005,3916.0,37927.0,1.9928810609855776
+Montserrat College of Art,MA,Bachelor's,Private Nonprofit,,33022.0,27000.0,0.5347,226.0,33216.0,0.9941594412331407
+Mount Holyoke College,MA,Bachelor's,Private Nonprofit,0.3603,58418.0,22902.0,0.8439,2169.0,26441.0,2.2093718089330965
+The New England Conservatory of Music,MA,Bachelor's,Private Nonprofit,0.411,34483.0,27000.0,0.7339,393.0,46754.0,0.7375411729477692
+Nichols College,MA,Bachelor's,Private Nonprofit,0.8084,58063.0,27000.0,0.6261,1163.0,33036.0,1.7575675021189006
+Massachusetts College of Liberal Arts,MA,Bachelor's,Public,0.8974,48102.0,23750.0,0.5564,713.0,16068.0,2.9936519790888725
+Northeastern University,MA,Bachelor's,Private Nonprofit,0.0522,92538.0,24250.0,0.9054,17326.0,30915.0,2.9933042212518197
+College of Our Lady of the Elms,MA,Bachelor's,Private Nonprofit,0.8526,51540.0,25000.0,0.6809,949.0,17545.0,2.937589056711314
+Regis College,MA,Bachelor's,Private Nonprofit,0.6978,52873.0,25500.0,0.7217,956.0,27477.0,1.9242639298322233
+Salem State University,MA,Bachelor's,Public,0.9588,56662.0,25000.0,0.4977,4291.0,15996.0,3.5422605651412855
+Simmons University,MA,Bachelor's,Private Nonprofit,0.6998,63494.0,24840.0,0.7234,1670.0,25265.0,2.5131209182663765
+Smith College,MA,Bachelor's,Private Nonprofit,0.21,64027.0,17550.0,0.8905,2544.0,27579.0,2.3215852641502592
+Springfield College,MA,Bachelor's,Private Nonprofit,0.7189,48036.0,26250.0,0.7419,1751.0,30587.0,1.5704711151796515
+University of Massachusetts-Dartmouth,MA,Bachelor's,Public,0.9064,68804.0,25000.0,0.5207,5221.0,20927.0,3.2878100062120703
+Stonehill College,MA,Bachelor's,Private Nonprofit,0.6628,77745.0,25000.0,0.76,2528.0,33016.0,2.3547673855100557
+Suffolk University,MA,Bachelor's,Private Nonprofit,0.8233,67506.0,26889.0,0.6088,4268.0,29618.0,2.279222094672159
+Tufts University,MA,Bachelor's,Private Nonprofit,0.1149,83214.0,16250.0,0.9351,7061.0,39998.0,2.080454022701135
+Wellesley College,MA,Bachelor's,Private Nonprofit,0.1405,84803.0,10000.0,0.9153,2300.0,25496.0,3.3261295889551303
+Wentworth Institute of Technology,MA,Bachelor's,Private Nonprofit,0.9121,82721.0,25028.0,0.6824,3747.0,34170.0,2.4208662569505415
+Western New England University,MA,Bachelor's,Private Nonprofit,0.8348,73157.0,25500.0,0.6398,2603.0,27290.0,2.6807255404910224
+Westfield State University,MA,Bachelor's,Public,0.8141,57346.0,22457.0,0.5441,3615.0,16721.0,3.4295795705998446
+Wheaton College (Massachusetts),MA,Bachelor's,Private Nonprofit,0.6773,67725.0,26000.0,0.7282,1773.0,29822.0,2.2709744483938032
+Williams College,MA,Bachelor's,Private Nonprofit,0.0825,88665.0,12761.0,0.9361,2076.0,17716.0,5.004797922781666
+Worcester Polytechnic Institute,MA,Bachelor's,Private Nonprofit,0.6016,103470.0,27000.0,0.8971,5447.0,43071.0,2.4023124608205055
+Worcester State University,MA,Bachelor's,Public,0.8799,60624.0,19500.0,0.6145,3930.0,13381.0,4.530603093939168
+Adrian College,MI,Bachelor's,Private Nonprofit,0.7253,55504.0,27000.0,0.4842,1604.0,25368.0,2.187953327026175
+Albion College,MI,Bachelor's,Private Nonprofit,0.807,58799.0,27000.0,0.6159,1300.0,14301.0,4.111530662191456
+Alma College,MI,Bachelor's,Private Nonprofit,0.5703,54742.0,27000.0,0.6287,1148.0,20694.0,2.6453078186914083
+Andrews University,MI,Bachelor's,Private Nonprofit,0.8185,53187.0,26000.0,0.7153,1224.0,12547.0,4.239021279987248
+Aquinas College,MI,Bachelor's,Private Nonprofit,0.8988,49584.0,23000.0,0.6536,1083.0,16626.0,2.982316853121617
+Baker College,MI,Bachelor's,Private Nonprofit,0.8187,35833.0,25000.0,0.3583,3026.0,13157.0,2.7234931975374326
+Calvin University,MI,Bachelor's,Private Nonprofit,0.7091,58375.0,23250.0,0.7406,3193.0,22992.0,2.53892658315936
+Central Michigan University,MI,Bachelor's,Public,0.8982,55874.0,27000.0,0.5872,10035.0,17597.0,3.175200318236063
+Cleary University,MI,Bachelor's,Private Nonprofit,0.6754,54186.0,19500.0,0.4146,738.0,22143.0,2.4470938897168404
+Concordia University Ann Arbor,MI,Bachelor's,Private Nonprofit,0.6925,56075.0,25750.0,0.4764,702.0,32811.0,1.7090305080613208
+College for Creative Studies,MI,Bachelor's,Private Nonprofit,0.9194,44860.0,26000.0,0.7061,1230.0,34617.0,1.2958950804518012
+Davenport University,MI,Bachelor's,Private Nonprofit,0.9784,45099.0,26000.0,0.5659,3134.0,17707.0,2.5469588298413055
+University of Detroit Mercy,MI,Bachelor's,Private Nonprofit,0.7542,71030.0,23250.0,0.672,2438.0,15232.0,4.6632090336134455
+Eastern Michigan University,MI,Bachelor's,Public,0.7964,51793.0,25000.0,0.4644,10055.0,15407.0,3.3616537937301225
+Ferris State University,MI,Bachelor's,Public,0.9139,54735.0,21000.0,0.4687,8106.0,8624.0,6.346822820037106
+Kettering University,MI,Bachelor's,Private Nonprofit,0.7867,94823.0,27000.0,0.708,1205.0,34660.0,2.735804962492787
+Grace Christian University,MI,Bachelor's,Private Nonprofit,0.9916,41663.0,24375.0,0.5104,716.0,12404.0,3.3588358594001937
+Cornerstone University,MI,Bachelor's,Private Nonprofit,0.7777,47314.0,25000.0,0.6187,1298.0,20301.0,2.330624107186838
+Grand Valley State University,MI,Bachelor's,Public,0.8302,56118.0,24500.0,0.6701,18854.0,16317.0,3.4392351535208676
+Great Lakes Christian College,MI,Bachelor's,Private Nonprofit,,31053.0,18779.0,0.36,197.0,15524.0,2.000322081937645
+Hope College,MI,Bachelor's,Private Nonprofit,0.7924,58427.0,26800.0,0.7995,3288.0,27182.0,2.149473916562431
+Kalamazoo College,MI,Bachelor's,Private Nonprofit,0.7532,65590.0,26077.0,0.7598,1149.0,19072.0,3.439072986577181
+Lake Superior State University,MI,Bachelor's,Public,,49045.0,23250.0,0.5098,1325.0,12822.0,3.825066292310092
+Lawrence Technological University,MI,Bachelor's,Private Nonprofit,0.559,69151.0,27000.0,0.6058,1668.0,32918.0,2.1007047815784676
+Madonna University,MI,Bachelor's,Private Nonprofit,0.6339,59058.0,23000.0,0.6,1632.0,17755.0,3.326274288932695
+Rochester University,MI,Bachelor's,Private Nonprofit,0.9765,48707.0,24475.0,0.4412,792.0,21456.0,2.270087621178225
+University of Michigan-Ann Arbor,MI,Bachelor's,Public,0.1564,83648.0,19500.0,0.932,34177.0,13138.0,6.366874714568428
+Michigan State University,MI,Bachelor's,Public,0.848,67253.0,23250.0,0.8072,40922.0,19680.0,3.417327235772358
+Michigan Technological University,MI,Bachelor's,Public,0.9243,78198.0,24990.0,0.6806,5955.0,14182.0,5.513890847553236
+University of Michigan-Dearborn,MI,Bachelor's,Public,0.5561,59649.0,22500.0,0.5798,5952.0,9492.0,6.284134007585335
+University of Michigan-Flint,MI,Bachelor's,Public,0.7046,53230.0,25000.0,0.4031,4411.0,7007.0,7.596689025260454
+Northern Michigan University,MI,Bachelor's,Public,0.8402,47107.0,21474.0,0.5214,6556.0,14085.0,3.344479943201988
+Northwood University,MI,Bachelor's,Private Nonprofit,0.6451,63075.0,20842.0,0.6332,1974.0,27232.0,2.3162088719153937
+Oakland University,MI,Bachelor's,Public,0.8784,58612.0,22750.0,0.5756,12351.0,9120.0,6.426754385964912
+The University of Olivet,MI,Bachelor's,Private Nonprofit,0.8325,47907.0,27000.0,0.3527,892.0,21393.0,2.239377366428271
+Kuyper College,MI,Bachelor's,Private Nonprofit,0.691,41066.0,21389.0,0.5,145.0,15644.0,2.6250319611352597
+Saginaw Valley State University,MI,Bachelor's,Public,0.7207,51955.0,25000.0,0.4825,5989.0,10775.0,4.821809744779582
+Siena Heights University,MI,Bachelor's,Private Nonprofit,0.689,57529.0,18750.0,0.3862,1495.0,17124.0,3.3595538425601497
+Spring Arbor University,MI,Bachelor's,Private Nonprofit,0.5152,51732.0,26375.0,0.6354,1010.0,19353.0,2.6730739420244922
+Wayne State University,MI,Bachelor's,Public,0.8116,53493.0,21250.0,0.5844,15587.0,12766.0,4.190271032429892
+Western Michigan University,MI,Bachelor's,Public,0.846,53562.0,26188.0,0.5757,12568.0,15273.0,3.5069730897662543
+Academy College,MN,Bachelor's,Private For-Profit,,48300.0,29500.0,0.36,56.0,29093.0,1.6601931736156463
+Augsburg University,MN,Bachelor's,Private Nonprofit,0.8198,58829.0,25347.0,0.5167,2494.0,23873.0,2.4642483139948896
+Bemidji State University,MN,Bachelor's,Public,0.5598,53755.0,19750.0,0.4787,3139.0,15261.0,3.5223773016185045
+Bethany Lutheran College,MN,Bachelor's,Private Nonprofit,0.3897,46110.0,23000.0,0.5486,669.0,20148.0,2.28856462179869
+Bethel University,MN,Bachelor's,Private Nonprofit,0.878,63764.0,21500.0,0.7138,1871.0,28556.0,2.2329457907269927
+Carleton College,MN,Bachelor's,Private Nonprofit,0.2041,75525.0,16750.0,0.896,2086.0,25407.0,2.972605974731373
+Concordia College at Moorhead,MN,Bachelor's,Private Nonprofit,0.6265,59317.0,26847.0,0.6107,1829.0,24902.0,2.3820175086338446
+Concordia University-Saint Paul,MN,Bachelor's,Private Nonprofit,0.7887,59871.0,17832.0,0.459,3018.0,18462.0,3.2429314267143323
+Martin Luther College,MN,Bachelor's,Private Nonprofit,0.8717,47491.0,20177.0,0.715,725.0,18463.0,2.5722255321453718
+Gustavus Adolphus College,MN,Bachelor's,Private Nonprofit,0.6099,65607.0,26774.0,0.7665,1878.0,22900.0,2.864934497816594
+Hamline University,MN,Bachelor's,Private Nonprofit,0.8763,61106.0,23770.0,0.6045,1776.0,20744.0,2.945719244118781
+Macalester College,MN,Bachelor's,Private Nonprofit,0.2852,63878.0,23000.0,0.871,2131.0,32149.0,1.98693583004137
+Minnesota State University-Mankato,MN,Bachelor's,Public,0.8844,56922.0,21106.0,0.5395,11703.0,19139.0,2.974136579758608
+Metropolitan State University,MN,Bachelor's,Public,0.9871,64705.0,17100.0,0.4357,5616.0,16863.0,3.8370989740852757
+University of Minnesota-Twin Cities,MN,Bachelor's,Public,0.7975,69020.0,19500.0,0.8528,31855.0,16778.0,4.11372034807486
+University of Minnesota-Crookston,MN,Bachelor's,Public,0.8786,58056.0,20500.0,0.4976,1729.0,12212.0,4.7540124467736655
+Minneapolis College of Art and Design,MN,Bachelor's,Private Nonprofit,0.4848,40873.0,27000.0,0.5116,705.0,29926.0,1.3658023123705139
+Herzing University-Minneapolis,MN,Bachelor's,Private Nonprofit,0.9375,36909.0,21500.0,0.4667,740.0,16670.0,2.214097180563887
+University of Minnesota-Duluth,MN,Bachelor's,Public,0.8875,62616.0,22024.0,0.6472,7336.0,18743.0,3.3407672197620446
+University of Minnesota-Morris,MN,Bachelor's,Public,0.7493,50919.0,18995.0,0.625,936.0,8837.0,5.76202331107842
+Minnesota State University Moorhead,MN,Bachelor's,Public,0.5876,50527.0,20000.0,0.5732,3072.0,17997.0,2.8075234761349113
+North Central University,MN,Bachelor's,Private Nonprofit,0.9898,45064.0,23200.0,0.6634,709.0,25817.0,1.7455165201223999
+University of Northwestern-St Paul,MN,Bachelor's,Private Nonprofit,0.9347,50755.0,21325.0,0.6813,1442.0,27705.0,1.8319797870420502
+Oak Hills Christian College,MN,Bachelor's,Private Nonprofit,,35983.0,20980.0,0.2273,75.0,20227.0,1.7789588174222575
+College of Saint Benedict,MN,Bachelor's,Private Nonprofit,0.9152,63260.0,26944.0,0.7712,1370.0,26640.0,2.3746246246246248
+Saint Cloud State University,MN,Bachelor's,Public,0.948,55813.0,21058.0,0.4032,5088.0,13529.0,4.12543425234681
+Saint Johns University,MN,Bachelor's,Private Nonprofit,0.9062,76786.0,27000.0,0.7538,1395.0,25672.0,2.991040822686195
+Saint Mary's University of Minnesota,MN,Bachelor's,Private Nonprofit,0.9278,58170.0,21500.0,0.6601,1073.0,11704.0,4.970095693779904
+St Olaf College,MN,Bachelor's,Private Nonprofit,0.4832,65543.0,26000.0,0.84,3093.0,23874.0,2.745371533886236
+Crown College,MN,Bachelor's,Private Nonprofit,0.2278,48057.0,22500.0,0.4539,796.0,26672.0,1.8017771445710857
+The College of Saint Scholastica,MN,Bachelor's,Private Nonprofit,0.9296,65934.0,20000.0,0.7053,1765.0,27846.0,2.367808661926309
+University of St Thomas,MN,Bachelor's,Private Nonprofit,0.8536,73739.0,23250.0,0.7638,6245.0,29155.0,2.529205968101526
+St Catherine University,MN,Bachelor's,Private Nonprofit,0.9185,59282.0,24181.0,0.6125,2473.0,19764.0,2.9994940295486745
+Southwest Minnesota State University,MN,Bachelor's,Public,0.6218,51342.0,20500.0,0.451,2315.0,15291.0,3.357661369433
+Winona State University,MN,Bachelor's,Public,0.7549,58532.0,21500.0,0.5694,5144.0,17503.0,3.344112437867794
+Alcorn State University,MS,Bachelor's,Public,0.4533,36421.0,27000.0,0.5736,2363.0,13265.0,2.745646437994723
+Belhaven University,MS,Bachelor's,Private Nonprofit,0.4975,46440.0,26333.0,0.4854,1471.0,15676.0,2.962490431232457
+Blue Mountain Christian University,MS,Bachelor's,Private Nonprofit,0.8895,40421.0,18534.0,0.5476,498.0,24016.0,1.6830862758161227
+Delta State University,MS,Bachelor's,Public,1.0,41991.0,20390.0,0.4806,1620.0,13540.0,3.101255539143279
+Jackson State University,MS,Bachelor's,Public,0.9315,39060.0,30470.0,0.5091,4600.0,23836.0,1.6386977680818928
+Millsaps College,MS,Bachelor's,Private Nonprofit,0.4312,53848.0,27000.0,0.5714,549.0,26034.0,2.068372128754705
+University of Mississippi,MS,Bachelor's,Public,0.9658,50994.0,20000.0,0.7174,21473.0,13314.0,3.8301036502929247
+Mississippi University for Women,MS,Bachelor's,Public,0.9031,46128.0,15000.0,0.4677,1605.0,12411.0,3.716702924824752
+Mississippi Valley State University,MS,Bachelor's,Public,0.9238,31919.0,28413.0,0.2676,1439.0,9686.0,3.2953747677059675
+Mississippi College,MS,Bachelor's,Private Nonprofit,0.2911,47485.0,22500.0,0.5934,2518.0,27712.0,1.713517609699769
+Mississippi State University,MS,Bachelor's,Public,0.7764,51513.0,22142.0,0.6667,18397.0,17595.0,2.92770673486786
+Rust College,MS,Bachelor's,Private Nonprofit,0.4867,32275.0,26159.0,0.1179,467.0,12587.0,2.5641534916977835
+University of Southern Mississippi,MS,Bachelor's,Public,0.9912,44140.0,22500.0,0.4906,10075.0,21708.0,2.033351759719919
+Tougaloo College,MS,Bachelor's,Private Nonprofit,0.5985,34724.0,30046.0,0.3311,639.0,17043.0,2.03743472393358
+William Carey University,MS,Bachelor's,Private Nonprofit,0.6029,43087.0,20832.0,0.5978,2201.0,14258.0,3.0219525880207603
+Avila University,MO,Bachelor's,Private Nonprofit,0.878,52773.0,25000.0,0.5238,1312.0,16053.0,3.2874229116053075
+Mission University,MO,Bachelor's,Private Nonprofit,,38641.0,26168.0,0.4444,381.0,21383.0,1.8070897441893092
+Calvary University,MO,Bachelor's,Private Nonprofit,0.7174,45421.0,20839.0,0.5217,154.0,16334.0,2.7807640504469204
+Central Christian College of the Bible,MO,Bachelor's,Private Nonprofit,,34675.0,17500.0,0.2195,154.0,14356.0,2.41536639732516
+Central Methodist University-College of Liberal Arts and Sciences,MO,Bachelor's,Private Nonprofit,0.5687,48991.0,17619.0,0.5123,1040.0,22766.0,2.1519370991829923
+University of Central Missouri,MO,Bachelor's,Public,0.638,49560.0,21000.0,0.5408,5648.0,14462.0,3.426911907066796
+Cleveland University-Kansas City,KS,Bachelor's,Private Nonprofit,0.6923,52304.0,12500.0,1.0,95.0,35764.0,1.4624762330835477
+Columbia College,MO,Bachelor's,Private Nonprofit,,45378.0,23879.0,0.4219,4950.0,22715.0,1.9977107638124587
+Cottey College,MO,Bachelor's,Private Nonprofit,0.6918,35422.0,19043.0,0.5625,254.0,13805.0,2.5658819268381023
+Culver-Stockton College,MO,Bachelor's,Private Nonprofit,0.991,46092.0,26000.0,0.3916,807.0,21983.0,2.096711094936997
+Drury University,MO,Bachelor's,Private Nonprofit,0.5758,40694.0,20979.0,0.618,1383.0,20831.0,1.9535307954490904
+Evangel University,MO,Bachelor's,Private Nonprofit,0.7161,46573.0,24736.0,0.6503,1229.0,18669.0,2.494670309068509
+Hannibal-LaGrange University,MO,Bachelor's,Private Nonprofit,0.7263,42643.0,18599.0,0.5039,410.0,22814.0,1.8691592881563952
+Harris-Stowe State University,MO,Bachelor's,Public,,31088.0,25930.0,0.2756,960.0,9922.0,3.13323926627696
+Kansas City Art Institute,MO,Bachelor's,Private Nonprofit,0.5476,37032.0,27000.0,0.5797,812.0,27650.0,1.3393128390596745
+Lincoln University,MO,Bachelor's,Public,,39463.0,28875.0,0.2085,1392.0,19092.0,2.066991410014666
+Lindenwood University,MO,Bachelor's,Private Nonprofit,0.5684,53278.0,26000.0,0.4933,4624.0,19638.0,2.71300539769834
+Logan University,MO,Bachelor's,Private Nonprofit,0.6429,55838.0,10250.0,0.2222,229.0,20218.0,2.7617964190325455
+Maryville University of Saint Louis,MO,Bachelor's,Private Nonprofit,0.9508,62105.0,22000.0,0.6622,5658.0,22066.0,2.8145110124172934
+Midwestern Baptist Theological Seminary,MO,Bachelor's,Private Nonprofit,0.964,50535.0,15675.0,0.4828,747.0,23006.0,2.1966008867252023
+Missouri Baptist University,MO,Bachelor's,Private Nonprofit,0.686,46660.0,22500.0,0.4758,1488.0,27006.0,1.7277642005480263
+Missouri Southern State University,MO,Bachelor's,Public,0.9703,42620.0,19174.0,0.4158,3019.0,12007.0,3.5495960689597736
+Missouri Valley College,MO,Bachelor's,Private Nonprofit,0.6918,43221.0,25950.0,0.2244,1443.0,18086.0,2.3897489771093663
+Missouri Western State University,MO,Bachelor's,Public,,42647.0,19968.0,0.3854,2219.0,13251.0,3.218398611425553
+University of Missouri-Columbia,MO,Bachelor's,Public,0.7847,63403.0,20500.0,0.7494,23929.0,20268.0,3.128231695283205
+University of Missouri-Kansas City,MO,Bachelor's,Public,0.7218,59637.0,18750.0,0.5546,6817.0,13310.0,4.480616078136739
+Missouri University of Science and Technology,MO,Bachelor's,Public,0.7255,82957.0,23250.0,0.6437,5521.0,16298.0,5.0900110442999145
+University of Missouri-St Louis,MO,Bachelor's,Public,0.6267,53037.0,20000.0,0.5664,5024.0,15071.0,3.519142724437662
+Truman State University,MO,Bachelor's,Public,0.8377,56280.0,21000.0,0.6853,2513.0,12780.0,4.403755868544601
+Northwest Missouri State University,MO,Bachelor's,Public,0.8609,47885.0,21500.0,0.5423,4378.0,16244.0,2.947857670524501
+Ozark Christian College,MO,Bachelor's,Private Nonprofit,0.9361,41297.0,16772.0,0.6364,602.0,20580.0,2.006656948493683
+Park University,MO,Bachelor's,Private Nonprofit,,56309.0,21685.0,0.3843,4555.0,21032.0,2.6773012552301254
+Stevens-The Institute of Business & Arts,MO,Bachelor's,Private For-Profit,1.0,29058.0,27000.0,0.1429,89.0,19137.0,1.518419815018028
+Rockhurst University,MO,Bachelor's,Private Nonprofit,0.6959,67102.0,18250.0,0.7456,1580.0,25884.0,2.5924123010353886
+Saint Louis University,MO,Bachelor's,Private Nonprofit,0.7504,70783.0,25000.0,0.7953,7267.0,24398.0,2.901180424624969
+University of Health Sciences and Pharmacy in St. Louis,MO,Bachelor's,Private Nonprofit,0.8984,137047.0,17755.0,0.6168,337.0,31817.0,4.307351415909734
+Southwest Baptist University,MO,Bachelor's,Private Nonprofit,0.6839,43112.0,20957.0,0.5532,1341.0,21677.0,1.9888360935553813
+Stephens College,MO,Bachelor's,Private Nonprofit,0.7722,43071.0,27000.0,0.4274,391.0,23459.0,1.836011765207383
+Southeast Missouri State University,MO,Bachelor's,Public,0.7352,44030.0,21500.0,0.5793,6373.0,15882.0,2.7723208663896233
+Missouri State University-Springfield,MO,Bachelor's,Public,0.9053,49827.0,21992.0,0.5791,13313.0,17613.0,2.828989950604667
+Washington University in St Louis,MO,Bachelor's,Private Nonprofit,0.1206,86182.0,17500.0,0.9426,7857.0,21786.0,3.9558432020563665
+Webster University,MO,Bachelor's,Private Nonprofit,0.8623,50876.0,23000.0,0.6439,2304.0,27047.0,1.8810219247975746
+Westminster College,MO,Bachelor's,Private Nonprofit,0.792,52199.0,27000.0,0.5549,638.0,24314.0,2.1468701159825616
+William Jewell College,MO,Bachelor's,Private Nonprofit,0.3836,59268.0,24498.0,0.6766,924.0,17562.0,3.374786470789204
+William Woods University,MO,Bachelor's,Private Nonprofit,0.7096,42401.0,21983.0,0.4681,1300.0,26569.0,1.5958824193609094
+Carroll College,MT,Bachelor's,Private Nonprofit,0.7093,61772.0,25757.0,0.6929,1092.0,23960.0,2.578130217028381
+Montana State University Billings,MT,Bachelor's,Public,,44296.0,18209.0,0.3004,2626.0,16524.0,2.6807068506414913
+University of Providence,MT,Bachelor's,Private Nonprofit,0.5028,48296.0,18750.0,0.2794,528.0,17649.0,2.7364723213779816
+Montana Technological University,MT,Bachelor's,Public,0.9105,54329.0,18750.0,0.5824,1480.0,16481.0,3.296462593289242
+Montana State University,MT,Bachelor's,Public,0.8214,53263.0,22500.0,0.5708,14451.0,22499.0,2.367349659984888
+The University of Montana,MT,Bachelor's,Public,0.9586,44511.0,22400.0,0.4796,7488.0,16784.0,2.6519899904671114
+Montana State University-Northern,MT,Bachelor's,Public,,49505.0,18500.0,0.4111,761.0,12664.0,3.9091124447252055
+Rocky Mountain College,MT,Bachelor's,Private Nonprofit,0.6961,49036.0,26000.0,0.4841,840.0,19751.0,2.4827097362158876
+Salish Kootenai College,MT,Bachelor's,Public,,32725.0,12923.0,0.2762,580.0,7945.0,4.118942731277533
+The University of Montana-Western,MT,Bachelor's,Public,0.9978,43229.0,21000.0,0.5125,1198.0,16558.0,2.610762169344124
+Bellevue University,NE,Bachelor's,Private Nonprofit,,61289.0,20000.0,0.3295,10220.0,17550.0,3.492250712250712
+Clarkson College,NE,Bachelor's,Private Nonprofit,0.7818,64876.0,23716.0,0.4667,622.0,19241.0,3.3717582246244997
+Bryan College of Health Sciences,NE,Bachelor's,Private Nonprofit,0.6737,70845.0,24985.0,0.7,553.0,26919.0,2.63178424161373
+Chadron State College,NE,Bachelor's,Public,,47002.0,18875.0,0.5041,1540.0,12549.0,3.745477727308949
+Concordia University-Nebraska,NE,Bachelor's,Private Nonprofit,0.8572,52415.0,25750.0,0.6489,1283.0,23965.0,2.187147924055915
+Creighton University,NE,Bachelor's,Private Nonprofit,0.7975,73911.0,25000.0,0.8336,4348.0,31568.0,2.3413266599087685
+Doane University,NE,Bachelor's,Private Nonprofit,0.9801,53316.0,25000.0,0.5714,978.0,26364.0,2.022303140646336
+Hastings College,NE,Bachelor's,Private Nonprofit,0.7165,51303.0,27000.0,0.4885,891.0,24452.0,2.098110584001309
+University of Nebraska at Kearney,NE,Bachelor's,Public,0.8949,50105.0,19500.0,0.5774,4088.0,16242.0,3.08490333702746
+Nebraska Methodist College of Nursing & Allied Health,NE,Bachelor's,Private Nonprofit,0.7341,65071.0,23417.0,0.5952,781.0,21863.0,2.9763070026986234
+Midland University,NE,Bachelor's,Private Nonprofit,0.6612,52163.0,26134.0,0.4212,1159.0,26267.0,1.9858758137587087
+University of Nebraska at Omaha,NE,Bachelor's,Public,0.8698,53909.0,19000.0,0.4708,11488.0,13441.0,4.010787887805967
+Nebraska Wesleyan University,NE,Bachelor's,Private Nonprofit,0.7982,56405.0,26970.0,0.6612,1453.0,18327.0,3.0776995689419984
+University of Nebraska-Lincoln,NE,Bachelor's,Public,0.8749,56887.0,21000.0,0.6697,19178.0,17747.0,3.205443173494112
+Peru State College,NE,Bachelor's,Public,,47071.0,21875.0,0.3761,1092.0,11632.0,4.046681568088033
+College of Saint Mary,NE,Bachelor's,Private Nonprofit,0.4465,54338.0,24250.0,0.605,445.0,16590.0,3.275346594333936
+Union Adventist University,NE,Bachelor's,Private Nonprofit,1.0,55045.0,27000.0,0.5226,471.0,23716.0,2.3210069151627595
+Wayne State College,NE,Bachelor's,Public,,47075.0,19000.0,0.5215,3010.0,15360.0,3.0647786458333335
+York University,NE,Bachelor's,Private Nonprofit,0.5188,44130.0,21500.0,0.5221,428.0,20951.0,2.106343372631378
+University of Nevada-Las Vegas,NV,Bachelor's,Public,0.9617,55037.0,19450.0,0.5051,24622.0,10359.0,5.3129645718698715
+University of Nevada-Reno,NV,Bachelor's,Public,0.7371,60614.0,18922.0,0.6124,15599.0,15927.0,3.8057386827400013
+Colby-Sawyer College,NH,Bachelor's,Private Nonprofit,0.8008,46474.0,27000.0,0.5745,771.0,27431.0,1.6942145747511939
+Dartmouth College,NH,Bachelor's,Private Nonprofit,0.054,97434.0,17500.0,0.9554,4541.0,29519.0,3.300721569158847
+Franklin Pierce University,NH,Bachelor's,Private Nonprofit,0.9347,53353.0,27000.0,0.5351,992.0,27154.0,1.9648302275907785
+New England College,NH,Bachelor's,Private Nonprofit,0.9213,42092.0,26000.0,0.3451,1022.0,26972.0,1.5605813436156013
+Southern New Hampshire University,NH,Bachelor's,Private Nonprofit,0.9951,50318.0,21082.0,0.4283,163164.0,36708.0,1.3707638661872072
+University of New Hampshire-Main Campus,NH,Bachelor's,Public,0.8816,66479.0,26814.0,0.7607,11261.0,23805.0,2.7926486032346145
+Keene State College,NH,Bachelor's,Public,0.9033,54368.0,25749.0,0.6006,2699.0,17887.0,3.039525912674009
+University of New Hampshire at Manchester,NH,Bachelor's,Public,0.8087,66479.0,26814.0,0.5,443.0,9992.0,6.65322257806245
+Plymouth State University,NH,Bachelor's,Public,0.8754,57304.0,26000.0,0.5203,3153.0,19216.0,2.9820982514571193
+Rivier University,NH,Bachelor's,Private Nonprofit,0.8259,52248.0,26956.0,0.5167,1231.0,28082.0,1.8605512427889752
+Saint Anselm College,NH,Bachelor's,Private Nonprofit,0.7805,73371.0,27000.0,0.8003,2087.0,34779.0,2.109635124644182
+University of New Hampshire College of Professional Studies Online,NH,Bachelor's,Public,,66479.0,26814.0,0.2955,1157.0,10864.0,6.119201030927835
+Thomas More College of Liberal Arts,NH,Bachelor's,Private Nonprofit,,53565.0,25000.0,0.625,97.0,18489.0,2.897128022067175
+Berkeley College-Woodland Park,NJ,Bachelor's,Private For-Profit,,40251.0,23251.0,0.4371,1778.0,27100.0,1.4852767527675277
+Bloomfield College of Montclair State University,NJ,Bachelor's,Public,0.6974,61415.0,22000.0,0.3811,781.0,28014.0,2.192296708788463
+Caldwell University,NJ,Bachelor's,Private Nonprofit,0.7134,53843.0,25000.0,0.5749,1575.0,24691.0,2.1806731197602365
+Centenary University,NJ,Bachelor's,Private Nonprofit,0.8308,53726.0,23163.0,0.5605,910.0,20503.0,2.620397015070965
+Drew University,NJ,Bachelor's,Private Nonprofit,0.6783,63646.0,25288.0,0.7048,1533.0,24280.0,2.621334431630972
+Fairleigh Dickinson University-Metropolitan Campus,NJ,Bachelor's,Private Nonprofit,0.9071,57273.0,25000.0,0.5332,2627.0,15404.0,3.7180602440924435
+Felician University,NJ,Bachelor's,Private Nonprofit,,57602.0,25000.0,0.4722,1774.0,40045.0,1.4384317642652016
+Fairleigh Dickinson University-Florham Campus,NJ,Bachelor's,Private Nonprofit,0.9519,57273.0,25000.0,0.6662,1990.0,22829.0,2.508782688685444
+Georgian Court University,NJ,Bachelor's,Private Nonprofit,0.7884,53096.0,21816.0,0.5357,1195.0,19285.0,2.7532278973295305
+Rowan University,NJ,Bachelor's,Public,0.7766,59988.0,20500.0,0.6736,15841.0,22408.0,2.67707961442342
+New Jersey City University,NJ,Bachelor's,Public,0.9838,52745.0,18500.0,0.3389,3681.0,16053.0,3.285678689341556
+Kean University,NJ,Bachelor's,Public,0.759,57237.0,23250.0,0.4657,11433.0,12447.0,4.598457459628826
+Monmouth University,NJ,Bachelor's,Private Nonprofit,0.8902,67991.0,27000.0,0.719,3684.0,30988.0,2.194107396411514
+Montclair State University,NJ,Bachelor's,Public,0.8789,61415.0,22000.0,0.6466,18376.0,15566.0,3.945458049595272
+New Jersey Institute of Technology,NJ,Bachelor's,Public,0.6507,84276.0,21000.0,0.7276,9019.0,16504.0,5.106398448860882
+Princeton University,NJ,Bachelor's,Private Nonprofit,0.0462,110066.0,10320.0,0.9761,5709.0,6128.0,17.96116187989556
+Ramapo College of New Jersey,NJ,Bachelor's,Public,0.7064,67541.0,21000.0,0.6981,4898.0,18173.0,3.716557530402245
+Rider University,NJ,Bachelor's,Private Nonprofit,0.7864,62208.0,26130.0,0.6133,3106.0,24792.0,2.5091965150048403
+Rutgers University-Camden,NJ,Bachelor's,Public,0.6629,74479.0,21500.0,0.6667,3753.0,18745.0,3.973272872766071
+Rutgers University-New Brunswick,NJ,Bachelor's,Public,0.5815,74479.0,21500.0,0.8363,37751.0,24406.0,3.051667622715726
+Rutgers University-Newark,NJ,Bachelor's,Public,0.7136,74479.0,21500.0,0.6375,7709.0,19703.0,3.78008425112927
+Saint Peter's University,NJ,Bachelor's,Private Nonprofit,0.903,57815.0,20500.0,0.5826,2135.0,12199.0,4.7393228953192885
+Seton Hall University,NJ,Bachelor's,Private Nonprofit,0.7326,70196.0,22750.0,0.6949,6036.0,31446.0,2.232271195064555
+Saint Elizabeth University,NJ,Bachelor's,Private Nonprofit,0.7103,53038.0,24934.0,0.511,557.0,23125.0,2.293535135135135
+Stevens Institute of Technology,NJ,Bachelor's,Private Nonprofit,0.4758,108772.0,27000.0,0.8688,4222.0,41346.0,2.63077444009094
+Stockton University,NJ,Bachelor's,Public,0.8894,57602.0,20500.0,0.6854,7537.0,20670.0,2.7867440735365263
+The College of New Jersey,NJ,Bachelor's,Public,0.6229,73323.0,23250.0,0.8585,7105.0,27646.0,2.6522100846415393
+William Paterson University of New Jersey,NJ,Bachelor's,Public,0.9008,57780.0,22334.0,0.4396,6614.0,18745.0,3.082421979194452
+Eastern New Mexico University-Main Campus,NM,Bachelor's,Public,0.9166,38550.0,16500.0,0.4509,3357.0,4904.0,7.8609298531810765
+New Mexico Highlands University,NM,Bachelor's,Public,,45937.0,11399.0,0.2618,1451.0,14838.0,3.0959024127240866
+New Mexico Institute of Mining and Technology,NM,Bachelor's,Public,0.4449,76489.0,19085.0,0.5705,995.0,9873.0,7.747290590499341
+University of New Mexico-Main Campus,NM,Bachelor's,Public,0.9518,44792.0,18450.0,0.5469,17244.0,15489.0,2.8918587384595518
+New Mexico State University-Main Campus,NM,Bachelor's,Public,0.8897,39067.0,17095.0,0.5517,11946.0,8889.0,4.394982562717966
+University of the Southwest,NM,Bachelor's,Private Nonprofit,,45389.0,21303.0,0.1698,346.0,16927.0,2.6814556625509542
+Western New Mexico University,NM,Bachelor's,Public,,39095.0,23000.0,0.3223,2026.0,8522.0,4.587538136587655
+Adelphi University,NY,Bachelor's,Private Nonprofit,0.6591,75482.0,25000.0,0.6715,5276.0,30783.0,2.4520676997043824
+Albany College of Pharmacy and Health Sciences,NY,Bachelor's,Private Nonprofit,0.5269,131426.0,25500.0,0.6754,481.0,29882.0,4.398166120072284
+Alfred University,NY,Bachelor's,Private Nonprofit,0.7384,54897.0,26000.0,0.5698,1423.0,25620.0,2.1427400468384077
+Bard College,NY,Bachelor's,Private Nonprofit,0.5212,46543.0,24254.0,0.6756,2414.0,34649.0,1.3432710900747495
+Barnard College,NY,Bachelor's,Private Nonprofit,0.0884,80516.0,18000.0,0.9302,3264.0,28800.0,2.7956944444444445
+Berkeley College-New York,NY,Bachelor's,Private For-Profit,,45884.0,30426.0,0.4401,1449.0,34124.0,1.3446254835306528
+Boricua College,NY,Bachelor's,Private Nonprofit,,35348.0,6733.0,0.806,391.0,15245.0,2.3186618563463433
+Canisius University,NY,Bachelor's,Private Nonprofit,0.7236,60681.0,24250.0,0.6639,1685.0,17940.0,3.3824414715719064
+Clarkson University,NY,Bachelor's,Private Nonprofit,0.7736,89696.0,26000.0,0.7491,2196.0,30305.0,2.959775614585052
+Colgate University,NY,Bachelor's,Private Nonprofit,0.1388,85139.0,15000.0,0.9117,3180.0,28786.0,2.9576530257764193
+Metropolitan College of New York,NY,Bachelor's,Private Nonprofit,0.9,46236.0,27688.0,0.4,402.0,28882.0,1.6008586662973479
+Columbia University in the City of New York,NY,Bachelor's,Private Nonprofit,0.0399,102491.0,21500.0,0.961,8973.0,21590.0,4.7471514590088
+The Cooper Union for the Advancement of Science and Art,NY,Bachelor's,Private Nonprofit,0.2071,83847.0,15000.0,0.8111,842.0,13269.0,6.319014243725978
+Cornell University,NY,Bachelor's,Private Nonprofit,0.0876,104043.0,14000.0,0.9538,15995.0,28690.0,3.626455210874869
+CUNY Bernard M Baruch College,NY,Bachelor's,Public,0.4752,75971.0,11512.0,0.7212,16154.0,3033.0,25.048137157929443
+CUNY Brooklyn College,NY,Bachelor's,Public,0.5836,60752.0,11000.0,0.5386,10543.0,3103.0,19.57847244601998
+College of Staten Island CUNY,NY,Bachelor's,Public,0.9234,53501.0,14350.0,0.3393,9657.0,5579.0,9.589711417816813
+CUNY City College,NY,Bachelor's,Public,0.6002,66039.0,11990.0,0.5682,12505.0,3776.0,17.489141949152543
+CUNY Hunter College,NY,Bachelor's,Public,0.538,63163.0,11000.0,0.5686,16289.0,2984.0,21.167225201072387
+CUNY John Jay College of Criminal Justice,NY,Bachelor's,Public,0.5711,56195.0,11000.0,0.5583,11590.0,3203.0,17.54448954105526
+CUNY Lehman College,NY,Bachelor's,Public,0.5658,58013.0,10950.0,0.5128,10696.0,3148.0,18.428526048284624
+CUNY Medgar Evers College,NY,Bachelor's,Public,0.8605,46498.0,10988.0,0.1977,3233.0,5718.0,8.131864288212661
+CUNY New York City College of Technology,NY,Bachelor's,Public,0.8029,49365.0,10533.0,0.2147,13580.0,5127.0,9.628437682855472
+CUNY Queens College,NY,Bachelor's,Public,0.6435,62763.0,10298.0,0.5325,12550.0,4195.0,14.961382598331348
+CUNY York College,NY,Bachelor's,Public,0.641,56945.0,11000.0,0.3225,4345.0,4456.0,12.779398563734292
+D'Youville  University,NY,Bachelor's,Private Nonprofit,0.8137,66942.0,25000.0,0.6749,1258.0,20433.0,3.276170900014682
+Daemen University,NY,Bachelor's,Private Nonprofit,0.6826,61808.0,22091.0,0.5888,1643.0,18693.0,3.3064783608837534
+Dominican University New York,NY,Bachelor's,Private Nonprofit,0.633,61171.0,25000.0,0.5251,1105.0,41832.0,1.4623015873015872
+Elmira College,NY,Bachelor's,Private Nonprofit,0.7696,57550.0,27000.0,0.6471,708.0,22386.0,2.570803180559278
+Five Towns College,NY,Bachelor's,Private For-Profit,0.5382,35887.0,21500.0,0.5532,547.0,22992.0,1.5608472512178149
+Fordham University,NY,Bachelor's,Private Nonprofit,0.5931,85569.0,24300.0,0.8191,10512.0,44338.0,1.929924669583653
+Hamilton College,NY,Bachelor's,Private Nonprofit,0.1362,78411.0,17000.0,0.9063,2030.0,28985.0,2.7052268414697256
+Hartwick College,NY,Bachelor's,Private Nonprofit,0.696,61107.0,27000.0,0.5332,1087.0,31320.0,1.9510536398467433
+Hilbert College,NY,Bachelor's,Private Nonprofit,0.972,48309.0,24750.0,0.5631,921.0,22723.0,2.1259956871891914
+Hobart William Smith Colleges,NY,Bachelor's,Private Nonprofit,0.6399,68831.0,27000.0,0.7725,1786.0,31563.0,2.1807496118873364
+Hofstra University,NY,Bachelor's,Private Nonprofit,0.6808,69039.0,23621.0,0.6854,6488.0,34176.0,2.020101825842697
+Houghton University,NY,Bachelor's,Private Nonprofit,0.8866,46721.0,25250.0,0.6522,753.0,20519.0,2.276962814951996
+Iona University,NY,Bachelor's,Private Nonprofit,0.8694,73595.0,25999.0,0.56,2951.0,29188.0,2.521412909414828
+Ithaca College,NY,Bachelor's,Private Nonprofit,0.6901,63548.0,24000.0,0.7623,4242.0,33926.0,1.8731356481754406
+The Juilliard School,NY,Bachelor's,Private Nonprofit,0.0915,37827.0,25500.0,0.9256,468.0,43571.0,0.8681691951068371
+Keuka College,NY,Bachelor's,Private Nonprofit,0.6808,58289.0,27000.0,0.5836,966.0,24338.0,2.3949790451146353
+LIM College,NY,Bachelor's,Private For-Profit,0.959,58956.0,24000.0,0.5087,1187.0,38667.0,1.5247109938707426
+Le Moyne College,NY,Bachelor's,Private Nonprofit,0.8298,62731.0,23000.0,0.7313,2439.0,22277.0,2.815953674193114
+Long Island University,NY,Bachelor's,Private Nonprofit,0.8616,59950.0,23577.0,0.5707,5520.0,33062.0,1.8132599358780472
+Manhattan University,NY,Bachelor's,Private Nonprofit,0.7894,86316.0,26000.0,0.6371,2744.0,27256.0,3.1668623422365716
+Manhattan School of Music,NY,Bachelor's,Private Nonprofit,0.4078,26878.0,26994.0,0.7832,539.0,51754.0,0.5193415001738996
+Manhattanville University,NY,Bachelor's,Private Nonprofit,0.8734,58832.0,25000.0,0.5842,1362.0,20991.0,2.802724977371254
+Marist University,NY,Bachelor's,Private Nonprofit,0.5651,77819.0,25000.0,0.796,5182.0,41544.0,1.8731706142884652
+Marymount Manhattan College,NY,Bachelor's,Private Nonprofit,0.8261,49131.0,25750.0,0.4904,1577.0,36861.0,1.3328721412875397
+Mercy University,NY,Bachelor's,Private Nonprofit,0.8584,52055.0,19637.0,0.4571,5735.0,14072.0,3.6991898806139853
+Molloy University,NY,Bachelor's,Private Nonprofit,0.8174,77789.0,27000.0,0.6993,3162.0,24347.0,3.195013759395408
+Mount Saint Mary College,NY,Bachelor's,Private Nonprofit,0.8888,67705.0,26007.0,0.6546,1148.0,25522.0,2.6528093409607396
+University of Mount Saint Vincent,NY,Bachelor's,Private Nonprofit,0.8511,65756.0,25000.0,0.5683,2692.0,21696.0,3.030789085545723
+Nazareth University,NY,Bachelor's,Private Nonprofit,0.7472,56458.0,26038.0,0.7279,1873.0,29357.0,1.9231529107197602
+The New School,NY,Bachelor's,Private Nonprofit,0.6347,52901.0,22266.0,0.6937,6563.0,58741.0,0.9005805144617899
+New York University,NY,Bachelor's,Private Nonprofit,0.0923,82509.0,20500.0,0.8757,28663.0,37050.0,2.2269635627530366
+Niagara University,NY,Bachelor's,Private Nonprofit,0.8737,56196.0,25475.0,0.7451,2653.0,17248.0,3.258116883116883
+New York Institute of Technology,NY,Bachelor's,Private Nonprofit,0.8102,70080.0,23334.0,0.5877,3440.0,22443.0,3.1225771955620907
+Pace University,NY,Bachelor's,Private Nonprofit,0.7592,70378.0,23250.0,0.6003,7665.0,30892.0,2.2781950019422506
+Paul Smiths College of Arts and Science,NY,Bachelor's,Private Nonprofit,0.7653,46145.0,22750.0,0.5055,579.0,26683.0,1.7293782558183113
+Pratt Institute-Main,NY,Bachelor's,Private Nonprofit,0.7325,54295.0,26000.0,0.7354,3910.0,52659.0,1.0310678136690785
+Rensselaer Polytechnic Institute,NY,Bachelor's,Private Nonprofit,0.6347,102051.0,23750.0,0.8362,5714.0,36228.0,2.816909572706194
+Roberts Wesleyan University,NY,Bachelor's,Private Nonprofit,0.7063,55031.0,23750.0,0.6667,1149.0,23130.0,2.379204496325119
+Rochester Institute of Technology,NY,Bachelor's,Private Nonprofit,0.6693,76571.0,26778.0,0.6989,13215.0,34906.0,2.1936343322064973
+University of Rochester,NY,Bachelor's,Private Nonprofit,0.4008,79042.0,21000.0,0.8543,6331.0,29278.0,2.699706264089077
+Russell Sage College,NY,Bachelor's,Private Nonprofit,0.5326,58316.0,22000.0,0.561,1244.0,22917.0,2.544661168564821
+St Bonaventure University,NY,Bachelor's,Private Nonprofit,0.8165,57214.0,26000.0,0.6673,2012.0,27074.0,2.113245179877373
+St. Francis College,NY,Bachelor's,Private Nonprofit,,58099.0,23250.0,0.5464,1684.0,18129.0,3.2047548127309837
+St Lawrence University,NY,Bachelor's,Private Nonprofit,0.5434,67258.0,27000.0,0.7906,1918.0,28651.0,2.347492234127954
+St. Thomas Aquinas College,NY,Bachelor's,Private Nonprofit,0.9305,62909.0,23198.0,0.5404,972.0,19994.0,3.1463939181754528
+Sarah Lawrence College,NY,Bachelor's,Private Nonprofit,0.6173,53603.0,27000.0,0.7133,1530.0,41437.0,1.2936023360764535
+Siena College,NY,Bachelor's,Private Nonprofit,0.6902,76079.0,26561.0,0.7473,3409.0,33733.0,2.2553286099665018
+Skidmore College,NY,Bachelor's,Private Nonprofit,0.2105,69363.0,19500.0,0.8257,2694.0,32297.0,2.14766077344645
+St. Joseph's University-New York,NY,Bachelor's,Private Nonprofit,0.7205,63905.0,22000.0,0.6878,3144.0,19035.0,3.357236669293407
+St. John Fisher University,NY,Bachelor's,Private Nonprofit,0.664,66944.0,23250.0,0.7417,2565.0,28945.0,2.3128001381931247
+St. John's University-New York,NY,Bachelor's,Private Nonprofit,0.8343,69571.0,25000.0,0.6609,9477.0,29999.0,2.319110637021234
+SUNY College of Technology at Canton,NY,Bachelor's,Public,0.9215,47860.0,20000.0,0.3845,2741.0,15268.0,3.1346607283206707
+SUNY College of Technology at Delhi,NY,Bachelor's,Public,0.8901,51629.0,15180.0,0.4543,2843.0,17225.0,2.9973294629898404
+SUNY College of Agriculture and Technology at Cobleskill,NY,Bachelor's,Public,0.8402,45030.0,16023.0,0.4234,1904.0,18701.0,2.4078926260627775
+Farmingdale State College,NY,Bachelor's,Public,0.6329,69781.0,14718.0,0.5278,9552.0,10867.0,6.421367442716481
+University at Albany,NY,Bachelor's,Public,0.691,67979.0,19500.0,0.6145,12564.0,17167.0,3.959864856993068
+Binghamton University,NY,Bachelor's,Public,0.3861,80596.0,18500.0,0.8162,14655.0,21620.0,3.727844588344126
+University at Buffalo,NY,Bachelor's,Public,0.7418,70814.0,19000.0,0.7518,20112.0,20995.0,3.3728983091212195
+Stony Brook University,NY,Bachelor's,Public,0.4904,74502.0,18228.0,0.7556,18101.0,18784.0,3.9662478705281092
+SUNY College of Environmental Science and Forestry,NY,Bachelor's,Public,0.6328,55763.0,11000.0,0.6632,1839.0,18952.0,2.9423279864921907
+SUNY Polytechnic Institute,NY,Bachelor's,Public,0.8135,64355.0,17250.0,0.5508,1849.0,14164.0,4.543561140920644
+SUNY Brockport,NY,Bachelor's,Public,0.7068,54496.0,20000.0,0.5513,5784.0,16353.0,3.332477221304959
+SUNY Buffalo State University,NY,Bachelor's,Public,0.7295,52334.0,21028.0,0.3331,5097.0,11346.0,4.61255067865327
+State University of New York at Cortland,NY,Bachelor's,Public,0.5979,60236.0,21500.0,0.6803,5901.0,22345.0,2.695726113224435
+SUNY at Fredonia,NY,Bachelor's,Public,0.777,54247.0,24250.0,0.5021,2755.0,15897.0,3.412404856262188
+SUNY College at Geneseo,NY,Bachelor's,Public,0.6645,67316.0,19500.0,0.7145,3869.0,18211.0,3.696447202240404
+State University of New York at New Paltz,NY,Bachelor's,Public,0.6161,58073.0,18750.0,0.716,6086.0,18809.0,3.087511297782976
+SUNY Oneonta,NY,Bachelor's,Public,0.696,60386.0,19812.0,0.6881,4643.0,19158.0,3.151999164839754
+State University of New York at Oswego,NY,Bachelor's,Public,0.8055,57566.0,20880.0,0.6036,5473.0,16236.0,3.5455777285045578
+SUNY College at Potsdam,NY,Bachelor's,Public,0.777,47866.0,24250.0,0.453,1823.0,13624.0,3.513358778625954
+SUNY at Purchase College,NY,Bachelor's,Public,0.7405,45092.0,21067.0,0.6277,3197.0,18913.0,2.384180193517686
+SUNY Old Westbury,NY,Bachelor's,Public,0.8363,58526.0,14997.0,0.4457,4162.0,11282.0,5.187555397979081
+State University of New York at Plattsburgh,NY,Bachelor's,Public,0.7841,56403.0,21196.0,0.5851,3769.0,17156.0,3.2876544649102355
+Empire State University,NY,Bachelor's,Public,,54080.0,18730.0,0.4123,7585.0,11676.0,4.631723192874272
+SUNY Maritime College,NY,Bachelor's,Public,0.7241,95951.0,23250.0,0.6439,1285.0,22367.0,4.289846649081236
+Syracuse University,NY,Bachelor's,Private Nonprofit,0.4592,79164.0,26000.0,0.8361,15477.0,38793.0,2.0406774418065114
+Touro University,NY,Bachelor's,Private Nonprofit,0.6083,53419.0,15547.0,0.7239,4040.0,29627.0,1.8030512708002835
+Union College,NY,Bachelor's,Private Nonprofit,0.4392,88604.0,25337.0,0.8039,2046.0,34561.0,2.5636989670437775
+United States Merchant Marine Academy,NY,Bachelor's,Public,0.3424,90610.0,8833.0,0.8238,962.0,6174.0,14.676060900550697
+Utica University,NY,Bachelor's,Private Nonprofit,0.9195,63277.0,22500.0,0.5624,2278.0,19108.0,3.3115449026585724
+Vassar College,NY,Bachelor's,Private Nonprofit,0.1857,71366.0,18625.0,0.9108,2444.0,39343.0,1.8139440307043184
+Villa Maria College,NY,Bachelor's,Private Nonprofit,0.8659,38857.0,21250.0,0.3145,603.0,13494.0,2.8795761078998074
+School of Visual Arts,NY,Bachelor's,Private For-Profit,0.9264,46459.0,27000.0,0.7568,3244.0,57914.0,0.8022067203094243
+Wagner College,NY,Bachelor's,Private Nonprofit,0.88,74360.0,25000.0,0.6514,1651.0,28241.0,2.6330512375624093
+The College of Westchester,NY,Bachelor's,Private For-Profit,0.9442,42215.0,26967.0,0.3765,759.0,16296.0,2.5905130093274424
+Yeshiva University,NY,Bachelor's,Private Nonprofit,0.5562,71353.0,18250.0,0.832,2852.0,49965.0,1.4280596417492244
+Appalachian State University,NC,Bachelor's,Public,0.9014,51836.0,20231.0,0.7453,19444.0,16836.0,3.07887859349014
+Barton College,NC,Bachelor's,Private Nonprofit,0.942,47913.0,25877.0,0.4585,982.0,23626.0,2.027977651739609
+Belmont Abbey College,NC,Bachelor's,Private Nonprofit,0.7465,47937.0,26000.0,0.4668,1276.0,24639.0,1.9455740898575429
+Bennett College,NC,Bachelor's,Private Nonprofit,0.5066,36654.0,28130.0,0.25,178.0,28299.0,1.295240114491678
+Brevard College,NC,Bachelor's,Private Nonprofit,0.4216,43545.0,25000.0,0.4884,815.0,23509.0,1.8522693436556212
+Campbell University,NC,Bachelor's,Private Nonprofit,0.8718,54886.0,22500.0,0.6096,2680.0,24516.0,2.2387828356991353
+Catawba College,NC,Bachelor's,Private Nonprofit,0.7521,48793.0,25000.0,0.4729,1235.0,17879.0,2.7290676212316125
+Chowan University,NC,Bachelor's,Private Nonprofit,0.6879,38412.0,29491.0,0.2995,603.0,14086.0,2.726962941928156
+Davidson College,NC,Bachelor's,Private Nonprofit,0.1337,81400.0,18688.0,0.9107,1867.0,17379.0,4.68381379826227
+Duke University,NC,Bachelor's,Private Nonprofit,0.0571,97800.0,13000.0,0.9678,6442.0,29612.0,3.3027151154937187
+East Carolina University,NC,Bachelor's,Public,0.8921,55146.0,22750.0,0.6262,19896.0,15739.0,3.503780418069763
+Elizabeth City State University,NC,Bachelor's,Public,0.6422,40026.0,21463.0,0.4351,1975.0,6364.0,6.289440603394092
+Elon University,NC,Bachelor's,Private Nonprofit,0.6635,74545.0,20500.0,0.8404,6452.0,41555.0,1.7938876188184334
+Fayetteville State University,NC,Bachelor's,Public,0.8215,40144.0,22987.0,0.3846,5762.0,7892.0,5.086670045615813
+Gardner-Webb University,NC,Bachelor's,Private Nonprofit,0.7721,48039.0,24222.0,0.5539,1856.0,17674.0,2.718060427746973
+Greensboro College,NC,Bachelor's,Private Nonprofit,0.7014,46566.0,25607.0,0.462,708.0,17882.0,2.6040711329828876
+Guilford College,NC,Bachelor's,Private Nonprofit,0.8,47590.0,26000.0,0.4581,1001.0,22270.0,2.1369555455770093
+High Point University,NC,Bachelor's,Private Nonprofit,0.7531,61389.0,24575.0,0.737,5129.0,38707.0,1.5859921977936808
+Johnson C Smith University,NC,Bachelor's,Private Nonprofit,0.4521,42680.0,30000.0,0.3429,1244.0,20894.0,2.0426916818225327
+Lees-McRae College,NC,Bachelor's,Private Nonprofit,0.7678,43415.0,17375.0,0.4208,873.0,28340.0,1.5319336626676077
+Lenoir-Rhyne University,NC,Bachelor's,Private Nonprofit,0.8459,45543.0,26000.0,0.4778,1359.0,20689.0,2.2013147082990963
+Livingstone College,NC,Bachelor's,Private Nonprofit,0.5925,32600.0,31125.0,0.2819,924.0,13479.0,2.418577045774909
+Mars Hill University,NC,Bachelor's,Private Nonprofit,0.679,44781.0,26000.0,0.4487,1044.0,19910.0,2.249171270718232
+Meredith College,NC,Bachelor's,Private Nonprofit,0.7418,51539.0,25000.0,0.7007,1188.0,22488.0,2.2918445393098543
+Methodist University,NC,Bachelor's,Private Nonprofit,0.7514,48050.0,27000.0,0.4351,1448.0,24704.0,1.9450291450777202
+Montreat College,NC,Bachelor's,Private Nonprofit,0.692,45151.0,25813.0,0.5031,762.0,27061.0,1.6684897084364954
+University of Mount Olive,NC,Bachelor's,Private Nonprofit,0.7575,47139.0,27209.0,0.5178,1796.0,18853.0,2.5003447727152177
+North Carolina A & T State University,NC,Bachelor's,Public,0.499,44440.0,27000.0,0.5718,12182.0,10846.0,4.0973630831643
+University of North Carolina Asheville,NC,Bachelor's,Public,0.9192,44030.0,20500.0,0.5448,2910.0,12250.0,3.5942857142857143
+University of North Carolina at Chapel Hill,NC,Bachelor's,Public,0.1534,72200.0,14000.0,0.9117,20752.0,11655.0,6.194766194766195
+University of North Carolina at Charlotte,NC,Bachelor's,Public,0.796,57289.0,21500.0,0.6897,24453.0,15435.0,3.71162941367023
+University of North Carolina at Greensboro,NC,Bachelor's,Public,0.8851,48160.0,22858.0,0.5631,14062.0,10965.0,4.392156862745098
+North Carolina Central University,NC,Bachelor's,Public,0.8696,42968.0,28250.0,0.4165,6081.0,15359.0,2.7975779673155805
+University of North Carolina School of the Arts,NC,Bachelor's,Public,0.2997,38357.0,23870.0,0.7778,945.0,14906.0,2.5732590902992083
+North Carolina State University at Raleigh,NC,Bachelor's,Public,0.4174,68758.0,20121.0,0.8476,27371.0,17303.0,3.973761775414668
+North Carolina Wesleyan University,NC,Bachelor's,Private Nonprofit,0.8023,45873.0,25000.0,0.4197,1214.0,17432.0,2.6315396971087655
+University of North Carolina Wilmington,NC,Bachelor's,Public,0.6424,54967.0,19500.0,0.7059,14922.0,20109.0,2.7334526828783132
+William Peace University,NC,Bachelor's,Private Nonprofit,0.9425,46643.0,22250.0,0.4481,666.0,21649.0,2.154510600951545
+University of North Carolina at Pembroke,NC,Bachelor's,Public,0.9326,43407.0,25000.0,0.4354,5330.0,10260.0,4.230701754385965
+Pfeiffer University,NC,Bachelor's,Private Nonprofit,0.9603,51562.0,26163.0,0.3497,655.0,19076.0,2.7029775634304887
+Queens University of Charlotte,NC,Bachelor's,Private Nonprofit,0.6208,57673.0,25000.0,0.6131,1211.0,30857.0,1.8690410603752796
+Mid-Atlantic Christian University,NC,Bachelor's,Private Nonprofit,0.6216,38342.0,27000.0,0.2075,132.0,18328.0,2.09199039720646
+Saint Augustine's University,NC,Bachelor's,Private Nonprofit,0.338,35730.0,29669.0,0.25,172.0,24313.0,1.469584173076132
+Salem College,NC,Bachelor's,Private Nonprofit,0.7667,44640.0,26649.0,0.5743,423.0,18277.0,2.4424139629041965
+Shaw University,NC,Bachelor's,Private Nonprofit,0.8016,34409.0,32500.0,0.2179,875.0,16512.0,2.0838783914728682
+St. Andrews University,NC,Bachelor's,Private Nonprofit,,45606.0,25250.0,0.2947,628.0,32513.0,1.4027004582782272
+Wake Forest University,NC,Bachelor's,Private Nonprofit,0.2167,78158.0,21500.0,0.8915,5485.0,28719.0,2.721473588913263
+Warren Wilson College,NC,Bachelor's,Private Nonprofit,0.7134,36260.0,25000.0,0.42,707.0,21249.0,1.7064332439173608
+Wingate University,NC,Bachelor's,Private Nonprofit,0.9113,52649.0,25000.0,0.4635,2668.0,20748.0,2.5375457875457874
+Winston-Salem State University,NC,Bachelor's,Public,0.7826,45344.0,25000.0,0.4668,4170.0,13479.0,3.364047778025076
+Western Carolina University,NC,Bachelor's,Public,0.8183,49458.0,21868.0,0.6026,10024.0,13315.0,3.714457378895982
+Dickinson State University,ND,Bachelor's,Public,0.3702,50720.0,18442.0,0.506,1090.0,14092.0,3.599205222821459
+University of Jamestown,ND,Bachelor's,Private Nonprofit,0.8808,56621.0,27000.0,0.4904,1041.0,19567.0,2.8936985741299126
+University of Mary,ND,Bachelor's,Private Nonprofit,0.753,60909.0,24000.0,0.666,2416.0,17770.0,3.42763083849184
+Mayville State University,ND,Bachelor's,Public,,47828.0,18585.0,0.406,733.0,11456.0,4.174930167597766
+Minot State University,ND,Bachelor's,Public,0.6462,51759.0,19609.0,0.4505,2062.0,12703.0,4.07454931905849
+University of North Dakota,ND,Bachelor's,Public,0.769,63552.0,22057.0,0.6048,9981.0,18551.0,3.4257991482938923
+North Dakota State University-Main Campus,ND,Bachelor's,Public,0.9496,62203.0,23199.0,0.6389,9471.0,15543.0,4.0019944669626195
+Trinity Bible College and Graduate School,ND,Bachelor's,Private Nonprofit,0.2575,35604.0,22531.0,0.4595,141.0,19359.0,1.8391445839144585
+Valley City State University,ND,Bachelor's,Public,0.9907,52725.0,20369.0,0.5333,958.0,11890.0,4.434398654331371
+University of Akron Main Campus,OH,Bachelor's,Public,0.5967,46600.0,23250.0,0.5186,9052.0,13946.0,3.341459916822028
+University of Akron Wayne College,OH,Bachelor's,Public,0.8992,46600.0,23250.0,0.1852,457.0,6032.0,7.725464190981432
+Art Academy of Cincinnati,OH,Bachelor's,Private Nonprofit,0.3449,34368.0,27000.0,0.4127,205.0,34253.0,1.0033573701573584
+Ashland University,OH,Bachelor's,Private Nonprofit,0.764,52928.0,25000.0,0.6063,2199.0,21988.0,2.407131162452247
+Aultman College of Nursing and Health Sciences,OH,Bachelor's,Private Nonprofit,0.4588,63582.0,20000.0,0.5333,280.0,24204.0,2.6269211700545365
+Baldwin Wallace University,OH,Bachelor's,Private Nonprofit,0.757,54122.0,27000.0,0.6677,2842.0,27603.0,1.960728906278303
+Bluffton University,OH,Bachelor's,Private Nonprofit,0.6723,49547.0,27000.0,0.5294,582.0,19943.0,2.4844306272877703
+Bowling Green State University-Main Campus,OH,Bachelor's,Public,0.8096,47896.0,25000.0,0.6373,12812.0,24022.0,1.9938389809341437
+Capital University,OH,Bachelor's,Private Nonprofit,0.7022,54143.0,26889.0,0.6027,1585.0,22576.0,2.398254783841247
+Case Western Reserve University,OH,Bachelor's,Private Nonprofit,0.3654,87989.0,24000.0,0.8717,6437.0,41190.0,2.1361738285991745
+Cedarville University,OH,Bachelor's,Private Nonprofit,0.6529,55443.0,20937.0,0.7253,4024.0,24468.0,2.265939185875429
+Central State University,OH,Bachelor's,Public,0.9861,33267.0,30739.0,0.2281,2620.0,13096.0,2.540241295051924
+The Christ College of Nursing and Health Sciences,OH,Bachelor's,Private Nonprofit,0.5894,68303.0,24250.0,0.5571,713.0,18378.0,3.7165632821852213
+University of Cincinnati-Main Campus,OH,Bachelor's,Public,0.8529,54810.0,21250.0,0.7496,29882.0,25648.0,2.1370087336244543
+Ohio Christian University,OH,Bachelor's,Private Nonprofit,0.3797,39813.0,29579.0,0.3394,862.0,20607.0,1.9320133935070607
+Cleveland Institute of Art,OH,Bachelor's,Private Nonprofit,0.6135,42509.0,27000.0,0.5771,539.0,29208.0,1.4553889345384825
+Cleveland Institute of Music,OH,Bachelor's,Private Nonprofit,0.4731,32641.0,24968.0,0.7213,159.0,28226.0,1.1564160702898036
+Cleveland State University,OH,Bachelor's,Public,0.913,52131.0,21797.0,0.5057,8969.0,14764.0,3.530953671091845
+Columbus College of Art & Design,OH,Bachelor's,Private Nonprofit,0.6766,40664.0,27000.0,0.556,882.0,29439.0,1.381296919052957
+University of Dayton,OH,Bachelor's,Private Nonprofit,0.6545,75537.0,23250.0,0.8018,7682.0,29533.0,2.5577150983645414
+Defiance College,OH,Bachelor's,Private Nonprofit,0.4755,49351.0,26813.0,0.3057,499.0,26337.0,1.8738276948779284
+Denison University,OH,Bachelor's,Private Nonprofit,0.1739,67753.0,26000.0,0.789,2380.0,40007.0,1.6935286324893144
+The University of Findlay,OH,Bachelor's,Private Nonprofit,0.8337,56996.0,25439.0,0.5786,2223.0,27221.0,2.093824620697256
+Franklin University,OH,Bachelor's,Private Nonprofit,,51892.0,20836.0,0.1111,5562.0,25243.0,2.055698609515509
+Heidelberg University,OH,Bachelor's,Private Nonprofit,0.8579,48466.0,27000.0,0.5198,915.0,20556.0,2.3577544269313098
+Hiram College,OH,Bachelor's,Private Nonprofit,0.9353,54311.0,27000.0,0.5451,777.0,21058.0,2.5791148257194414
+John Carroll University,OH,Bachelor's,Private Nonprofit,0.809,62860.0,26000.0,0.7855,2274.0,28746.0,2.1867390245599387
+Kent State University at Kent,OH,Bachelor's,Public,0.8634,45388.0,24500.0,0.6372,19320.0,20787.0,2.1834800596526676
+Kenyon College,OH,Bachelor's,Private Nonprofit,0.3103,71830.0,18527.0,0.8234,1732.0,38512.0,1.865132945575405
+Kettering College,OH,Bachelor's,Private Nonprofit,0.7654,67492.0,23500.0,0.6512,549.0,21650.0,3.1174133949191685
+Lake Erie College,OH,Bachelor's,Private Nonprofit,0.7036,50417.0,26000.0,0.3795,852.0,20961.0,2.4052764658174706
+Lourdes University,OH,Bachelor's,Private Nonprofit,0.7413,48150.0,27000.0,0.3246,543.0,23206.0,2.0748944238558993
+Malone University,OH,Bachelor's,Private Nonprofit,0.7586,48909.0,26289.0,0.4498,798.0,20948.0,2.3347813633759786
+Marietta College,OH,Bachelor's,Private Nonprofit,0.7931,57180.0,27000.0,0.6138,952.0,21083.0,2.712137741308163
+Mercy College of Ohio,OH,Bachelor's,Private Nonprofit,0.9322,65409.0,20834.0,0.5581,939.0,17989.0,3.6360553671688254
+Miami University-Hamilton,OH,Bachelor's,Public,,55076.0,23000.0,0.2494,2043.0,11286.0,4.880028353712564
+Miami University-Middletown,OH,Bachelor's,Public,,55076.0,23000.0,0.3175,837.0,10809.0,5.095383476732352
+Miami University-Oxford,OH,Bachelor's,Public,0.754,55076.0,23000.0,0.7979,16656.0,28384.0,1.9403889515219843
+Mount Carmel College of Nursing,OH,Bachelor's,Private Nonprofit,0.8429,75103.0,22082.0,0.5385,532.0,10420.0,7.207581573896353
+University of Mount Union,OH,Bachelor's,Private Nonprofit,0.782,53217.0,27000.0,0.5865,1995.0,23280.0,2.2859536082474228
+Mount Vernon Nazarene University,OH,Bachelor's,Private Nonprofit,0.8415,49555.0,25000.0,0.6811,1358.0,22421.0,2.2102047187904197
+Mount St. Joseph University,OH,Bachelor's,Private Nonprofit,0.5912,51509.0,26827.0,0.5633,1129.0,16530.0,3.1160919540229886
+Muskingum University,OH,Bachelor's,Private Nonprofit,0.8184,48440.0,25369.0,0.5637,1376.0,19532.0,2.480032766741757
+Oberlin College,OH,Bachelor's,Private Nonprofit,0.3418,58343.0,26000.0,0.8089,2887.0,38645.0,1.5097166515720015
+Ohio Dominican University,OH,Bachelor's,Private Nonprofit,0.9423,51748.0,26000.0,0.4102,760.0,20079.0,2.5772199810747547
+Ohio Northern University,OH,Bachelor's,Private Nonprofit,0.744,80928.0,27000.0,0.7548,2489.0,24478.0,3.3061524634365553
+Ohio State University-Lima Campus,OH,Bachelor's,Public,,60409.0,19976.0,0.2271,621.0,12940.0,4.66839258114374
+Ohio State University-Main Campus,OH,Bachelor's,Public,0.6057,60409.0,19976.0,0.8772,45638.0,17339.0,3.483995616817579
+Ohio University-Eastern Campus,OH,Bachelor's,Public,,52581.0,21056.0,0.2065,298.0,3925.0,13.396433121019108
+Ohio University-Chillicothe Campus,OH,Bachelor's,Public,,52581.0,21056.0,0.1439,833.0,5755.0,9.136576889661164
+Ohio University-Main Campus,OH,Bachelor's,Public,0.8499,52581.0,21056.0,0.6545,19633.0,21637.0,2.4301428109257293
+Ohio University-Zanesville Campus,OH,Bachelor's,Public,,52581.0,21056.0,0.216,560.0,5746.0,9.150887573964496
+Ohio Wesleyan University,OH,Bachelor's,Private Nonprofit,0.556,55624.0,27000.0,0.5857,1516.0,20897.0,2.661817485763507
+Otterbein University,OH,Bachelor's,Private Nonprofit,0.8453,53313.0,26000.0,0.6788,2157.0,19237.0,2.771378073504185
+Shawnee State University,OH,Bachelor's,Public,,39596.0,23000.0,0.4811,2247.0,14381.0,2.753355121340658
+Franciscan University of Steubenville,OH,Bachelor's,Private Nonprofit,0.5836,50030.0,23384.0,0.7545,2901.0,23589.0,2.120903811098393
+Tiffin University,OH,Bachelor's,Private Nonprofit,0.8005,35942.0,27000.0,0.3987,2051.0,26500.0,1.3563018867924528
+University of Toledo,OH,Bachelor's,Public,0.9202,50632.0,22250.0,0.5704,9770.0,17249.0,2.935358571511392
+Ursuline College,OH,Bachelor's,Private Nonprofit,0.7493,56878.0,26250.0,0.6667,670.0,16164.0,3.5188072259341747
+Walsh University,OH,Bachelor's,Private Nonprofit,0.7074,59764.0,27000.0,0.585,1390.0,20493.0,2.91631288732738
+Wilberforce University,OH,Bachelor's,Private Nonprofit,0.405,38298.0,26468.0,0.1202,822.0,5567.0,6.879468295311658
+Wilmington College,OH,Bachelor's,Private Nonprofit,0.924,48491.0,24208.0,0.4727,1006.0,24153.0,2.007659503995363
+Wittenberg University,OH,Bachelor's,Private Nonprofit,0.7235,54947.0,27000.0,0.5269,1215.0,18649.0,2.946377821867124
+The College of Wooster,OH,Bachelor's,Private Nonprofit,0.5953,59629.0,26500.0,0.7394,1730.0,23458.0,2.5419473100861114
+Wright State University-Main Campus,OH,Bachelor's,Public,0.9633,49500.0,22750.0,0.4169,6762.0,15415.0,3.2111579630230294
+Wright State University-Lake Campus,OH,Bachelor's,Public,,49500.0,22750.0,0.4091,892.0,11081.0,4.467105856872124
+Xavier University,OH,Bachelor's,Private Nonprofit,0.8641,64873.0,23250.0,0.6865,4207.0,32997.0,1.9660272145952662
+Youngstown State University,OH,Bachelor's,Public,0.8445,41544.0,24000.0,0.5048,7961.0,12767.0,3.2540142555024674
+Oklahoma Wesleyan University,OK,Bachelor's,Private Nonprofit,0.6617,59841.0,24813.0,0.3476,673.0,28358.0,2.1101981804076453
+Southern Nazarene University,OK,Bachelor's,Private Nonprofit,,54951.0,21900.0,0.5051,1455.0,22084.0,2.488272052164463
+Cameron University,OK,Bachelor's,Public,,40118.0,21500.0,0.3067,2492.0,10912.0,3.6765029325513194
+University of Central Oklahoma,OK,Bachelor's,Public,0.7812,48351.0,21000.0,0.3676,10170.0,18309.0,2.640832377519253
+East Central University,OK,Bachelor's,Public,0.5815,44962.0,17671.0,0.3442,2467.0,8683.0,5.1781642289531264
+Randall University,OK,Bachelor's,Private Nonprofit,0.5786,42051.0,22626.0,0.2639,267.0,16383.0,2.5667460172129646
+Langston University,OK,Bachelor's,Public,,33261.0,26000.0,0.1684,1742.0,11504.0,2.8912552155771905
+Northeastern State University,OK,Bachelor's,Public,0.9959,45379.0,17367.0,0.3536,4772.0,12710.0,3.5703383162863886
+Northwestern Oklahoma State University,OK,Bachelor's,Public,0.6545,44358.0,17355.0,0.3035,1498.0,10104.0,4.390142517814727
+Oklahoma Christian University,OK,Bachelor's,Private Nonprofit,0.9654,49203.0,26000.0,0.5551,1885.0,21872.0,2.249588514996342
+Oklahoma Panhandle State University,OK,Bachelor's,Public,,44933.0,12500.0,0.2094,917.0,7413.0,6.06137865911237
+Oklahoma State University-Main Campus,OK,Bachelor's,Public,0.7504,57413.0,20500.0,0.6817,21773.0,17447.0,3.2907090044133662
+Oklahoma Baptist University,OK,Bachelor's,Private Nonprofit,0.4941,48434.0,24801.0,0.5237,1308.0,20958.0,2.3110029582975473
+Oklahoma City University,OK,Bachelor's,Private Nonprofit,0.7702,54655.0,20835.0,0.6488,1514.0,22857.0,2.3911711948199676
+University of Oklahoma-Norman Campus,OK,Bachelor's,Public,0.766,63126.0,20654.0,0.7533,22734.0,15300.0,4.125882352941177
+Oral Roberts University,OK,Bachelor's,Private Nonprofit,0.989,46885.0,27000.0,0.5683,3487.0,25365.0,1.8484131677508377
+Rogers State University,OK,Bachelor's,Public,,43166.0,20500.0,0.2896,2657.0,15314.0,2.8187279613425624
+University of Science and Arts of Oklahoma,OK,Bachelor's,Public,0.6582,41913.0,21750.0,0.4413,941.0,6624.0,6.327445652173913
+Southeastern Oklahoma State University,OK,Bachelor's,Public,0.7643,45079.0,17000.0,0.3154,3018.0,8039.0,5.607538251026247
+Southwestern Christian University,OK,Bachelor's,Private Nonprofit,,40391.0,20715.0,0.1613,377.0,20146.0,2.004914126873821
+Southwestern Oklahoma State University,OK,Bachelor's,Public,,45744.0,15954.0,0.3969,3514.0,14459.0,3.163704267238398
+University of Tulsa,OK,Bachelor's,Private Nonprofit,0.6151,61408.0,21500.0,0.7229,2813.0,15000.0,4.093866666666667
+Eastern Oregon University,OR,Bachelor's,Public,0.9831,50112.0,20500.0,0.43,2172.0,17148.0,2.9223233030090974
+New Hope Christian College-Eugene,OR,Bachelor's,Private Nonprofit,0.8,31115.0,27000.0,0.5172,56.0,21600.0,1.4405092592592592
+George Fox University,OR,Bachelor's,Private Nonprofit,0.9351,59761.0,24250.0,0.7196,2699.0,31679.0,1.886454749202942
+Lewis & Clark College,OR,Bachelor's,Private Nonprofit,0.7849,62205.0,19500.0,0.7536,2120.0,36013.0,1.7272929220003888
+Linfield University,OR,Bachelor's,Private Nonprofit,0.8517,78638.0,25000.0,0.7046,1621.0,26536.0,2.963445884835695
+Bushnell University,OR,Bachelor's,Private Nonprofit,0.6728,53623.0,23500.0,0.56,517.0,20789.0,2.5793929481937563
+Oregon Institute of Technology,OR,Bachelor's,Public,0.9502,72273.0,22500.0,0.5378,2892.0,15706.0,4.601617216350439
+Oregon State University,OR,Bachelor's,Public,0.773,64010.0,21221.0,0.7011,30743.0,19604.0,3.265149969394001
+University of Oregon,OR,Bachelor's,Public,0.883,61324.0,20139.0,0.7169,20497.0,22182.0,2.7645838968533045
+Pacific Northwest College of Art,OR,Bachelor's,Private Nonprofit,0.7485,34883.0,25000.0,0.2913,420.0,35785.0,0.9747939080620371
+Pacific University,OR,Bachelor's,Private Nonprofit,0.8956,60583.0,23223.0,0.6698,1516.0,35273.0,1.717545998355683
+Portland State University,OR,Bachelor's,Public,0.9087,57906.0,20500.0,0.5266,13182.0,9552.0,6.062185929648241
+University of Portland,OR,Bachelor's,Private Nonprofit,0.8917,82804.0,21370.0,0.7984,2957.0,28210.0,2.935271180432471
+Reed College,OR,Bachelor's,Private Nonprofit,0.2461,62927.0,21500.0,0.7147,1320.0,33013.0,1.906127889013419
+Southern Oregon University,OR,Bachelor's,Public,0.8862,49175.0,20332.0,0.4253,2751.0,16732.0,2.9389792015300022
+Warner Pacific University,OR,Bachelor's,Private Nonprofit,0.7114,55204.0,25000.0,0.4918,375.0,25629.0,2.1539662101525616
+Corban University,OR,Bachelor's,Private Nonprofit,0.939,48917.0,22625.0,0.6059,678.0,28035.0,1.7448546459782415
+Willamette University,OR,Bachelor's,Private Nonprofit,0.7709,56911.0,21500.0,0.7124,1592.0,25121.0,2.2654751005135148
+Western Oregon University,OR,Bachelor's,Public,0.981,51815.0,20609.0,0.4712,3103.0,17237.0,3.0060335325172596
+Bryn Athyn College of the New Church,PA,Bachelor's,Private Nonprofit,0.8294,40457.0,22250.0,0.6774,244.0,20586.0,1.9652676576313999
+Albright College,PA,Bachelor's,Private Nonprofit,0.7633,58700.0,27000.0,0.507,1217.0,20024.0,2.9314822213343987
+Allegheny College,PA,Bachelor's,Private Nonprofit,0.5457,62069.0,27000.0,0.7255,1156.0,22940.0,2.7057105492589364
+DeSales University,PA,Bachelor's,Private Nonprofit,0.7709,61295.0,25788.0,0.722,2128.0,31643.0,1.937079290838416
+Alvernia University,PA,Bachelor's,Private Nonprofit,0.5806,55055.0,27000.0,0.5553,2152.0,28138.0,1.9566067240031275
+Arcadia University,PA,Bachelor's,Private Nonprofit,0.8022,58336.0,27000.0,0.6674,1948.0,29466.0,1.979773298038417
+Bryn Mawr College,PA,Bachelor's,Private Nonprofit,0.2943,75217.0,25000.0,0.8179,1359.0,31759.0,2.3683680216631506
+Bucknell University,PA,Bachelor's,Private Nonprofit,0.2893,93807.0,27000.0,0.8632,3876.0,40766.0,2.3011087671098465
+Carlow University,PA,Bachelor's,Private Nonprofit,0.8695,51051.0,25500.0,0.5992,1348.0,20786.0,2.456028095833734
+Carnegie Mellon University,PA,Bachelor's,Private Nonprofit,0.1166,114862.0,21750.0,0.9413,7304.0,31944.0,3.5957300275482096
+Cedar Crest College,PA,Bachelor's,Private Nonprofit,0.8407,59460.0,27000.0,0.6039,834.0,18659.0,3.1866659520874645
+Central Penn College,PA,Bachelor's,Private For-Profit,0.1846,45370.0,23194.0,0.5091,662.0,18953.0,2.393816282382736
+Chatham University,PA,Bachelor's,Private Nonprofit,0.6196,52410.0,23250.0,0.6306,1232.0,29954.0,1.749682847032116
+Chestnut Hill College,PA,Bachelor's,Private Nonprofit,0.7446,52015.0,26389.0,0.4878,815.0,27970.0,1.859671076153021
+Cheyney University of Pennsylvania,PA,Bachelor's,Public,,37837.0,21785.0,0.4059,617.0,14265.0,2.652436032246758
+Delaware Valley University,PA,Bachelor's,Private Nonprofit,0.9321,55838.0,25000.0,0.5591,1628.0,28278.0,1.9746092368625787
+Dickinson College,PA,Bachelor's,Private Nonprofit,0.4209,70204.0,19000.0,0.7978,2273.0,37607.0,1.866780120722206
+Drexel University,PA,Bachelor's,Private Nonprofit,0.7944,84648.0,25325.0,0.7816,13233.0,38509.0,2.1981355007920227
+Duquesne University,PA,Bachelor's,Private Nonprofit,0.8356,74742.0,26244.0,0.7749,5350.0,37730.0,1.9809700503578054
+East Stroudsburg University of Pennsylvania,PA,Bachelor's,Public,0.9205,56148.0,24218.0,0.4312,4814.0,18134.0,3.096283224881438
+Eastern University,PA,Bachelor's,Private Nonprofit,0.9077,51655.0,25000.0,0.54,2404.0,26662.0,1.9374015452704223
+Elizabethtown College,PA,Bachelor's,Private Nonprofit,0.7787,62399.0,27000.0,0.7617,1868.0,26598.0,2.3460034589066847
+Franklin and Marshall College,PA,Bachelor's,Private Nonprofit,0.2819,76124.0,19000.0,0.8377,1799.0,36425.0,2.089883321894303
+Gannon University,PA,Bachelor's,Private Nonprofit,0.7416,58845.0,27000.0,0.6636,2365.0,22553.0,2.609187247816255
+Geneva College,PA,Bachelor's,Private Nonprofit,,50004.0,25198.0,0.6098,1096.0,25890.0,1.9314020857473928
+Gettysburg College,PA,Bachelor's,Private Nonprofit,0.389,71517.0,26999.0,0.8253,2099.0,31490.0,2.271101937122896
+Gwynedd Mercy University,PA,Bachelor's,Private Nonprofit,0.8963,67145.0,25000.0,0.5688,1067.0,27483.0,2.443146672488447
+Haverford College,PA,Bachelor's,Private Nonprofit,0.1237,79966.0,13621.0,0.8964,1430.0,25314.0,3.1589634194516867
+Holy Family University,PA,Bachelor's,Private Nonprofit,0.7104,62235.0,25125.0,0.6091,2464.0,13143.0,4.735220269344898
+Immaculata University,PA,Bachelor's,Private Nonprofit,0.8576,75701.0,27000.0,0.7104,1320.0,24258.0,3.120661225162833
+Indiana University of Pennsylvania-Main Campus,PA,Bachelor's,Public,0.9077,51019.0,26798.0,0.5551,6764.0,16804.0,3.036122351820995
+Juniata College,PA,Bachelor's,Private Nonprofit,0.7891,56918.0,27000.0,0.735,1191.0,23988.0,2.3727697181924294
+Keystone College,PA,Bachelor's,Private Nonprofit,0.848,44976.0,26000.0,0.3587,771.0,22051.0,2.0396353906852296
+King's College,PA,Bachelor's,Private Nonprofit,0.9311,59498.0,27000.0,0.5989,1484.0,23093.0,2.5764517386220933
+Kutztown University of Pennsylvania,PA,Bachelor's,Public,0.9075,53775.0,26000.0,0.5382,6180.0,21331.0,2.520978857062491
+La Roche University,PA,Bachelor's,Private Nonprofit,0.7576,52341.0,25000.0,0.5721,751.0,20794.0,2.517120323170145
+La Salle University,PA,Bachelor's,Private Nonprofit,0.9659,67416.0,25000.0,0.5712,1953.0,19409.0,3.473440156628368
+Lafayette College,PA,Bachelor's,Private Nonprofit,0.3145,91410.0,16000.0,0.8759,2757.0,34433.0,2.654720762059652
+Lancaster Bible College,PA,Bachelor's,Private Nonprofit,0.5589,44096.0,20500.0,0.6667,1569.0,25480.0,1.7306122448979593
+Lebanon Valley College,PA,Bachelor's,Private Nonprofit,0.8377,62621.0,27000.0,0.6496,1684.0,26979.0,2.3211015975388265
+Lehigh University,PA,Bachelor's,Private Nonprofit,0.2593,105584.0,21960.0,0.8791,5898.0,36931.0,2.8589531829628227
+Lincoln University,PA,Bachelor's,Public,0.6572,43167.0,28250.0,0.4355,1539.0,14977.0,2.88221940308473
+Lycoming College,PA,Bachelor's,Private Nonprofit,0.7407,56210.0,27000.0,0.5963,996.0,19140.0,2.9367816091954024
+Marywood University,PA,Bachelor's,Private Nonprofit,0.6058,55817.0,26186.0,0.7165,1784.0,23388.0,2.386565760218916
+Mercyhurst University,PA,Bachelor's,Private Nonprofit,0.8102,47452.0,25305.0,0.6017,2191.0,19444.0,2.4404443530137834
+Messiah University,PA,Bachelor's,Private Nonprofit,0.7897,54064.0,25621.0,0.7496,2259.0,26502.0,2.0399969813598973
+Millersville University of Pennsylvania,PA,Bachelor's,Public,0.8619,55246.0,23507.0,0.5763,5728.0,20787.0,2.6577187665367776
+Misericordia University,PA,Bachelor's,Private Nonprofit,0.7093,64313.0,26973.0,0.7171,1672.0,37485.0,1.7156996131786049
+Moore College of Art and Design,PA,Bachelor's,Private Nonprofit,0.5646,37839.0,26000.0,0.5714,535.0,43086.0,0.8782203035788887
+Moravian University,PA,Bachelor's,Private Nonprofit,0.5417,61860.0,26793.0,0.7169,1949.0,30670.0,2.0169546788392565
+Mount Aloysius College,PA,Bachelor's,Private Nonprofit,0.8205,46165.0,24287.0,0.5691,1094.0,22344.0,2.0661027568922306
+Muhlenberg College,PA,Bachelor's,Private Nonprofit,0.7199,69107.0,25455.0,0.8223,1727.0,28905.0,2.390832035979934
+Neumann University,PA,Bachelor's,Private Nonprofit,0.8128,57817.0,27000.0,0.5368,1533.0,27804.0,2.0794490001438644
+Pennsylvania State University-Penn State Erie-Behrend College,PA,Bachelor's,Public,0.9683,63435.0,25000.0,0.4363,3240.0,24558.0,2.5830686537991694
+Pennsylvania State University-Penn State New Kensington,PA,Bachelor's,Public,0.9529,63435.0,25000.0,0.2761,416.0,18305.0,3.4654465992898116
+Pennsylvania State University-Penn State Shenango,PA,Bachelor's,Public,0.922,63435.0,25000.0,0.4194,256.0,18095.0,3.5056645482177395
+Pennsylvania State University-Penn State Wilkes-Barre,PA,Bachelor's,Public,0.9699,63435.0,25000.0,0.2273,313.0,16448.0,3.856699902723735
+Pennsylvania State University-Penn State Scranton,PA,Bachelor's,Public,0.9852,63435.0,25000.0,0.3929,793.0,17910.0,3.5418760469011725
+Pennsylvania State University-Penn State Lehigh Valley,PA,Bachelor's,Public,0.9737,63435.0,25000.0,0.1783,859.0,18220.0,3.4816136114160265
+Pennsylvania State University-Penn State Altoona,PA,Bachelor's,Public,0.9806,63435.0,25000.0,0.165,2367.0,22213.0,2.8557601404582904
+Pennsylvania State University-Penn State Beaver,PA,Bachelor's,Public,0.9565,63435.0,25000.0,0.2174,482.0,17418.0,3.6419221495005165
+Pennsylvania State University-Penn State Berks,PA,Bachelor's,Public,0.9867,63435.0,25000.0,0.3152,1872.0,24356.0,2.6044917063557236
+Pennsylvania State University-Penn State Harrisburg,PA,Bachelor's,Public,0.976,63435.0,25000.0,0.2612,4031.0,23330.0,2.719031290184312
+Pennsylvania State University-Penn State Brandywine,PA,Bachelor's,Public,0.9811,63435.0,25000.0,0.2598,1223.0,22585.0,2.808722603497897
+Pennsylvania State University-Penn State Fayette- Eberly,PA,Bachelor's,Public,0.9547,63435.0,25000.0,0.3862,402.0,14596.0,4.346053713346122
+Pennsylvania State University-Penn State Hazleton,PA,Bachelor's,Public,0.9641,63435.0,25000.0,0.2615,501.0,17597.0,3.604875831107575
+Pennsylvania State University-Main Campus,PA,Bachelor's,Public,0.6056,63435.0,25000.0,0.8609,42284.0,32875.0,1.9295817490494296
+Pennsylvania State University-Penn State Greater Allegheny,PA,Bachelor's,Public,0.9647,63435.0,25000.0,0.1897,349.0,15521.0,4.087043360608209
+Pennsylvania State University-Penn State Mont Alto,PA,Bachelor's,Public,0.9821,63435.0,25000.0,0.3365,559.0,19454.0,3.260768993523183
+Pennsylvania State University-Penn State Abington,PA,Bachelor's,Public,0.9677,63435.0,25000.0,0.1975,2877.0,18071.0,3.510320402855404
+Pennsylvania State University-Penn State Schuylkill,PA,Bachelor's,Public,0.9664,63435.0,25000.0,0.3188,620.0,19659.0,3.226766366549672
+Pennsylvania State University-Penn State York,PA,Bachelor's,Public,0.9741,63435.0,25000.0,0.1627,668.0,19047.0,3.3304457394865334
+Peirce College,PA,Bachelor's,Private Nonprofit,,50660.0,31250.0,0.1,799.0,12148.0,4.170233783338821
+Pennsylvania Academy of the Fine Arts,PA,Bachelor's,Private Nonprofit,,29881.0,22309.0,0.5758,23.0,42454.0,0.7038441607386818
+Pennsylvania College of Art and Design,PA,Bachelor's,Private Nonprofit,0.9924,33301.0,27000.0,0.6852,400.0,30083.0,1.1069707143569458
+University of Pennsylvania,PA,Bachelor's,Private Nonprofit,0.054,111371.0,15715.0,0.9654,10650.0,28699.0,3.8806578626432975
+Cairn University-Langhorne,PA,Bachelor's,Private Nonprofit,0.8817,44172.0,26926.0,0.5968,775.0,27642.0,1.598003038853918
+University of Pittsburgh-Bradford,PA,Bachelor's,Public,0.8854,66125.0,24250.0,0.4761,995.0,15350.0,4.307817589576548
+University of Pittsburgh-Greensburg,PA,Bachelor's,Public,0.9521,66125.0,24250.0,0.397,1305.0,17945.0,3.684870437447757
+University of Pittsburgh-Johnstown,PA,Bachelor's,Public,0.9484,66125.0,24250.0,0.5582,1808.0,18202.0,3.632842544775299
+University of Pittsburgh-Pittsburgh Campus,PA,Bachelor's,Public,0.5808,66125.0,24250.0,0.855,20370.0,30434.0,2.172734441742788
+Point Park University,PA,Bachelor's,Private Nonprofit,0.9691,45856.0,27000.0,0.5854,2331.0,25942.0,1.7676354945647983
+Robert Morris University,PA,Bachelor's,Private Nonprofit,0.8989,62105.0,26950.0,0.6569,2896.0,23003.0,2.699865234969352
+Rosemont College,PA,Bachelor's,Private Nonprofit,0.7634,48555.0,27000.0,0.5714,486.0,20150.0,2.4096774193548387
+Saint Francis University,PA,Bachelor's,Private Nonprofit,0.7682,62101.0,27000.0,0.7439,1557.0,23526.0,2.639675252911672
+Saint Joseph's University - Philadelphia,PA,Bachelor's,Private Nonprofit,0.8883,86881.0,25500.0,0.7884,4948.0,29689.0,2.9263700360402845
+Saint Vincent College,PA,Bachelor's,Private Nonprofit,0.6173,59982.0,27000.0,0.6859,1259.0,23510.0,2.551339855380689
+University of Scranton,PA,Bachelor's,Private Nonprofit,0.8123,74652.0,27000.0,0.7979,3554.0,32568.0,2.2921886514369936
+Seton Hill University,PA,Bachelor's,Private Nonprofit,0.7953,51748.0,27000.0,0.6736,1492.0,22204.0,2.330571068275986
+Shippensburg University of Pennsylvania,PA,Bachelor's,Public,0.865,56351.0,25000.0,0.557,4086.0,23726.0,2.37507375874568
+Slippery Rock University of Pennsylvania,PA,Bachelor's,Public,0.7147,53032.0,25000.0,0.6557,6788.0,19608.0,2.7046103631170952
+Susquehanna University,PA,Bachelor's,Private Nonprofit,0.8143,61723.0,27000.0,0.8174,2163.0,28819.0,2.1417467642874493
+Swarthmore College,PA,Bachelor's,Private Nonprofit,0.0746,80257.0,17500.0,0.9227,1613.0,23149.0,3.466974815326796
+Temple University,PA,Bachelor's,Public,0.8041,63727.0,24395.0,0.7505,20970.0,28198.0,2.259982977516136
+Thiel College,PA,Bachelor's,Private Nonprofit,0.7155,49714.0,27000.0,0.4873,788.0,22347.0,2.2246386539580256
+Thomas Jefferson University,PA,Bachelor's,Private Nonprofit,0.8097,77449.0,14744.0,0.6857,3755.0,28928.0,2.677302267699115
+Ursinus College,PA,Bachelor's,Private Nonprofit,0.9177,73721.0,27000.0,0.7328,1491.0,30536.0,2.4142323814514017
+University of Valley Forge,PA,Bachelor's,Private Nonprofit,0.612,39016.0,27000.0,0.4904,471.0,32265.0,1.2092360142569347
+Villanova University,PA,Bachelor's,Private Nonprofit,0.2698,100423.0,25874.0,0.9186,6938.0,43756.0,2.2950681049456074
+Washington & Jefferson College,PA,Bachelor's,Private Nonprofit,0.8064,67918.0,27000.0,0.6952,1295.0,25002.0,2.7165026797856173
+Waynesburg University,PA,Bachelor's,Private Nonprofit,0.8982,58537.0,27000.0,0.6554,1009.0,18235.0,3.2101453249245955
+West Chester University of Pennsylvania,PA,Bachelor's,Public,0.784,61258.0,23500.0,0.7051,14164.0,23331.0,2.6256054176846257
+Westminster College,PA,Bachelor's,Private Nonprofit,0.9256,53861.0,26060.0,0.6455,1041.0,19859.0,2.712170804169394
+Widener University,PA,Bachelor's,Private Nonprofit,0.7093,70920.0,27000.0,0.6832,2951.0,25759.0,2.7532124694281612
+Wilkes University,PA,Bachelor's,Private Nonprofit,0.9064,63454.0,26000.0,0.6317,1985.0,27743.0,2.2872075838950368
+Wilson College,PA,Bachelor's,Private Nonprofit,0.9211,43326.0,26328.0,0.4815,865.0,21741.0,1.992824617082931
+York College of Pennsylvania,PA,Bachelor's,Private Nonprofit,0.7374,61012.0,26000.0,0.641,3265.0,18556.0,3.2879931019616295
+Brown University,RI,Bachelor's,Private Nonprofit,0.0539,93487.0,11428.0,0.9569,7226.0,25184.0,3.7121585133418042
+Bryant University,RI,Bachelor's,Private Nonprofit,0.6546,90008.0,26849.0,0.7975,3194.0,41219.0,2.1836531696547707
+Johnson & Wales University-Providence,RI,Bachelor's,Private Nonprofit,0.8841,43418.0,26000.0,0.5541,3868.0,31027.0,1.3993618461340123
+Providence College,RI,Bachelor's,Private Nonprofit,0.5089,87054.0,27000.0,0.8582,4229.0,48523.0,1.7940770356325866
+Rhode Island College,RI,Bachelor's,Public,0.9182,56318.0,20500.0,0.4813,5049.0,9478.0,5.941970879932475
+University of Rhode Island,RI,Bachelor's,Public,0.7216,69743.0,22250.0,0.7331,13381.0,21440.0,3.252938432835821
+Rhode Island School of Design,RI,Bachelor's,Private Nonprofit,0.1866,68140.0,27000.0,0.8877,2084.0,50507.0,1.3491199239709348
+Roger Williams University,RI,Bachelor's,Private Nonprofit,0.8771,70266.0,26940.0,0.6865,3946.0,37999.0,1.8491539251032922
+Salve Regina University,RI,Bachelor's,Private Nonprofit,0.6817,72975.0,27000.0,0.7688,2121.0,36967.0,1.9740579435712933
+Northpoint Bible College,MA,Bachelor's,Private Nonprofit,,42210.0,25000.0,0.5435,86.0,23635.0,1.7859107256187856
+Allen University,SC,Bachelor's,Private Nonprofit,0.7254,30497.0,34290.0,0.1331,576.0,10972.0,2.779529711994167
+Anderson University,SC,Bachelor's,Private Nonprofit,0.5471,42101.0,26700.0,0.6568,3183.0,23544.0,1.7881838260278626
+Charleston Southern University,SC,Bachelor's,Private Nonprofit,0.9646,45898.0,26471.0,0.4724,2893.0,21666.0,2.118434413366565
+Benedict College,SC,Bachelor's,Private Nonprofit,0.957,31902.0,32500.0,0.2426,1536.0,18250.0,1.748054794520548
+Bob Jones University,SC,Bachelor's,Private Nonprofit,,44354.0,16585.0,0.6475,2005.0,16641.0,2.6653446307313264
+Southern Wesleyan University,SC,Bachelor's,Private Nonprofit,0.9953,47756.0,26000.0,0.5236,747.0,15464.0,3.0882048629073977
+College of Charleston,SC,Bachelor's,Public,0.6003,56416.0,23250.0,0.6583,10558.0,18960.0,2.9755274261603377
+Citadel Military College of South Carolina,SC,Bachelor's,Public,0.2272,72085.0,21096.0,0.75,2705.0,20723.0,3.4785021473724846
+Claflin University,SC,Bachelor's,Private Nonprofit,0.6493,40304.0,29000.0,0.516,1706.0,17800.0,2.264269662921348
+Clemson University,SC,Bachelor's,Public,0.3834,71513.0,21500.0,0.8656,23300.0,22253.0,3.213634116748304
+Clinton College,SC,Bachelor's,Private Nonprofit,,30180.0,28987.0,0.1405,126.0,11458.0,2.6339675336009774
+Coker University,SC,Bachelor's,Private Nonprofit,0.9396,40117.0,26000.0,0.3953,840.0,20286.0,1.9775707384403036
+Columbia International University,SC,Bachelor's,Private Nonprofit,0.9447,38951.0,20000.0,0.4679,716.0,26036.0,1.4960439391611615
+Columbia College,SC,Bachelor's,Private Nonprofit,0.9393,41338.0,22750.0,0.3688,1343.0,18408.0,2.2456540634506736
+Converse University,SC,Bachelor's,Private Nonprofit,0.6774,40867.0,27000.0,0.6154,1173.0,23283.0,1.7552291371386848
+Erskine College,SC,Bachelor's,Private Nonprofit,0.6274,53459.0,27000.0,0.4518,766.0,16525.0,3.235037821482602
+Francis Marion University,SC,Bachelor's,Public,0.8639,43888.0,27000.0,0.4339,2628.0,11386.0,3.8545582294045317
+Furman University,SC,Bachelor's,Private Nonprofit,0.4295,68635.0,23250.0,0.7876,2379.0,30308.0,2.2645836082882407
+Lander University,SC,Bachelor's,Public,0.8131,42396.0,25000.0,0.4977,3397.0,15363.0,2.759617262253466
+Limestone University,SC,Bachelor's,Private Nonprofit,0.9726,44999.0,27639.0,0.3533,1482.0,19588.0,2.297273841127221
+Morris College,SC,Bachelor's,Private Nonprofit,,30614.0,31400.0,0.1735,383.0,20555.0,1.4893699829725127
+Newberry College,SC,Bachelor's,Private Nonprofit,0.8979,48040.0,26805.0,0.4514,1479.0,21656.0,2.218322866642039
+North Greenville University,SC,Bachelor's,Private Nonprofit,0.6667,43035.0,23082.0,0.5453,1819.0,21063.0,2.043156245549067
+Presbyterian College,SC,Bachelor's,Private Nonprofit,0.6837,60194.0,26000.0,0.5146,852.0,20528.0,2.932287607170694
+University of South Carolina Aiken,SC,Bachelor's,Public,0.7854,45603.0,24275.0,0.3985,2962.0,11641.0,3.917446954728975
+University of South Carolina Beaufort,SC,Bachelor's,Public,0.725,48088.0,24000.0,0.3399,2052.0,14656.0,3.281113537117904
+University of South Carolina-Columbia,SC,Bachelor's,Public,0.6015,62177.0,21500.0,0.7882,29820.0,22811.0,2.7257463504449606
+Coastal Carolina University,SC,Bachelor's,Public,0.7527,47258.0,23750.0,0.4846,10377.0,13966.0,3.3837892023485607
+South Carolina State University,SC,Bachelor's,Public,0.8262,38262.0,31000.0,0.3663,2934.0,18097.0,2.114273083936564
+University of South Carolina-Upstate,SC,Bachelor's,Public,0.6726,48587.0,22310.0,0.4304,4038.0,13557.0,3.5839049937301763
+Voorhees University,SC,Bachelor's,Private Nonprofit,,35339.0,26700.0,0.4295,440.0,13335.0,2.6500937382827146
+Winthrop University,SC,Bachelor's,Public,0.7925,47185.0,26975.0,0.5698,3523.0,15343.0,3.075343804992505
+Wofford College,SC,Bachelor's,Private Nonprofit,0.5194,68964.0,25732.0,0.842,1816.0,18732.0,3.681614349775785
+Augustana University,SD,Bachelor's,Private Nonprofit,0.6775,59217.0,25000.0,0.7297,1965.0,23894.0,2.4783209173851177
+Black Hills State University,SD,Bachelor's,Public,0.9633,46674.0,26000.0,0.4263,1928.0,15911.0,2.9334422726415688
+Dakota State University,SD,Bachelor's,Public,0.8805,50970.0,23500.0,0.513,2071.0,21057.0,2.4205727311582845
+Dakota Wesleyan University,SD,Bachelor's,Private Nonprofit,0.7338,53728.0,27000.0,0.4832,670.0,19735.0,2.722472764124652
+Mount Marty University,SD,Bachelor's,Private Nonprofit,0.4257,48179.0,26396.0,0.5238,697.0,22227.0,2.1675889683718
+National American University-Rapid City,SD,Bachelor's,Private For-Profit,,37325.0,29020.0,0.0,764.0,31062.0,1.2016290000643874
+Northern State University,SD,Bachelor's,Public,0.93,47618.0,22320.0,0.4894,1273.0,15812.0,3.011510245383253
+South Dakota School of Mines and Technology,SD,Bachelor's,Public,0.7987,72257.0,27000.0,0.5295,2071.0,20183.0,3.580092156765595
+South Dakota State University,SD,Bachelor's,Public,0.9834,55070.0,23250.0,0.6235,9198.0,19841.0,2.7755657476941686
+University of Sioux Falls,SD,Bachelor's,Private Nonprofit,0.8289,54521.0,23249.0,0.6291,1218.0,21383.0,2.5497357714071924
+University of South Dakota,SD,Bachelor's,Public,0.9878,51926.0,23592.0,0.5991,5439.0,19858.0,2.614865545372142
+Austin Peay State University,TN,Bachelor's,Public,0.9641,44301.0,20547.0,0.4024,7560.0,9735.0,4.550693374422188
+Baptist Health Sciences University,TN,Bachelor's,Private Nonprofit,0.8202,72529.0,29500.0,0.398,770.0,11212.0,6.468872636460935
+Belmont University,TN,Bachelor's,Private Nonprofit,0.9528,55930.0,20500.0,0.7066,7137.0,33147.0,1.6873321869249103
+Bethel University,TN,Bachelor's,Private Nonprofit,0.6023,47482.0,27249.0,0.3505,1547.0,12595.0,3.769908693926161
+Bryan College-Dayton,TN,Bachelor's,Private Nonprofit,,54434.0,23000.0,0.4974,814.0,20614.0,2.640632579800136
+Carson-Newman University,TN,Bachelor's,Private Nonprofit,0.9045,48382.0,21500.0,0.5324,1387.0,20251.0,2.389116586835218
+Christian Brothers University,TN,Bachelor's,Private Nonprofit,0.867,57478.0,27000.0,0.5471,905.0,9854.0,5.832961234016643
+Cumberland University,TN,Bachelor's,Private Nonprofit,0.6733,57687.0,17952.0,0.4559,2104.0,18759.0,3.0751639213177673
+Lipscomb University,TN,Bachelor's,Private Nonprofit,0.6773,55541.0,19500.0,0.7216,2997.0,24739.0,2.245078620801164
+East Tennessee State University,TN,Bachelor's,Public,0.8619,44859.0,19442.0,0.5321,10004.0,15983.0,2.806669586435588
+Fisk University,TN,Bachelor's,Private Nonprofit,0.3742,45454.0,27000.0,0.2993,1035.0,32020.0,1.4195502810743286
+Welch College,TN,Bachelor's,Private Nonprofit,,42198.0,19500.0,0.5342,226.0,25263.0,1.670347939674623
+Freed-Hardeman University,TN,Bachelor's,Private Nonprofit,0.5968,47485.0,21500.0,0.7078,1212.0,21574.0,2.20102901640864
+Johnson University,TN,Bachelor's,Private Nonprofit,0.6511,40596.0,21500.0,0.5677,743.0,22063.0,1.8400036259801478
+King University,TN,Bachelor's,Private Nonprofit,0.9972,59831.0,22750.0,0.4787,908.0,22347.0,2.6773616145343895
+Lane College,TN,Bachelor's,Private Nonprofit,,31670.0,30500.0,0.1839,736.0,10904.0,2.9044387380777694
+Le Moyne-Owen College,TN,Bachelor's,Private Nonprofit,0.9923,35594.0,28070.0,0.2703,581.0,7099.0,5.013945626144527
+Lee University,TN,Bachelor's,Private Nonprofit,0.7052,43222.0,25750.0,0.6259,2617.0,18878.0,2.289543383833033
+Lincoln Memorial University,TN,Bachelor's,Private Nonprofit,0.6259,49956.0,20000.0,0.4966,1572.0,20406.0,2.448103498970891
+The University of Tennessee Southern,TN,Bachelor's,Public,0.8671,38924.0,21500.0,0.369,864.0,12798.0,3.041412720737615
+Maryville College,TN,Bachelor's,Private Nonprofit,0.6092,49279.0,25375.0,0.5,1005.0,19360.0,2.5454028925619836
+University of Memphis,TN,Bachelor's,Public,0.7203,48458.0,23300.0,0.5089,12701.0,12397.0,3.908848915060095
+Middle Tennessee State University,TN,Bachelor's,Public,0.6909,48541.0,20000.0,0.537,16301.0,13359.0,3.6335803578112134
+Rhodes College,TN,Bachelor's,Private Nonprofit,0.5035,66651.0,21761.0,0.8453,1836.0,28585.0,2.3316774532097253
+The University of the South,TN,Bachelor's,Private Nonprofit,0.569,64911.0,22855.0,0.7979,1607.0,27872.0,2.328896383467279
+Southern Adventist University,TN,Bachelor's,Private Nonprofit,0.655,53723.0,24500.0,0.4939,2773.0,24345.0,2.2067364962004516
+Tennessee Wesleyan University,TN,Bachelor's,Private Nonprofit,0.6885,45989.0,20000.0,0.4759,846.0,14836.0,3.0998247506066323
+The University of Tennessee-Chattanooga,TN,Bachelor's,Public,0.8109,51151.0,19500.0,0.5024,10074.0,14265.0,3.585769365580091
+The University of Tennessee-Knoxville,TN,Bachelor's,Public,0.416,60249.0,20500.0,0.7392,30418.0,18976.0,3.175010539629005
+The University of Tennessee-Martin,TN,Bachelor's,Public,0.882,44213.0,21024.0,0.5254,4866.0,10701.0,4.131669937389029
+Tennessee State University,TN,Bachelor's,Public,0.7011,42730.0,27000.0,0.3399,4848.0,15796.0,2.7051152190427956
+Tennessee Technological University,TN,Bachelor's,Public,0.7613,48501.0,15650.0,0.5767,8698.0,14246.0,3.4045346062052504
+Trevecca Nazarene University,TN,Bachelor's,Private Nonprofit,0.6944,49378.0,18744.0,0.5315,1737.0,16813.0,2.936894070064831
+Tusculum University,TN,Bachelor's,Private Nonprofit,0.7217,44367.0,23250.0,0.2545,785.0,21131.0,2.0996166769201645
+Union University,TN,Bachelor's,Private Nonprofit,0.6041,53990.0,20714.0,0.6596,1607.0,27171.0,1.9870450112252034
+Vanderbilt University,TN,Bachelor's,Private Nonprofit,0.0586,91565.0,14000.0,0.9354,7208.0,15846.0,5.778429887668812
+Abilene Christian University,TX,Bachelor's,Private Nonprofit,0.6603,55736.0,24250.0,0.5901,3195.0,26182.0,2.1287907722863038
+Angelo State University,TX,Bachelor's,Public,0.8301,50116.0,20000.0,0.4397,5643.0,15091.0,3.320919753495461
+Arlington Baptist University,TX,Bachelor's,Private Nonprofit,,44644.0,27000.0,0.1944,284.0,24906.0,1.792499799245162
+Austin College,TX,Bachelor's,Private Nonprofit,0.4765,61296.0,24500.0,0.6705,1165.0,21107.0,2.9040602643672715
+Baylor University,TX,Bachelor's,Private Nonprofit,0.5128,65793.0,23000.0,0.7999,14785.0,41104.0,1.6006471389645776
+Concordia University Texas,TX,Bachelor's,Private Nonprofit,0.9125,60883.0,21852.0,0.446,1185.0,23131.0,2.6320954563140373
+Texas A & M University-Corpus Christi,TX,Bachelor's,Public,0.8858,51865.0,23000.0,0.4015,8034.0,15225.0,3.406568144499179
+Dallas Baptist University,TX,Bachelor's,Private Nonprofit,0.8884,56807.0,21591.0,0.5701,2403.0,28516.0,1.9921096928040398
+Dallas Christian College,TX,Bachelor's,Private Nonprofit,0.218,43503.0,24912.0,0.2857,224.0,22960.0,1.8947299651567944
+University of Dallas,TX,Bachelor's,Private Nonprofit,0.5344,58285.0,23117.0,0.7307,1403.0,22610.0,2.577841662980982
+East Texas Baptist University,TX,Bachelor's,Private Nonprofit,0.5776,52788.0,23250.0,0.4712,1352.0,23911.0,2.2076868386934883
+Texas A&M University-Texarkana,TX,Bachelor's,Public,0.6354,45515.0,18953.0,0.2957,1982.0,12997.0,3.501961991228745
+East Texas A&M University,TX,Bachelor's,Public,0.9224,50296.0,20500.0,0.4281,9912.0,11841.0,4.24761422177181
+Hallmark University,TX,Bachelor's,Private Nonprofit,0.5134,40183.0,25438.0,0.6633,769.0,12513.0,3.211300247742348
+Hardin-Simmons University,TX,Bachelor's,Private Nonprofit,0.9,54771.0,24711.0,0.4604,1283.0,19555.0,2.800869342879059
+Houston Christian University,TX,Bachelor's,Private Nonprofit,0.8444,55933.0,22642.0,0.4912,2886.0,20629.0,2.7113771874545542
+University of Houston-Clear Lake,TX,Bachelor's,Public,0.9052,59004.0,17831.0,0.5163,6078.0,15563.0,3.791299877915569
+University of Houston-Downtown,TX,Bachelor's,Public,0.8996,53551.0,18750.0,0.332,12555.0,10542.0,5.079776133560994
+University of Houston-Victoria,TX,Bachelor's,Public,0.959,54467.0,18973.0,0.2638,2513.0,8109.0,6.716857812307313
+University of Houston,TX,Bachelor's,Public,0.7392,62377.0,18194.0,0.6456,38380.0,14276.0,4.369361165592603
+Howard Payne University,TX,Bachelor's,Private Nonprofit,0.6737,48376.0,26793.0,0.2798,713.0,23627.0,2.0474880433402465
+Huston-Tillotson University,TX,Bachelor's,Private Nonprofit,0.3909,42937.0,30750.0,0.3394,1005.0,19719.0,2.1774430752066536
+University of the Incarnate Word,TX,Bachelor's,Private Nonprofit,0.9814,56733.0,27000.0,0.5098,4440.0,22775.0,2.4910208562019758
+Jarvis Christian University,TX,Bachelor's,Private Nonprofit,,32992.0,27000.0,0.1519,577.0,9825.0,3.357964376590331
+Lamar University,TX,Bachelor's,Public,0.8641,49652.0,21250.0,0.3732,8150.0,9366.0,5.301302583813794
+Texas A & M International University,TX,Bachelor's,Public,0.4437,48386.0,15000.0,0.4647,6667.0,3637.0,13.303821831179544
+LeTourneau University,TX,Bachelor's,Private Nonprofit,0.3801,57103.0,26000.0,0.5858,1468.0,28185.0,2.0260067411743834
+Lubbock Christian University,TX,Bachelor's,Private Nonprofit,0.731,53787.0,20948.0,0.5136,1252.0,24456.0,2.1993375858684985
+University of Mary Hardin-Baylor,TX,Bachelor's,Private Nonprofit,0.9576,56132.0,26000.0,0.4931,2759.0,26106.0,2.150157052018693
+McMurry University,TX,Bachelor's,Private Nonprofit,0.5704,48779.0,27000.0,0.4429,1176.0,19581.0,2.4911393697972524
+Midwestern State University,TX,Bachelor's,Public,0.9352,55747.0,21030.0,0.4274,4087.0,11656.0,4.782687028140014
+Wade College,TX,Bachelor's,Private For-Profit,,36657.0,22938.0,0.5417,252.0,20778.0,1.7642217730291654
+University of North Texas,TX,Bachelor's,Public,0.7223,57010.0,19250.0,0.6071,34341.0,15649.0,3.643044283979807
+Our Lady of the Lake University,TX,Bachelor's,Private Nonprofit,,48675.0,24999.0,0.4611,1066.0,16442.0,2.960406276608685
+The University of Texas Rio Grande Valley,TX,Bachelor's,Public,0.9419,49620.0,12950.0,0.509,28666.0,4831.0,10.271165390188367
+Paul Quinn College,TX,Bachelor's,Private Nonprofit,0.4028,29288.0,23373.0,0.2687,620.0,12709.0,2.304508615941459
+Prairie View A & M University,TX,Bachelor's,Public,0.7931,45411.0,27000.0,0.432,8877.0,13570.0,3.3464259395725864
+Rice University,TX,Bachelor's,Private Nonprofit,0.08,89718.0,11000.0,0.9464,4776.0,13370.0,6.71039640987285
+Saint Edward's University,TX,Bachelor's,Private Nonprofit,0.8142,58826.0,24803.0,0.6259,2493.0,25578.0,2.299867073266088
+University of St Thomas,TX,Bachelor's,Private Nonprofit,0.8992,59224.0,19928.0,0.6877,3220.0,19359.0,3.059248928147115
+Sam Houston State University,TX,Bachelor's,Public,0.9026,54211.0,21983.0,0.5476,17743.0,16404.0,3.3047427456717875
+Schreiner University,TX,Bachelor's,Private Nonprofit,0.882,52228.0,23250.0,0.4318,1053.0,21507.0,2.4284186543915935
+St. Mary's University,TX,Bachelor's,Private Nonprofit,0.9776,56955.0,25563.0,0.5893,1951.0,21145.0,2.69354457318515
+Southern Methodist University,TX,Bachelor's,Private Nonprofit,0.6335,78354.0,19500.0,0.8427,7277.0,40892.0,1.9161205125696958
+Nelson University,TX,Bachelor's,Private Nonprofit,0.8902,46238.0,24725.0,0.4156,1479.0,21662.0,2.134521281506786
+Southwestern University,TX,Bachelor's,Private Nonprofit,0.4305,56878.0,25000.0,0.7279,1440.0,29224.0,1.9462770325759648
+Stephen F Austin State University,TX,Bachelor's,Public,0.9399,49634.0,23409.0,0.5333,8728.0,14260.0,3.4806451612903224
+Texas State University,TX,Bachelor's,Public,0.8932,56906.0,21000.0,0.5528,36177.0,16805.0,3.386254091044332
+Southwestern Adventist University,TX,Bachelor's,Private Nonprofit,0.7836,52946.0,26998.0,0.5234,570.0,22778.0,2.3244358591623495
+Sul Ross State University,TX,Bachelor's,Public,0.9871,41871.0,15900.0,0.2994,1396.0,13286.0,3.151512870690953
+Tarleton State University,TX,Bachelor's,Public,0.8955,53040.0,19606.0,0.4821,12673.0,20783.0,2.5520858393879613
+Texas A&M University-Kingsville,TX,Bachelor's,Public,0.9092,51450.0,22934.0,0.4187,4748.0,12090.0,4.255583126550868
+Texas A&M University-College Station,TX,Bachelor's,Public,0.5743,72097.0,17804.0,0.8391,59615.0,21315.0,3.382453671123622
+The University of Texas at Arlington,TX,Bachelor's,Public,0.799,63199.0,17527.0,0.5402,32294.0,13951.0,4.530069529066017
+The University of Texas at Austin,TX,Bachelor's,Public,0.2664,75121.0,20500.0,0.889,42855.0,19857.0,3.7830991589867553
+The University of Texas at Dallas,TX,Bachelor's,Public,0.6513,68227.0,18000.0,0.7569,21751.0,18267.0,3.7349865878359885
+The University of Texas at El Paso,TX,Bachelor's,Public,0.9992,50923.0,18000.0,0.5017,21005.0,9403.0,5.41561203871105
+The University of Texas at Tyler,TX,Bachelor's,Public,0.9402,57053.0,17137.0,0.5413,7440.0,13323.0,4.2822937776777
+Texas Christian University,TX,Bachelor's,Private Nonprofit,0.4449,68424.0,21500.0,0.8551,11026.0,36660.0,1.8664484451718495
+Texas College,TX,Bachelor's,Private Nonprofit,,33752.0,31000.0,0.1375,614.0,10958.0,3.080124110239095
+Texas Lutheran University,TX,Bachelor's,Private Nonprofit,0.9571,53863.0,25000.0,0.5385,1304.0,24654.0,2.1847570373975826
+The University of Texas Permian Basin,TX,Bachelor's,Public,0.9489,56073.0,17750.0,0.3967,3911.0,12723.0,4.407215279415232
+The University of Texas at San Antonio,TX,Bachelor's,Public,0.8679,57131.0,20500.0,0.5264,30580.0,10836.0,5.27233296419343
+Texas Southern University,TX,Bachelor's,Public,0.9691,38924.0,29000.0,0.2216,6844.0,16590.0,2.346232670283303
+Texas Tech University,TX,Bachelor's,Public,0.7265,62454.0,21500.0,0.6869,32394.0,19070.0,3.2749868904037758
+Texas Wesleyan University,TX,Bachelor's,Private Nonprofit,0.6916,54053.0,23125.0,0.3154,1741.0,24066.0,2.246031746031746
+Texas Woman's University,TX,Bachelor's,Public,0.9612,56544.0,19218.0,0.4906,8767.0,11963.0,4.726573601939313
+Trinity University,TX,Bachelor's,Private Nonprofit,0.2592,71668.0,22954.0,0.8397,2505.0,23464.0,3.054381179679509
+Wayland Baptist University,TX,Bachelor's,Private Nonprofit,0.5596,51838.0,23106.0,0.1929,2041.0,20590.0,2.5176299174356482
+West Texas A & M University,TX,Bachelor's,Public,0.9868,50741.0,19500.0,0.5504,6917.0,19487.0,2.6038384564068355
+Wiley University,TX,Bachelor's,Private Nonprofit,,33159.0,24989.0,0.2424,712.0,7092.0,4.675549915397631
+Brigham Young University,UT,Bachelor's,Private Nonprofit,0.6778,75790.0,11069.0,0.8098,32952.0,15564.0,4.869570804420458
+Brigham Young University-Hawaii,HI,Bachelor's,Private Nonprofit,0.4696,52064.0,9413.0,0.5264,2889.0,16774.0,3.1038511982830572
+Eagle Gate College-Murray,UT,Bachelor's,Private For-Profit,,37518.0,43021.0,0.48,351.0,27345.0,1.3720241360394954
+University of Utah,UT,Bachelor's,Public,0.8598,67170.0,19000.0,0.6505,27264.0,16200.0,4.146296296296296
+Westminster University,UT,Bachelor's,Private Nonprofit,0.6657,66215.0,22250.0,0.6381,823.0,27094.0,2.443899018232819
+Bennington College,VT,Bachelor's,Private Nonprofit,0.4453,38289.0,26000.0,0.7121,780.0,30947.0,1.2372443209357935
+Champlain College,VT,Bachelor's,Private Nonprofit,0.8292,58386.0,26814.0,0.6523,2752.0,35860.0,1.628165086447295
+Middlebury College,VT,Bachelor's,Private Nonprofit,0.1075,76310.0,13857.0,0.914,2738.0,31483.0,2.423847790871264
+Norwich University,VT,Bachelor's,Private Nonprofit,0.7444,65575.0,25000.0,0.6021,2428.0,22257.0,2.946264096688682
+Saint Michael's College,VT,Bachelor's,Private Nonprofit,0.8451,61317.0,26922.0,0.7277,1092.0,25239.0,2.4294544157850946
+Sterling College,VT,Bachelor's,Private Nonprofit,0.6667,30573.0,23000.0,0.3158,50.0,21854.0,1.3989658643726548
+Vermont State University,VT,Bachelor's,Public,0.8167,50331.0,15000.0,0.4722,3590.0,18212.0,2.763617395124094
+University of Vermont,VT,Bachelor's,Public,0.653,62472.0,20951.0,0.7859,11743.0,19343.0,3.229695497079047
+Averett University,VA,Bachelor's,Private Nonprofit,0.5659,51516.0,25000.0,0.4814,1231.0,22925.0,2.2471537622682662
+Bluefield University,VA,Bachelor's,Private Nonprofit,0.5931,48896.0,21855.0,0.1778,614.0,25573.0,1.9120165799867048
+Bridgewater College,VA,Bachelor's,Private Nonprofit,0.9172,53453.0,26000.0,0.5305,1400.0,17800.0,3.002977528089888
+William & Mary,VA,Bachelor's,Public,0.3407,73490.0,18500.0,0.8942,7055.0,19096.0,3.8484499371596144
+Regent University,VA,Bachelor's,Private Nonprofit,0.3812,44498.0,24534.0,0.5692,4729.0,19923.0,2.233498971038498
+Christopher Newport University,VA,Bachelor's,Public,0.8604,60509.0,25000.0,0.7164,4365.0,23015.0,2.6291114490549643
+Emory & Henry University,VA,Bachelor's,Private Nonprofit,0.8365,47385.0,26332.0,0.5634,1078.0,19061.0,2.485966108808562
+Eastern Mennonite University,VA,Bachelor's,Private Nonprofit,1.0,54869.0,24813.0,0.67,754.0,24588.0,2.231535708475679
+Ferrum College,VA,Bachelor's,Private Nonprofit,0.8898,44296.0,27000.0,0.319,699.0,20082.0,2.2057563987650632
+George Mason University,VA,Bachelor's,Public,0.8748,76343.0,19500.0,0.6784,27752.0,17915.0,4.261401060563774
+Hampden-Sydney College,VA,Bachelor's,Private Nonprofit,0.4092,67640.0,26000.0,0.6217,946.0,22400.0,3.0196428571428573
+Hampton University,VA,Bachelor's,Private Nonprofit,0.6225,59159.0,25442.0,0.5716,3727.0,25319.0,2.3365456771594455
+Hollins University,VA,Bachelor's,Private Nonprofit,0.6795,40075.0,27000.0,0.6465,665.0,20896.0,1.917831163859112
+James Madison University,VA,Bachelor's,Public,0.7152,69954.0,20093.0,0.7972,20888.0,23322.0,2.9994854643684077
+Liberty University,VA,Bachelor's,Private Nonprofit,0.9898,44813.0,24500.0,0.6533,50012.0,29357.0,1.5264843137922812
+Longwood University,VA,Bachelor's,Public,0.9022,52347.0,25000.0,0.6123,3015.0,19066.0,2.7455680268540856
+University of Lynchburg,VA,Bachelor's,Private Nonprofit,0.4301,56380.0,27000.0,0.5736,1577.0,22235.0,2.535642005846638
+Mary Baldwin University,VA,Bachelor's,Private Nonprofit,,44427.0,26586.0,0.393,1090.0,12756.0,3.4828316086547506
+University of Mary Washington,VA,Bachelor's,Public,0.7978,60613.0,20500.0,0.6641,3566.0,20667.0,2.932839792906566
+Marymount University,VA,Bachelor's,Private Nonprofit,0.9316,67516.0,25000.0,0.5351,1810.0,29137.0,2.3171912001921955
+Norfolk State University,VA,Bachelor's,Public,0.8777,44666.0,29000.0,0.385,5392.0,15282.0,2.922784975788509
+Old Dominion University,VA,Bachelor's,Public,0.9036,54914.0,24000.0,0.4632,17514.0,14638.0,3.7514687798879627
+Radford University,VA,Bachelor's,Public,0.8953,53739.0,24000.0,0.4866,6038.0,14578.0,3.686308135546714
+Randolph-Macon College,VA,Bachelor's,Private Nonprofit,0.8661,58448.0,27000.0,0.7048,1639.0,27866.0,2.0974664465657074
+Randolph College,VA,Bachelor's,Private Nonprofit,0.9371,53409.0,26950.0,0.4639,658.0,15921.0,3.354625965705672
+University of Richmond,VA,Bachelor's,Private Nonprofit,0.222,76178.0,21000.0,0.852,2980.0,31309.0,2.433102302852215
+Roanoke College,VA,Bachelor's,Private Nonprofit,0.8306,58047.0,27000.0,0.6736,1767.0,24503.0,2.3689752275231606
+Shenandoah University,VA,Bachelor's,Private Nonprofit,0.7695,58433.0,25000.0,0.6682,2116.0,30298.0,1.9286091491187538
+Southern Virginia University,VA,Bachelor's,Private Nonprofit,0.9642,50002.0,24224.0,0.3347,936.0,22213.0,2.2510241750326387
+Strayer University-Virginia,VA,Bachelor's,Private For-Profit,,40092.0,40621.0,0.3636,1668.0,19578.0,2.047808764940239
+Sweet Briar College,VA,Bachelor's,Private Nonprofit,0.7554,51943.0,27000.0,0.5182,443.0,17758.0,2.925047865750648
+University of Virginia's College at Wise,VA,Bachelor's,Public,0.2854,45325.0,16750.0,0.4706,1101.0,9210.0,4.92128121606949
+Virginia Polytechnic Institute and State University,VA,Bachelor's,Public,0.5478,81698.0,21500.0,0.8622,30923.0,24953.0,3.274075261491604
+Virginia Commonwealth University,VA,Bachelor's,Public,0.9262,58128.0,21500.0,0.6318,20753.0,23433.0,2.480604276020996
+University of Virginia-Main Campus,VA,Bachelor's,Public,0.1681,86863.0,17500.0,0.956,17597.0,21565.0,4.027961975423139
+Virginia Military Institute,VA,Bachelor's,Public,0.7125,77369.0,22996.0,0.7621,1527.0,17113.0,4.521065856366505
+Virginia State University,VA,Bachelor's,Public,0.8863,45543.0,26500.0,0.3944,5074.0,15840.0,2.8751893939393938
+Virginia Union University,VA,Bachelor's,Private Nonprofit,0.9799,38275.0,29000.0,0.3415,1203.0,13235.0,2.8919531545145447
+Virginia Wesleyan University,VA,Bachelor's,Private Nonprofit,0.7287,50074.0,27000.0,0.4164,1256.0,19676.0,2.544927830859931
+Washington and Lee University,VA,Bachelor's,Private Nonprofit,0.1397,94810.0,19500.0,0.9388,1881.0,23781.0,3.9867961818258273
+Central Washington University,WA,Bachelor's,Public,0.9062,61580.0,19500.0,0.5361,7833.0,18476.0,3.3329725048711842
+Cornish College of the Arts,WA,Bachelor's,Private Nonprofit,0.6221,33696.0,27000.0,0.5643,488.0,40062.0,0.8410963007338625
+Eastern Washington University,WA,Bachelor's,Public,0.9075,57897.0,19500.0,0.4349,6222.0,13886.0,4.169451245859139
+The Evergreen State College,WA,Bachelor's,Public,0.9637,45320.0,20500.0,0.4074,2160.0,24319.0,1.8635634688926355
+Gonzaga University,WA,Bachelor's,Private Nonprofit,0.8169,78892.0,24454.0,0.8629,5198.0,35119.0,2.246419317178735
+Heritage University,WA,Bachelor's,Private Nonprofit,,49416.0,14573.0,0.5368,812.0,14598.0,3.385121249486231
+Northwest University,WA,Bachelor's,Private Nonprofit,0.832,54914.0,20891.0,0.7078,645.0,22288.0,2.4638370423546303
+Pacific Lutheran University,WA,Bachelor's,Private Nonprofit,0.7802,66990.0,22578.0,0.6857,2401.0,19589.0,3.4197764051253254
+University of Puget Sound,WA,Bachelor's,Private Nonprofit,0.7225,69594.0,25000.0,0.6799,1594.0,38394.0,1.8126269729645257
+Saint Martin's University,WA,Bachelor's,Private Nonprofit,0.898,62092.0,22500.0,0.519,1158.0,28119.0,2.2081866353711015
+Seattle Pacific University,WA,Bachelor's,Private Nonprofit,0.834,64506.0,24000.0,0.6195,1762.0,24488.0,2.634188173799412
+Seattle University,WA,Bachelor's,Private Nonprofit,0.7692,75272.0,19883.0,0.7551,4062.0,34662.0,2.17160002308003
+Walla Walla University,WA,Bachelor's,Private Nonprofit,,61885.0,26842.0,0.599,1252.0,23329.0,2.652706931287239
+Washington State University,WA,Bachelor's,Public,0.8664,68905.0,19500.0,0.605,21099.0,14971.0,4.6025649589205795
+University of Washington-Seattle Campus,WA,Bachelor's,Public,0.3915,78466.0,14615.0,0.8518,31942.0,14091.0,5.568518912781208
+Western Washington University,WA,Bachelor's,Public,0.9325,62569.0,18500.0,0.6464,13544.0,21193.0,2.95234275468315
+Whitman College,WA,Bachelor's,Private Nonprofit,0.3815,67589.0,18437.0,0.8052,1531.0,33313.0,2.0289076336565306
+Whitworth University,WA,Bachelor's,Private Nonprofit,0.8978,58561.0,25000.0,0.7089,1858.0,26534.0,2.2070174116228234
+Appalachian Bible College,WV,Bachelor's,Private Nonprofit,0.7778,37467.0,11000.0,0.7105,193.0,11579.0,3.2357716555833838
+Bethany College,WV,Bachelor's,Private Nonprofit,0.5879,44512.0,27000.0,0.4682,614.0,18605.0,2.3924751410911047
+Bluefield State University,WV,Bachelor's,Public,0.9723,38217.0,18250.0,0.37,1042.0,13684.0,2.792823735749781
+University of Charleston,WV,Bachelor's,Private Nonprofit,0.6152,55774.0,19500.0,0.4555,2259.0,22107.0,2.5229112950649117
+Concord University,WV,Bachelor's,Public,0.9256,42703.0,18900.0,0.3897,1504.0,9966.0,4.284868553080473
+Davis & Elkins College,WV,Bachelor's,Private Nonprofit,0.9433,43411.0,27000.0,0.3929,661.0,18273.0,2.375690910085919
+Fairmont State University,WV,Bachelor's,Public,0.9862,46857.0,21000.0,0.4425,2590.0,9032.0,5.187887511071745
+Marshall University,WV,Bachelor's,Public,0.9573,46354.0,23250.0,0.5123,7266.0,7502.0,6.178885630498534
+Salem University,WV,Bachelor's,Private For-Profit,,34642.0,24694.0,0.1992,892.0,12303.0,2.815735999349752
+Shepherd University,WV,Bachelor's,Public,0.9678,49358.0,21600.0,0.5103,2344.0,11363.0,4.3437472498459915
+West Virginia State University,WV,Bachelor's,Public,0.9596,40492.0,23338.0,0.3918,1321.0,11139.0,3.6351557590447974
+West Liberty University,WV,Bachelor's,Public,0.9727,43296.0,23250.0,0.5953,1511.0,15366.0,2.817649355720422
+West Virginia University Institute of Technology,WV,Bachelor's,Public,0.3668,55939.0,22500.0,0.3296,981.0,9337.0,5.991110635107637
+West Virginia Wesleyan College,WV,Bachelor's,Private Nonprofit,0.9334,51593.0,27000.0,0.5714,954.0,18083.0,2.853121716529337
+West Virginia University,WV,Bachelor's,Public,0.89,55939.0,22500.0,0.6466,17385.0,15634.0,3.5780350518101574
+Wheeling University,WV,Bachelor's,Private Nonprofit,0.6316,57949.0,25125.0,0.2333,589.0,20503.0,2.826366873140516
+Alverno College,WI,Bachelor's,Private Nonprofit,0.8574,53145.0,27000.0,0.4918,631.0,22540.0,2.3578083407275954
+Bellin College,WI,Bachelor's,Private Nonprofit,0.9718,76222.0,18000.0,0.6304,372.0,37408.0,2.0375855431993157
+Beloit College,WI,Bachelor's,Private Nonprofit,0.6304,53260.0,25738.0,0.7105,926.0,21526.0,2.4742172256805723
+Carroll University,WI,Bachelor's,Private Nonprofit,0.6684,58009.0,27000.0,0.707,2523.0,15193.0,3.818139932863819
+Carthage College,WI,Bachelor's,Private Nonprofit,0.8706,56950.0,26000.0,0.6426,2660.0,26565.0,2.1437982307547525
+Concordia University-Wisconsin,WI,Bachelor's,Private Nonprofit,0.782,56075.0,25750.0,0.6835,2197.0,36201.0,1.5489903593823375
+Edgewood College,WI,Bachelor's,Private Nonprofit,0.7573,59728.0,24424.0,0.6024,1107.0,26113.0,2.2872898556274652
+Lakeland University,WI,Bachelor's,Private Nonprofit,0.8628,55961.0,25000.0,0.4245,1212.0,24212.0,2.3112919213613083
+Lawrence University,WI,Bachelor's,Private Nonprofit,0.6394,55789.0,26000.0,0.7677,1396.0,23401.0,2.3840434169479936
+Maranatha Baptist University,WI,Bachelor's,Private Nonprofit,0.719,45593.0,14143.0,0.6357,541.0,26005.0,1.7532397615843107
+Marian University,WI,Bachelor's,Private Nonprofit,0.7498,53501.0,25000.0,0.4416,1010.0,21937.0,2.438847609062315
+Marquette University,WI,Bachelor's,Private Nonprofit,0.8134,78257.0,23940.0,0.8321,7660.0,31487.0,2.485374916632261
+Milwaukee Institute of Art & Design,WI,Bachelor's,Private Nonprofit,0.6054,41174.0,27000.0,0.6695,837.0,26541.0,1.551335669341773
+Milwaukee School of Engineering,WI,Bachelor's,Private Nonprofit,0.5893,89070.0,27000.0,0.6711,2654.0,22453.0,3.9669531911103193
+Mount Mary University,WI,Bachelor's,Private Nonprofit,0.6233,48745.0,25288.0,0.4296,631.0,20144.0,2.419827243844321
+Northland College,WI,Bachelor's,Private Nonprofit,0.7497,44560.0,25450.0,0.4966,269.0,36119.0,1.2336997148315292
+Ripon College,WI,Bachelor's,Private Nonprofit,0.7984,54902.0,27000.0,0.633,688.0,20216.0,2.7157696873763357
+Saint Norbert College,WI,Bachelor's,Private Nonprofit,0.8574,58363.0,26731.0,0.7129,1662.0,26172.0,2.229978603087269
+Viterbo University,WI,Bachelor's,Private Nonprofit,0.7243,55660.0,25000.0,0.6838,1249.0,21260.0,2.6180620884289745
+University of Wisconsin-Whitewater,WI,Bachelor's,Public,0.8572,55356.0,23188.0,0.589,9405.0,14158.0,3.9098742760276877
+University of Wisconsin-Eau Claire,WI,Bachelor's,Public,0.8234,58561.0,20909.0,0.6381,8895.0,16550.0,3.538429003021148
+University of Wisconsin-Green Bay,WI,Bachelor's,Public,0.8859,52528.0,18500.0,0.4822,6341.0,13369.0,3.9290896850923778
+University of Wisconsin-La Crosse,WI,Bachelor's,Public,0.755,60378.0,22500.0,0.7096,9277.0,16210.0,3.7247378161628624
+Wisconsin Lutheran College,WI,Bachelor's,Private Nonprofit,0.7816,54664.0,26000.0,0.6357,943.0,23245.0,2.3516455151645514
+University of Wisconsin-Oshkosh,WI,Bachelor's,Public,0.865,55548.0,21500.0,0.4614,6877.0,14305.0,3.883117790982174
+University of Wisconsin-Parkside,WI,Bachelor's,Public,0.7539,51129.0,20492.0,0.404,2844.0,11772.0,4.3432721712538225
+University of Wisconsin-Stout,WI,Bachelor's,Public,0.8767,58084.0,23000.0,0.5486,5842.0,17490.0,3.3209834190966268
+University of Wisconsin-Superior,WI,Bachelor's,Public,0.9301,49606.0,22500.0,0.4188,1807.0,12220.0,4.059410801963994
+University of Wisconsin-Madison,WI,Bachelor's,Public,0.452,73792.0,20484.0,0.8955,36902.0,17354.0,4.252160885098537
+University of Wisconsin-Milwaukee,WI,Bachelor's,Public,0.9068,54990.0,23000.0,0.4932,16758.0,15014.0,3.662581590515519
+University of Wisconsin-Platteville,WI,Bachelor's,Public,0.8938,61760.0,21977.0,0.5576,5837.0,16032.0,3.852295409181637
+University of Wisconsin-River Falls,WI,Bachelor's,Public,0.8172,54458.0,20500.0,0.57,4205.0,14054.0,3.8749110573502206
+University of Wisconsin-Stevens Point,WI,Bachelor's,Public,0.918,52021.0,21503.0,0.5078,7306.0,14559.0,3.5731162854591663
+University of Wyoming,WY,Bachelor's,Public,0.9688,56880.0,18000.0,0.5884,7944.0,13599.0,4.182660489741893
+University of Guam,GU,Bachelor's,Public,,35946.0,16786.0,0.369,2515.0,8598.0,4.180739706908583
+Universidad Adventista de las Antillas,PR,Bachelor's,Private Nonprofit,1.0,28465.0,15750.0,0.3636,830.0,9919.0,2.8697449339651175
+Atlantic University,PR,Bachelor's,Private Nonprofit,,25272.0,5457.0,0.3941,1451.0,6425.0,3.933385214007782
+Universidad Central de Bayamon,PR,Bachelor's,Private Nonprofit,0.6594,25021.0,9393.0,0.3438,539.0,4827.0,5.183550859747255
+Albizu University-San Juan,PR,Bachelor's,Private Nonprofit,1.0,41544.0,5500.0,0.6703,728.0,9732.0,4.268803945745993
+Caribbean University-Carolina,PR,Bachelor's,Private Nonprofit,,22842.0,10500.0,0.4444,99.0,5791.0,3.9443964772923503
+Pontifical Catholic University of Puerto Rico-Arecibo,PR,Bachelor's,Private Nonprofit,0.9378,24908.0,15500.0,0.5395,273.0,11117.0,2.240532517765584
+Pontifical Catholic University of Puerto Rico-Ponce,PR,Bachelor's,Private Nonprofit,0.9808,24908.0,15500.0,0.4859,3874.0,13192.0,1.888114008489994
+Universidad Teologica del Caribe,PR,Bachelor's,Private Nonprofit,,23536.0,12050.0,0.3889,173.0,9045.0,2.6021006080707574
+Universidad Ana G. Mendez-Cupey Campus,PR,Bachelor's,Private Nonprofit,,24490.0,14250.0,0.3085,4540.0,7646.0,3.2029819513471094
+Puerto Rico Conservatory of Music,PR,Bachelor's,Public,0.7835,19474.0,8875.0,0.6667,307.0,7260.0,2.6823691460055095
+Inter American University of Puerto Rico-San German,PR,Bachelor's,Private Nonprofit,0.4248,25416.0,8500.0,0.4316,2569.0,9148.0,2.778312199387844
+Inter American University of Puerto Rico-Aguadilla,PR,Bachelor's,Private Nonprofit,0.4176,24776.0,6250.0,0.4288,2906.0,8742.0,2.8341340654312512
+Inter American University of Puerto Rico-Arecibo,PR,Bachelor's,Private Nonprofit,0.382,24539.0,9000.0,0.3892,2220.0,9217.0,2.662363024845394
+Inter American University of Puerto Rico-Barranquitas,PR,Bachelor's,Private Nonprofit,0.8595,23204.0,5200.0,0.3802,937.0,8726.0,2.6591794636717854
+Inter American University of Puerto Rico-Metro,PR,Bachelor's,Private Nonprofit,0.6972,30821.0,10975.0,0.3881,2607.0,9788.0,3.1488557417245606
+Inter American University of Puerto Rico-Ponce,PR,Bachelor's,Private Nonprofit,0.3373,26721.0,6375.0,0.4144,2404.0,9026.0,2.9604475958342564
+Inter American University of Puerto Rico-Fajardo,PR,Bachelor's,Private Nonprofit,0.2654,23132.0,5750.0,0.3767,1072.0,9230.0,2.506175514626219
+Inter American University of Puerto Rico-Bayamon,PR,Bachelor's,Private Nonprofit,0.3962,29936.0,8250.0,0.3492,3476.0,9284.0,3.2244722102542007
+University of Puerto Rico-Aguadilla,PR,Bachelor's,Public,0.814,27997.0,5500.0,0.4633,1883.0,7765.0,3.6055376690276884
+University of Puerto Rico-Arecibo,PR,Bachelor's,Public,0.5918,30512.0,4500.0,0.52,2669.0,10680.0,2.856928838951311
+University of Puerto Rico-Bayamon,PR,Bachelor's,Public,0.3533,34409.0,5500.0,0.3706,2851.0,8484.0,4.055752003771806
+University of Puerto Rico-Carolina,PR,Bachelor's,Public,0.5454,30626.0,5500.0,0.3727,2404.0,12945.0,2.365855542680572
+University of Puerto Rico at Cayey,PR,Bachelor's,Public,0.53,30958.0,5000.0,0.4983,2069.0,10176.0,3.042256289308176
+University of Puerto Rico-Humacao,PR,Bachelor's,Public,0.548,29521.0,5500.0,0.4712,2529.0,12675.0,2.3290729783037474
+University of Puerto Rico-Mayaguez,PR,Bachelor's,Public,0.5652,48992.0,8250.0,0.491,9539.0,17936.0,2.7314897413024086
+University of Puerto Rico at Ponce,PR,Bachelor's,Public,0.5245,31394.0,5500.0,0.4618,2278.0,10990.0,2.856596906278435
+University of Puerto Rico-Rio Piedras,PR,Bachelor's,Public,0.5459,35723.0,5500.0,0.5026,8572.0,9175.0,3.893514986376022
+Universidad Ana G. Mendez-Carolina Campus,PR,Bachelor's,Private Nonprofit,,24328.0,14500.0,0.3426,4468.0,7761.0,3.1346475969591547
+Universidad del Sagrado Corazon,PR,Bachelor's,Private Nonprofit,0.5802,31754.0,16250.0,0.5207,4442.0,12924.0,2.4569792633859486
+Universidad Politecnica de Puerto Rico,PR,Bachelor's,Private Nonprofit,,47540.0,22564.0,0.2808,3594.0,17540.0,2.710376282782212
+Pontifical Catholic University of Puerto Rico-Mayaguez,PR,Bachelor's,Private Nonprofit,0.9917,24908.0,15500.0,0.3989,555.0,11502.0,2.1655364284472265
+Universidad Ana G. Mendez-Gurabo Campus,PR,Bachelor's,Private Nonprofit,,26223.0,13448.0,0.314,7868.0,7051.0,3.7190469436959295
+University of the Virgin Islands,VI,Bachelor's,Public,0.9898,38681.0,16800.0,0.2823,1518.0,7469.0,5.178872673718034
+Stanford University,CA,Bachelor's,Private Nonprofit,0.0361,124080.0,12000.0,0.9192,7554.0,13807.0,8.986745853552545
+Purdue University-Main Campus,IN,Bachelor's,Public,0.4987,72424.0,19500.0,0.831,44503.0,14600.0,4.960547945205479
+Parker University,TX,Bachelor's,Private Nonprofit,,42091.0,12288.0,0.7407,607.0,29135.0,1.444688518963446
+Mid-America Christian University,OK,Bachelor's,Private Nonprofit,0.9176,46116.0,26394.0,0.4423,1666.0,16692.0,2.762760603882099
+Landmark College,VT,Bachelor's,Private Nonprofit,0.4944,29813.0,17500.0,0.4302,455.0,56954.0,0.5234575271271552
+South University-Columbia,SC,Bachelor's,Private For-Profit,,34421.0,26123.0,0.2333,450.0,27693.0,1.24294948181851
+University of Massachusetts Global,CA,Bachelor's,Public,,65703.0,24276.0,0.4286,4491.0,32654.0,2.012096527224842
+New College of Florida,FL,Bachelor's,Public,0.732,48082.0,17375.0,0.6667,843.0,7195.0,6.682696316886727
+Caribbean University-Ponce,PR,Bachelor's,Private Nonprofit,,22842.0,10500.0,0.3667,414.0,4964.0,4.601531023368252
+Caribbean University-Vega Baja,PR,Bachelor's,Private Nonprofit,,22842.0,10500.0,0.5,152.0,5235.0,4.363323782234957
+University of Advancing Technology,AZ,Bachelor's,Private For-Profit,0.9806,50719.0,28812.0,0.3514,855.0,28522.0,1.778241357548559
+California State University-San Marcos,CA,Bachelor's,Public,0.951,62908.0,17350.0,0.5456,14877.0,10229.0,6.149965783556555
+Nossi College of Art and Design,TN,Bachelor's,Private For-Profit,0.4631,35113.0,33498.0,0.418,247.0,24044.0,1.4603643320578938
+Northwest College of Art & Design,WA,Bachelor's,Private For-Profit,0.6598,31167.0,30750.0,0.5769,139.0,16418.0,1.8983432817639176
+University of Washington-Bothell Campus,WA,Bachelor's,Public,0.906,78466.0,14615.0,0.6532,5457.0,12319.0,6.369510512216901
+University of Washington-Tacoma Campus,WA,Bachelor's,Public,0.8252,78466.0,14615.0,0.6324,4185.0,10163.0,7.720751746531536
+Provo College,UT,Bachelor's,Private For-Profit,,39645.0,41733.0,0.5135,669.0,27053.0,1.4654566961150335
+Beacon College,FL,Bachelor's,Private Nonprofit,0.4347,29420.0,25000.0,0.6023,506.0,53517.0,0.5497318609040118
+Everglades University,FL,Bachelor's,Private Nonprofit,0.8145,47597.0,38996.0,0.6136,2789.0,27371.0,1.7389572905630046
+College of Biblical Studies-Houston,TX,Bachelor's,Private Nonprofit,,39260.0,25570.0,0.4,419.0,672.0,58.42261904761905
+Soka University of America,CA,Bachelor's,Private Nonprofit,0.4338,55017.0,15650.0,0.9182,484.0,18260.0,3.0129791894852134
+California State University-Monterey Bay,CA,Bachelor's,Public,0.974,59247.0,12750.0,0.5909,6819.0,13663.0,4.336309741638001
+Capella University,MN,Bachelor's,Private For-Profit,,42189.0,14968.0,0.2,18364.0,17956.0,2.349576743149922
+Trine University-Regional/Non-Traditional Campuses,IN,Bachelor's,Private Nonprofit,0.3986,57165.0,25000.0,0.0,607.0,15788.0,3.6207879402077525
+Arizona College of Nursing-Tempe,AZ,Bachelor's,Private For-Profit,1.0,34657.0,9500.0,0.8889,1202.0,31681.0,1.0939364287743443
+Eastern International College-Jersey City,NJ,Bachelor's,Private For-Profit,0.6963,35008.0,24751.0,0.3412,495.0,21111.0,1.6582824120126949
+Embry-Riddle Aeronautical University-Worldwide,FL,Bachelor's,Private Nonprofit,0.5791,84131.0,23666.0,0.2055,9139.0,18725.0,4.492977303070761
+Western Governors University,UT,Bachelor's,Private Nonprofit,,60615.0,11116.0,0.4618,155088.0,12548.0,4.830650302837106
+California Aeronautical University,CA,Bachelor's,Private For-Profit,,38361.0,30705.0,0.3019,347.0,36126.0,1.0618667995349609
+Florida Gulf Coast University,FL,Bachelor's,Public,0.6344,54560.0,17622.0,0.574,13874.0,12568.0,4.341183959261617
+Los Angeles Film School,CA,Bachelor's,Private For-Profit,,31632.0,25250.0,0.4129,5472.0,30980.0,1.0210458360232408
+University of Connecticut-Waterbury Campus,CT,Bachelor's,Public,0.8666,73997.0,21500.0,0.5273,733.0,10875.0,6.80432183908046
+University of Connecticut-Avery Point,CT,Bachelor's,Public,0.8818,73997.0,21500.0,0.6162,454.0,13807.0,5.359382921706381
+University of Connecticut-Stamford,CT,Bachelor's,Public,0.8298,73997.0,21500.0,0.5654,2432.0,16798.0,4.4051077509227285
+American InterContinental University-Atlanta,GA,Bachelor's,Private For-Profit,,36144.0,31000.0,0.2083,734.0,16482.0,2.192937750273025
+The King's University,TX,Bachelor's,Private Nonprofit,0.6064,41471.0,27000.0,0.4737,251.0,14140.0,2.932885431400283
+Pillar College,NJ,Bachelor's,Private Nonprofit,,45577.0,21483.0,0.3846,498.0,8470.0,5.38099173553719
+Oregon State University-Cascades Campus,OR,Bachelor's,Public,0.6311,64010.0,21221.0,0.5556,1044.0,18048.0,3.5466533687943262
+Nevada State University,NV,Bachelor's,Public,0.8682,53166.0,19691.0,0.3358,3762.0,14068.0,3.7792152402615864
+California State University-Channel Islands,CA,Bachelor's,Public,0.9481,62152.0,15000.0,0.5132,5013.0,9849.0,6.310488374454259
+Franklin W Olin College of Engineering,MA,Bachelor's,Private Nonprofit,0.252,129455.0,19500.0,0.9639,377.0,25171.0,5.143021731357514
+University of Arkansas Grantham,AR,Bachelor's,Public,,63496.0,21956.0,0.4304,2833.0,8370.0,7.586140979689366
+Faith International University,WA,Bachelor's,Private Nonprofit,,51006.0,17650.0,0.25,276.0,22662.0,2.250728091077575
+West Coast University-Los Angeles,CA,Bachelor's,Private For-Profit,,102672.0,32946.0,0.3125,2673.0,53020.0,1.9364768012070916
+DigiPen Institute of Technology,WA,Bachelor's,Private For-Profit,0.6442,79878.0,27000.0,0.6095,995.0,44446.0,1.7971920982765603
+Dewey University-Hato Rey,PR,Bachelor's,Private Nonprofit,,19761.0,5185.0,0.537,244.0,3577.0,5.524461839530333
+Strayer University-Tennessee,TN,Bachelor's,Private For-Profit,,40092.0,40621.0,0.0,1784.0,11645.0,3.4428510090167452
+Brookline College-Albuquerque,NM,Bachelor's,Private For-Profit,,29576.0,9500.0,0.4706,542.0,37459.0,0.7895565818628367
+Nightingale College,UT,Bachelor's,Private For-Profit,,27126.0,25250.0,0.2063,5986.0,30852.0,0.8792298716452742
+American InterContinental University System,AZ,Bachelor's,Private For-Profit,,36144.0,31000.0,0.0851,7111.0,15172.0,2.3822831531769046
+American InterContinental University-Houston,TX,Bachelor's,Private For-Profit,,36144.0,31000.0,0.0455,94.0,20249.0,1.7849770359030075
+University of California-Merced,CA,Bachelor's,Public,0.9053,64368.0,16144.0,0.6872,8372.0,11983.0,5.371609780522407
+Central Methodist University-College of Graduate and Extended Studies,MO,Bachelor's,Private Nonprofit,0.8753,48991.0,17619.0,0.0,2092.0,14601.0,3.355318128895281
+Ave Maria University,FL,Bachelor's,Private Nonprofit,0.4139,49520.0,20776.0,0.5394,1298.0,24860.0,1.99195494770716
+Ecclesia College,AR,Bachelor's,Private Nonprofit,0.7381,40650.0,13019.0,0.4,108.0,22075.0,1.8414496036240091
+Los Angeles College of Music,CA,Bachelor's,Private For-Profit,0.8771,31758.0,27938.0,0.4127,227.0,43590.0,0.72856159669649
+Harrisburg University of Science and Technology,PA,Bachelor's,Private Nonprofit,0.8735,52374.0,27000.0,0.3387,615.0,15376.0,3.406217481789802
+Eagle Gate College-Layton,UT,Bachelor's,Private For-Profit,,37518.0,43021.0,0.3846,226.0,25873.0,1.4500830982104898
+Georgia Gwinnett College,GA,Bachelor's,Public,0.955,47730.0,20076.0,0.2147,11344.0,15844.0,3.0124968442312547
+SUM Bible College and Theological Seminary,CA,Bachelor's,Private Nonprofit,0.4068,35418.0,26677.0,0.8481,198.0,21680.0,1.633671586715867
+Strayer University-Florida,FL,Bachelor's,Private For-Profit,,40092.0,40621.0,1.0,1107.0,16064.0,2.495766932270916
+American Public University System,WV,Bachelor's,Private For-Profit,,44409.0,21743.0,0.5716,40074.0,9597.0,4.627383557361676
+Gnomon,CA,Bachelor's,Private For-Profit,0.4182,114785.0,28332.0,1.0,294.0,51949.0,2.209570925330613
+Visible Music College,TN,Bachelor's,Private Nonprofit,0.2803,35933.0,9500.0,0.2286,79.0,27820.0,1.2916247304097772
+South University-Tampa,FL,Bachelor's,Private For-Profit,,34421.0,26123.0,0.2333,388.0,20434.0,1.6844964275227563
+Strayer University-Delaware,DE,Bachelor's,Private For-Profit,,40092.0,40621.0,,161.0,22593.0,1.7745319346700306
+Columbia Southern University,AL,Bachelor's,Private For-Profit,,63534.0,21339.0,0.3328,12176.0,14580.0,4.35761316872428
+Miami Regional University,FL,Bachelor's,Private For-Profit,,29081.0,22500.0,0.8448,312.0,22113.0,1.315108759553204
+Chamberlain University-Illinois,IL,Bachelor's,Private For-Profit,0.8264,92405.0,20919.0,0.4167,14027.0,31837.0,2.9024405565851055
+Chamberlain University-Ohio,OH,Bachelor's,Private For-Profit,0.875,92405.0,20919.0,0.2857,257.0,31544.0,2.9294002028911996
+Chamberlain University-Arizona,AZ,Bachelor's,Private For-Profit,0.9091,92405.0,20919.0,0.5,693.0,40096.0,2.304593974461293
+Providence Christian College,CA,Bachelor's,Private Nonprofit,1.0,46264.0,25000.0,0.2,168.0,25163.0,1.8385725072527124
+Polytechnic University of Puerto Rico-Orlando,FL,Bachelor's,Private Nonprofit,,47540.0,22564.0,0.3333,96.0,16577.0,2.8678289195873803
+University of Minnesota-Rochester,MN,Bachelor's,Public,0.71,69020.0,19500.0,0.574,568.0,13744.0,5.021827706635623
+Chamberlain University-Florida,FL,Bachelor's,Private For-Profit,0.9091,92405.0,20919.0,0.3333,821.0,31269.0,2.955163260737472
+West Coast University-Orange County,CA,Bachelor's,Private For-Profit,,102672.0,32946.0,0.6,3192.0,32879.0,3.1227227105447244
+West Coast University-Ontario,CA,Bachelor's,Private For-Profit,,102672.0,32946.0,0.3889,2671.0,49590.0,2.0704174228675134
+Strayer University-Georgia,GA,Bachelor's,Private For-Profit,,40092.0,40621.0,0.2143,4299.0,18318.0,2.188666885031117
+Strayer University-South Carolina,SC,Bachelor's,Private For-Profit,,40092.0,40621.0,0.1667,1868.0,17979.0,2.229934924078091
+South University-Richmond,VA,Bachelor's,Private For-Profit,,34421.0,26123.0,0.4211,232.0,30442.0,1.1307075750607714
+South University-Virginia Beach,VA,Bachelor's,Private For-Profit,,34421.0,26123.0,0.0833,240.0,27843.0,1.2362532773048882
+Touro University Worldwide,CA,Bachelor's,Private Nonprofit,,40803.0,25000.0,0.2857,454.0,19058.0,2.140990660090251
+Herzing University-Kenosha,WI,Bachelor's,Private Nonprofit,0.92,36909.0,21500.0,0.7222,522.0,23066.0,1.600147403104136
+Herzing University-Brookfield,WI,Bachelor's,Private Nonprofit,0.9306,36909.0,21500.0,0.4167,380.0,20514.0,1.799210295408014
+Texas A&M University-San Antonio,TX,Bachelor's,Public,0.928,54338.0,18401.0,0.4017,6599.0,11196.0,4.853340478742408
+Strayer University-Global Region,DC,Bachelor's,Private For-Profit,,40092.0,40621.0,0.1429,9376.0,17833.0,2.248191554982336
+Johnson & Wales University-Online,RI,Bachelor's,Private Nonprofit,0.9097,43418.0,26000.0,0.0,2202.0,20252.0,2.1438870235038516
+Chamberlain University-Virginia,VA,Bachelor's,Private For-Profit,0.9,92405.0,20919.0,1.0,557.0,33199.0,2.783366968884605
+Crestpoint University,AZ,Bachelor's,Private For-Profit,,42269.0,24853.0,0.3303,385.0,15670.0,2.6974473516273134
+Carolina College of Biblical Studies,NC,Bachelor's,Private Nonprofit,,24581.0,25750.0,0.0,159.0,21322.0,1.1528468248757153
+John Paul the Great Catholic University,CA,Bachelor's,Private Nonprofit,0.7963,56930.0,26968.0,0.6386,286.0,34666.0,1.6422431200600012
+University of Connecticut-Hartford Campus,CT,Bachelor's,Public,0.8833,73997.0,21500.0,0.6505,1525.0,16403.0,4.511186977991831
+Ottawa University-Surprise,AZ,Bachelor's,Private Nonprofit,0.7815,55552.0,21500.0,0.1818,836.0,33393.0,1.6635821878836883
+Chamberlain University-Missouri,MO,Bachelor's,Private For-Profit,1.0,92405.0,20919.0,1.0,284.0,30716.0,3.008366974866519
+Chamberlain University-Texas,TX,Bachelor's,Private For-Profit,0.8387,92405.0,20919.0,0.25,2270.0,32209.0,2.8689186252289733
+South University-Savannah Online,GA,Bachelor's,Private For-Profit,,34421.0,26123.0,0.0689,6433.0,28049.0,1.2271738742914187
+Criswell College,TX,Bachelor's,Private Nonprofit,1.0,43185.0,25346.0,0.5,132.0,21630.0,1.9965325936199723
+Chamberlain University-Georgia,GA,Bachelor's,Private For-Profit,0.9143,92405.0,20919.0,0.5,1940.0,33188.0,2.7842895022297216
+Chamberlain University-Indiana,IN,Bachelor's,Private For-Profit,1.0,92405.0,20919.0,0.0,144.0,16149.0,5.722026131649018
+Colorado State University Global,CO,Bachelor's,Public,0.984,76813.0,25000.0,,6563.0,16510.0,4.652513628104179
+West Coast University-Texas,TX,Bachelor's,Private For-Profit,,102672.0,32946.0,0.1111,1162.0,25992.0,3.9501385041551247
+Pennsylvania State University-World Campus,PA,Bachelor's,Public,0.9115,63435.0,25000.0,0.3415,7877.0,19550.0,3.244757033248082
+South University-Austin,TX,Bachelor's,Private For-Profit,,34421.0,26123.0,0.0,211.0,25680.0,1.3403816199376948
+Florida Institute of Technology-Online,FL,Bachelor's,Private Nonprofit,0.4018,43137.0,27000.0,,475.0,18405.0,2.343765281173594
+Augusta University,GA,Bachelor's,Public,0.8641,48472.0,20500.0,0.4881,5613.0,13787.0,3.5157757307608617
+Middle Georgia State University,GA,Bachelor's,Public,0.9968,40863.0,19000.0,0.2533,6574.0,12361.0,3.3058005015775422
+DeVry College of New York,NY,Bachelor's,Private For-Profit,1.0,45987.0,24807.0,0.3077,86.0,12855.0,3.577362893815636
+DeVry University-Florida,FL,Bachelor's,Private For-Profit,,45987.0,24807.0,0.3333,109.0,29477.0,1.5600977032940937
+DeVry University-Georgia,GA,Bachelor's,Private For-Profit,1.0,45987.0,24807.0,0.125,516.0,28229.0,1.6290693967196854
+DeVry University-New Jersey,NJ,Bachelor's,Private For-Profit,1.0,45987.0,24807.0,0.7143,62.0,26565.0,1.7311123658949745
+DeVry University-Ohio,OH,Bachelor's,Private For-Profit,1.0,45987.0,24807.0,0.3889,210.0,25001.0,1.8394064237430503
+DeVry University-Virginia,VA,Bachelor's,Private For-Profit,,45987.0,24807.0,0.0,13.0,36609.0,1.256166516430386
+University of North Georgia,GA,Bachelor's,Public,0.6794,50135.0,17750.0,0.3729,16146.0,9823.0,5.103837931385524
+University of Florida-Online,FL,Bachelor's,Public,0.6126,71588.0,15000.0,0.8468,4627.0,4815.0,14.867705088265836
+University of Phoenix-Arizona,AZ,Bachelor's,Private For-Profit,,37752.0,31553.0,0.2084,85991.0,13520.0,2.792307692307692
+West Coast University-Miami,FL,Bachelor's,Private For-Profit,,102672.0,32946.0,0.3333,961.0,32539.0,3.1553520390915515
+Kennesaw State University,GA,Bachelor's,Public,0.6919,57552.0,23833.0,0.522,41254.0,15048.0,3.824561403508772
+Milligan University,TN,Bachelor's,Private Nonprofit,0.7229,46641.0,25219.0,0.6343,818.0,21365.0,2.1830564006552775
+Chamberlain University-Nevada,NV,Bachelor's,Private For-Profit,0.7647,92405.0,20919.0,0.2,652.0,27073.0,3.413179182211059
+Chamberlain University-Michigan,MI,Bachelor's,Private For-Profit,0.8571,92405.0,20919.0,1.0,629.0,28045.0,3.2948832233909786
+Chamberlain University-New Jersey,NJ,Bachelor's,Private For-Profit,1.0,92405.0,20919.0,0.3333,1226.0,37984.0,2.432734835720303
+Arizona College of Nursing-Las Vegas,NV,Bachelor's,Private For-Profit,1.0,34657.0,9500.0,0.8182,1222.0,30921.0,1.1208240354451666
+Husson University,ME,Bachelor's,Private Nonprofit,0.8095,45025.0,27000.0,0.5935,2618.0,21005.0,2.143537253034992
+Northwest University-Center for Online and Extended Education,WA,Bachelor's,Private Nonprofit,,54914.0,20891.0,0.5,405.0,35671.0,1.5394578228813323
+Indiana Wesleyan University-National & Global,IN,Bachelor's,Private Nonprofit,,59986.0,24250.0,0.3495,6656.0,16898.0,3.549887560658066
+Chamberlain University-North Carolina,NC,Bachelor's,Private For-Profit,1.0,92405.0,20919.0,,202.0,38436.0,2.404126339889687
+Chamberlain University-California,CA,Bachelor's,Private For-Profit,0.8,92405.0,20919.0,,751.0,36559.0,2.527558193604858
+Carolina University,NC,Bachelor's,Private Nonprofit,0.3954,32864.0,20287.0,0.2155,460.0,20828.0,1.5778759362396773
+Purdue University Northwest,IN,Bachelor's,Public,0.7236,48318.0,21229.0,0.4291,5671.0,6079.0,7.948346767560454
+Chamberlain University-Louisiana,LA,Bachelor's,Private For-Profit,1.0,92405.0,20919.0,,622.0,30791.0,3.0010392647202107
+Drury University-College of Continuing Professional Studies,MO,Bachelor's,Private Nonprofit,,40694.0,20979.0,0.4324,632.0,10566.0,3.8514101836077987
+Indiana Institute of Technology-College of Professional Studies,IN,Bachelor's,Private Nonprofit,,47327.0,26391.0,0.28,2686.0,20473.0,2.311678796463635
+Arizona College of Nursing-Dallas,TX,Bachelor's,Private For-Profit,1.0,34657.0,9500.0,,588.0,38488.0,0.900462481812513
+Arizona College of Nursing-Tampa,FL,Bachelor's,Private For-Profit,1.0,34657.0,9500.0,,335.0,36680.0,0.9448473282442749
+Arizona College of Nursing-Tucson,AZ,Bachelor's,Private For-Profit,1.0,34657.0,9500.0,,562.0,37136.0,0.9332453683757002
+Arizona College of Nursing-Phoenix,AZ,Bachelor's,Private For-Profit,1.0,34657.0,9500.0,,1229.0,36660.0,0.9453627932351336
+Provo College-Idaho Falls Campus,ID,Bachelor's,Private For-Profit,,39645.0,41733.0,,257.0,33576.0,1.1807541100786276
+Eagle Gate College-Boise Campus,ID,Bachelor's,Private For-Profit,,37518.0,43021.0,,594.0,30241.0,1.2406335769319798
+Remington College-Online Dallas,TX,Bachelor's,Private Nonprofit,,31349.0,13271.0,,178.0,24413.0,1.2841109245074345
+Abilene Christian University-Undergraduate Online,TX,Bachelor's,Private Nonprofit,1.0,55736.0,24250.0,,1219.0,23698.0,2.3519284327791374
+Arizona College of Nursing-Salt Lake City,UT,Bachelor's,Private For-Profit,1.0,34657.0,9500.0,,306.0,37660.0,0.9202602230483271
+Evangel University-College of Online Learning,MO,Bachelor's,Private Nonprofit,0.4918,46573.0,24736.0,0.5,240.0,22503.0,2.069635159756477
+Arizona College of Nursing-Southfield,MI,Bachelor's,Private For-Profit,1.0,34657.0,9500.0,,594.0,38786.0,0.8935440622905172
+Arizona College of Nursing-Falls Church,VA,Bachelor's,Private For-Profit,1.0,34657.0,9500.0,,348.0,38690.0,0.8957611785991212
+Arizona College of Nursing-Ontario,CA,Bachelor's,Private For-Profit,1.0,34657.0,9500.0,,380.0,44477.0,0.7792117274096724
+Commonwealth University of Pennsylvania,PA,Bachelor's,Public,0.9309,52416.0,26000.0,0.5448,9210.0,15699.0,3.3388113892604623
+Pennsylvania Western University,PA,Bachelor's,Public,0.9433,47295.0,23725.0,0.5188,7451.0,18256.0,2.5906551270815075
+Arizona College of Nursing-Sarasota,FL,Bachelor's,Private For-Profit,1.0,34657.0,9500.0,,133.0,28945.0,1.1973397823458283
+Arizona College of Nursing-Aurora,CO,Bachelor's,Private For-Profit,1.0,34657.0,9500.0,,336.0,37153.0,0.9328183457594272
+Arizona College of Nursing-Cincinnati,OH,Bachelor's,Private For-Profit,1.0,34657.0,9500.0,,77.0,38808.0,0.8930375180375181
+Arizona College of Nursing-Cleveland,OH,Bachelor's,Private For-Profit,1.0,34657.0,9500.0,,164.0,39762.0,0.8716110859614707
+Arizona College of Nursing - Chesapeake,VA,Bachelor's,Private For-Profit,1.0,34657.0,9500.0,,149.0,33626.0,1.0306607981918754
+Arizona College of Nursing - Hartford,CT,Bachelor's,Private For-Profit,1.0,34657.0,9500.0,,334.0,43500.0,0.796712643678161
